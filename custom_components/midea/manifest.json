@@ -1,6 +1,6 @@
 {
   "domain": "midea",
-  "name": "Midea (tank full restored)",
+  "name": "Midea",
   "codeowners": [
     "@holdestmade"
   ],
@@ -20,5 +20,5 @@
   "requirements": [
     "midea-local>=15.5.0"
   ],
-  "version": "2026.12.2.1"
+  "version": "2026.12.2.2"
 }

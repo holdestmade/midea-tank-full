@@ -39,8 +39,9 @@ Add this repository as a custom repository (category **Integration**), install
 Copy `custom_components/midea` into your Home Assistant `config/custom_components/`
 folder and restart.
 
-Because the domain is still `midea`, your existing config entries, devices and
-entity IDs are kept. Home Assistant logs a warning that a custom integration is
+It uses the same domain (`midea`) and name (**Midea**) as the built-in
+integration, so your existing config entries, devices and entity IDs are kept and
+nothing needs setting up again. Home Assistant logs a warning that a custom integration is
 overriding the built-in one; that is expected.
 
 ## Removing it
