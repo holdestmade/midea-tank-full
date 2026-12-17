@@ -1,0 +1,1188 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Apparaat is al geconfigureerd"
+        },
+        "error": {
+            "account_locked": "Te veel mislukte inlogpogingen. Wacht ongeveer vijf minuten voordat je het opnieuw probeert. (fout {error_code})",
+            "cloud_error": "De Midea-cloud gaf een fout terug. Bekijk de logboeken voor details en probeer het opnieuw. (fout {error_code})",
+            "cloud_session_expired": "De inlogsessie bij de Midea-cloud is niet meer geldig. Probeer het opnieuw. (fout {error_code})",
+            "device_auth_failed": "Er kon geen verbinding worden gemaakt met de opgegeven configuratie",
+            "device_not_registered": "Dit Midea-cloudaccount heeft geen toegang tot dit apparaat. Het apparaat is geregistreerd op een ander account. (fout {error_code})",
+            "invalid_auth": "Ongeldige authenticatie (fout {error_code})",
+            "invalid_cloud_server": "Dit account is niet geregistreerd op de geselecteerde cloudserver. Kies de server waarop het account is aangemaakt. (fout {error_code})",
+            "invalid_device_id_for_ip": "Het apparaat-ID komt niet overeen met het geselecteerde IP-adres",
+            "invalid_device_ip": "Er kon geen ondersteund apparaat worden gevonden op dit IP-adres",
+            "invalid_token": "Het token en de sleutel moeten geldige hexadecimale tekenreeksen zijn",
+            "ip_address_mismatch": "Het IP-adres komt niet overeen met het ontdekte apparaat",
+            "login_failed": "Kon niet inloggen op de geselecteerde cloudserver",
+            "no_devices": "Er zijn geen apparaten gevonden",
+            "preset_login_failed": "Kon niet inloggen met het vooraf ingestelde account",
+            "protocol_mismatch": "Het protocol komt niet overeen met het ontdekte apparaat",
+            "token_unavailable": "Er kon geen geldig token en geen geldige sleutel uit de cloud worden opgehaald",
+            "too_many_logged_in_devices": "Het Midea-cloudaccount heeft te veel actieve sessies. Log op andere apparaten uit bij de Midea-app en probeer het opnieuw. (fout {error_code})",
+            "type_mismatch": "Het type komt niet overeen met het ontdekte apparaat"
+        },
+        "step": {
+            "auth_method": {
+                "data": {
+                    "login_mode": "Inlogmethode"
+                },
+                "data_description": {
+                    "login_mode": "Hoe je je wilt aanmelden bij de Midea-cloud"
+                },
+                "description": "Kies hoe je wilt inloggen.",
+                "title": "Authenticatie"
+            },
+            "auto": {
+                "data": {
+                    "device": "Apparaat"
+                },
+                "data_description": {
+                    "device": "Selecteer het ontdekte apparaat om het te configureren"
+                },
+                "title": "Selecteer een ontdekt apparaat"
+            },
+            "list": {
+                "description": "{table}",
+                "title": "Ontdekte apparaten"
+            },
+            "login_credentials": {
+                "data": {
+                    "account": "Account",
+                    "password": "Wachtwoord",
+                    "server": "Server"
+                },
+                "data_description": {
+                    "account": "De gebruikersnaam of het e-mailadres van je Midea-cloudaccount",
+                    "password": "Het wachtwoord van je Midea-cloudaccount. De Midea-cloud ondersteunt wachtwoorden van maximaal 20 tekens.",
+                    "server": "De Midea-cloudserver voor jouw regio"
+                },
+                "title": "Inloggen via de cloud"
+            },
+            "manually": {
+                "data": {
+                    "device_id": "Apparaat-ID",
+                    "ip_address": "IP-adres",
+                    "key": "Sleutel",
+                    "model": "Model",
+                    "port": "Poort",
+                    "protocol": "Protocol",
+                    "subtype": "Subtype",
+                    "token": "Token",
+                    "type": "Type"
+                },
+                "data_description": {
+                    "device_id": "Het apparaat-ID van je Midea-apparaat",
+                    "ip_address": "Het lokale IP-adres van je Midea-apparaat",
+                    "key": "De sleutel van je Midea-apparaat (hexadecimale tekenreeks)",
+                    "model": "Het model van je Midea-apparaat",
+                    "port": "De lokale poort die door je Midea-apparaat wordt gebruikt",
+                    "protocol": "Het protocol dat door je Midea-apparaat wordt gebruikt",
+                    "subtype": "Het subtype van je Midea-apparaat",
+                    "token": "Het token van je Midea-apparaat (hexadecimale tekenreeks)",
+                    "type": "Het type van je Midea-apparaat"
+                },
+                "title": "Handmatig configureren"
+            },
+            "reconfigure": {
+                "data": {
+                    "ip_address": "IP-adres"
+                },
+                "data_description": {
+                    "ip_address": "Het lokale IP-adres van je Midea-apparaat"
+                },
+                "title": "Stel het nieuwe IP-adres van je apparaat in"
+            },
+            "search": {
+                "data": {
+                    "ip_address": "IP-adres"
+                },
+                "data_description": {
+                    "ip_address": "Voer 'auto' in om je netwerk te scannen, of voer een specifiek IP-adres in"
+                },
+                "title": "Apparaten zoeken"
+            },
+            "user": {
+                "menu_options": {
+                    "list": "Alleen alle apparaten weergeven",
+                    "manually": "Handmatig configureren",
+                    "search": "Automatisch zoeken"
+                },
+                "title": "Midea instellen"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "arofene_link": {
+                "name": "Formaldehyde"
+            },
+            "child_lock": {
+                "name": "Kinderslot"
+            },
+            "door_warn": {
+                "name": "Deurwaarschuwing"
+            },
+            "fall_asleep_status": {
+                "name": "In slaap vallen"
+            },
+            "filter_cleaning_reminder": {
+                "name": "Filter reinigen"
+            },
+            "freezer_door": {
+                "name": "Vriezerdeur"
+            },
+            "freezer_door_overtime": {
+                "name": "Vriezerdeur te lang open"
+            },
+            "full_dust": {
+                "name": "Stofbak vol"
+            },
+            "header_exist": {
+                "name": "Kop"
+            },
+            "heating": {
+                "name": "Verwarmen"
+            },
+            "keep_warm": {
+                "name": "Warmhouden"
+            },
+            "led_status": {
+                "name": "LED"
+            },
+            "night_mode": {
+                "name": "Nachtmodus"
+            },
+            "protection": {
+                "name": "Bescherming"
+            },
+            "refrigerator_door": {
+                "name": "Koelkastdeur"
+            },
+            "refrigerator_door_overtime": {
+                "name": "Koelkastdeur te lang open"
+            },
+            "rinse_aid": {
+                "name": "Glansspoelmiddel"
+            },
+            "salt": {
+                "name": "Zout"
+            },
+            "screen_status": {
+                "name": "Scherm"
+            },
+            "tank_full": {
+                "name": "Tank vol"
+            },
+            "water_pump_running": {
+                "name": "Waterpomp actief"
+            }
+        },
+        "button": {
+            "reset_filter": {
+                "name": "Filtertellers resetten"
+            },
+            "start": {
+                "name": "Starten"
+            }
+        },
+        "climate": {
+            "climate": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "full": "Vol",
+                            "silent": "Stil"
+                        }
+                    }
+                }
+            },
+            "climate_zone1": {
+                "name": "Thermostaat zone 1"
+            },
+            "climate_zone2": {
+                "name": "Thermostaat zone 2"
+            }
+        },
+        "fan": {
+            "fan": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "baby": "Baby",
+                            "circulation": "Circulatie",
+                            "comfort": "Comfort",
+                            "customize": "Aanpassen",
+                            "eco": "Eco",
+                            "induction": "Inductie",
+                            "natural": "Natuurlijk",
+                            "silent": "Stil",
+                            "sleep": "Slaap",
+                            "smart": "Smart",
+                            "soft": "Zacht",
+                            "strong": "Sterk",
+                            "warm": "Warm"
+                        }
+                    }
+                }
+            }
+        },
+        "humidifier": {
+            "humidifier": {
+                "state_attributes": {
+                    "mode": {
+                        "state": {
+                            "auto": "Automatisch",
+                            "bed_room": "Slaapkamer",
+                            "clothes_dry": "Kleding drogen",
+                            "continuous": "Doorlopend",
+                            "kitchen": "Keuken",
+                            "living_room": "Woonkamer",
+                            "manual": "Handmatig",
+                            "shoes_dry": "Schoenen drogen",
+                            "silent": "Stil",
+                            "sleep": "Slaapstand"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "state_attributes": {
+                    "effect": {
+                        "state": {
+                            "cinema": "Bioscoop",
+                            "living": "Woonkamer",
+                            "mildly": "Mild",
+                            "night": "Nacht",
+                            "reading": "Lezen"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "dry_level": {
+                "name": "Droogniveau"
+            },
+            "flushing_days": {
+                "name": "Spoeldagen"
+            },
+            "heating_level": {
+                "name": "Verwarmingsniveau"
+            },
+            "leak_water_protection_value": {
+                "name": "Waarde lekwaterbeveiliging"
+            },
+            "salt_setting": {
+                "name": "Zoutinstelling"
+            },
+            "seat_temp_level": {
+                "name": "Niveau zittingtemperatuur"
+            },
+            "vacation_days": {
+                "name": "Vakantiedagen"
+            },
+            "water_hardness": {
+                "name": "Waterhardheid"
+            },
+            "water_temp_level": {
+                "name": "Niveau watertemperatuur"
+            }
+        },
+        "select": {
+            "detect_mode": {
+                "name": "Detectiemodus",
+                "state": {
+                    "methanal": "Formaldehyde",
+                    "off": "Uit",
+                    "pm_25": "PM2.5"
+                }
+            },
+            "direction": {
+                "name": "Richting",
+                "state": {
+                    "oscillate": "Zwenken"
+                }
+            },
+            "fan_speed": {
+                "name": "Ventilatorsnelheid",
+                "state": {
+                    "auto": "Automatisch",
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "lowest": "Laagst",
+                    "medium": "Gemiddeld",
+                    "off": "Uit",
+                    "standby": "Stand-by"
+                }
+            },
+            "mode": {
+                "name": "Modus",
+                "state": {
+                    "auto": "Automatisch",
+                    "fast": "Snel",
+                    "manual": "Handmatig",
+                    "sleep": "Slaap",
+                    "smoke": "Rook",
+                    "standby": "Stand-by"
+                }
+            },
+            "oscillation_angle": {
+                "name": "Zwenkhoek",
+                "state": {
+                    "off": "Uit"
+                }
+            },
+            "oscillation_mode": {
+                "name": "Zwenkmodus",
+                "state": {
+                    "both": "Beide",
+                    "curve_8": "Curve 8",
+                    "curve_w": "Curve W",
+                    "off": "Uit",
+                    "oscillation": "Zwenken",
+                    "reserved": "Gereserveerd",
+                    "tilting": "Kantelen"
+                }
+            },
+            "rate_select": {
+                "name": "Vermogenslimiet"
+            },
+            "screen_display": {
+                "name": "Schermweergave",
+                "state": {
+                    "bright": "Helder",
+                    "dim": "Gedimd",
+                    "off": "Uit"
+                }
+            },
+            "silent_level": {
+                "name": "Stilteniveau",
+                "state": {
+                    "off": "Uit",
+                    "silent": "Stil",
+                    "super_silent": "Superstil"
+                }
+            },
+            "tilting_angle": {
+                "name": "Kantelhoek",
+                "state": {
+                    "minus_60": "Min 60",
+                    "off": "Uit",
+                    "plus_60": "Plus 60"
+                }
+            },
+            "water_level_set": {
+                "name": "Instelling waterpeil"
+            },
+            "wind_lr_angle": {
+                "name": "Luchtstroom horizontaal",
+                "state": {
+                    "left": "Links",
+                    "left_mid": "Links midden",
+                    "middle": "Midden",
+                    "off": "Uit",
+                    "right": "Rechts",
+                    "right_mid": "Rechts midden"
+                }
+            },
+            "wind_ud_angle": {
+                "name": "Luchtstroom verticaal",
+                "state": {
+                    "down": "Omlaag",
+                    "down_mid": "Onder midden",
+                    "middle": "Midden",
+                    "off": "Uit",
+                    "up": "Omhoog",
+                    "up_mid": "Boven midden"
+                }
+            }
+        },
+        "sensor": {
+            "bathing_leaving_temperature": {
+                "name": "Uitgaande temperatuur badwater"
+            },
+            "bottom_compartment_temperature": {
+                "name": "Temperatuur onderste vak"
+            },
+            "bottom_temperature": {
+                "name": "Temperatuur onderkant"
+            },
+            "compressor_current": {
+                "name": "Compressorstroom"
+            },
+            "compressor_frequency": {
+                "name": "Compressorfrequentie"
+            },
+            "compressor_power": {
+                "name": "Compressorvermogen"
+            },
+            "compressor_temperature": {
+                "name": "Compressortemperatuur"
+            },
+            "compressor_voltage": {
+                "name": "Compressorspanning"
+            },
+            "condenser_temperature": {
+                "name": "Condensortemperatuur"
+            },
+            "cooking_mode": {
+                "name": "Kookmodus",
+                "state": {
+                    "above_tube": "Bovengrill",
+                    "auto": "Automatisch menu",
+                    "baby_egg": "Babyei",
+                    "baby_fruit": "Babyfruit",
+                    "baby_milk": "Babymelk",
+                    "bake_cake": "Cake bakken",
+                    "bake_cookies": "Koekjes bakken",
+                    "bake_ribs": "Spareribs bakken",
+                    "bake_shrimp": "Garnalen bakken",
+                    "bake_swing": "Bakken met draaien",
+                    "baking": "Bakken",
+                    "brittle": "Krokant",
+                    "bun": "Broodje",
+                    "carrots": "Wortels",
+                    "chicken_block": "Kipstukken",
+                    "chicken_soup": "Kippensoep",
+                    "coconut_sogo": "Kokos-sago",
+                    "code_to_hot": "Koud naar heet",
+                    "coix_bean": "Gierstparels",
+                    "dumplings": "Dumplings",
+                    "egg": "Ei",
+                    "fans_scallops": "Sint-jakobsschelpen met vermicelli",
+                    "fast_hot": "Snel verwarmen",
+                    "fast_soup": "Snelle soep",
+                    "fast_steam": "Snel stomen",
+                    "ferment": "Fermenteren",
+                    "frozen_food": "Diepvriesproducten",
+                    "hot_steam": "Hete stoom",
+                    "humidity_auto": "Automatisch menu op vochtigheid",
+                    "instant_noodle": "Instantnoedels",
+                    "jujube_longan": "Jujube en longan",
+                    "kebab": "Kebab",
+                    "lotus_seed": "Lotuszaad",
+                    "meat": "Vlees",
+                    "meat_eggplant": "Vlees met aubergine",
+                    "meat_tofu": "Vlees met tofu",
+                    "metal_sterilize": "Metaal steriliseren",
+                    "microwave": "Magnetron",
+                    "milk_coffee": "Koffie met melk",
+                    "none": "Geen",
+                    "papaya_milk": "Papajamelk",
+                    "pearl_meat": "Parelgehaktballetjes",
+                    "popcorn": "Popcorn",
+                    "porridge": "Pap",
+                    "pre_hot": "Voorverwarmen",
+                    "pumpkin": "Pompoen",
+                    "pure_steam": "Puur stomen",
+                    "pure_steam_fish": "Vis puur stomen",
+                    "remove_odor": "Geur verwijderen",
+                    "rice": "Rijst",
+                    "roast": "Roosteren",
+                    "sauerkraut_fish": "Vis met zuurkool",
+                    "sausage": "Worst",
+                    "sauted_meat": "Gebakken vlees",
+                    "scale_clean": "Ontkalken",
+                    "sirloin": "Lendenbiefstuk",
+                    "smart_clean": "Slim reinigen",
+                    "smart_steam_fish": "Vis slim stomen",
+                    "snow_pear": "Nashipeer",
+                    "spicy_sausage": "Pittige worst",
+                    "spicy_tofu": "Pittige tofu",
+                    "steam_bun": "Broodje stomen",
+                    "steam_corn": "Ma\u00efs stomen",
+                    "steam_ribs": "Spareribs stomen",
+                    "steam_seafood": "Zeevruchten stomen",
+                    "sweet_potato": "Zoete aardappel",
+                    "time_unfreeze": "Ontdooien op tijd",
+                    "tofu": "Tofu",
+                    "unfreeze": "Ontdooien",
+                    "vegetable": "Groente",
+                    "warm": "Warm",
+                    "wing": "Vleugel"
+                }
+            },
+            "current_energy_consumption": {
+                "name": "Huidig energieverbruik"
+            },
+            "dehydration_level": {
+                "name": "Centrifugeniveau",
+                "state": {
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "medium": "Gemiddeld",
+                    "none": "Geen"
+                }
+            },
+            "dehydration_speed": {
+                "name": "Centrifugesnelheid"
+            },
+            "dehydration_time": {
+                "name": "Centrifugeertijd"
+            },
+            "detergent": {
+                "name": "Wasmiddel",
+                "state": {
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Onvoldoende",
+                    "less": "Minder",
+                    "medium": "Gemiddeld",
+                    "more": "Meer",
+                    "no": "Geen"
+                }
+            },
+            "discharge_pipe_temperature": {
+                "name": "Temperatuur persleiding"
+            },
+            "dry_program": {
+                "name": "Droogprogramma",
+                "state": {
+                    "air_wash": "Air wash",
+                    "baby_clothes": "Babykleding",
+                    "bed_clothes": "Beddengoed",
+                    "bedsheet": "Laken",
+                    "big": "Grote stukken",
+                    "big_60": "Grote stukken 60 min",
+                    "big_dry": "Grote stukken drogen",
+                    "bracket_dry": "Rekdrogen",
+                    "bucket_self_clean": "Trommelreiniging",
+                    "cold_air_fresh_air": "Opfrissen met koele lucht",
+                    "cotton": "Katoen en linnen",
+                    "dehumidification": "Ontvochtiging",
+                    "dehumidify": "Ontvochtigen",
+                    "down_jacket": "Donsjas",
+                    "eco_dry": "Eco droog",
+                    "enzyme": "Enzym",
+                    "fiber": "Synthetisch",
+                    "fixed_time_dry": "Drogen op tijd",
+                    "four_piece_suit": "Beddengoedset",
+                    "fresh_air": "Frisse lucht",
+                    "fresh_remove_smell": "Geurverfrissing",
+                    "hot_air_dry": "Drogen met hete lucht",
+                    "intelligent_dry": "Intelligent drogen",
+                    "jean": "Spijkerbroeken",
+                    "little_fast_dry": "Snel drogen kleine lading",
+                    "low_temp_dry": "Drogen op lage temperatuur",
+                    "mixed_wash": "Gemengde was",
+                    "night_dry": "Nachtdrogen",
+                    "outdoor": "Outdoor",
+                    "plush": "Pluche",
+                    "quick_dry": "Snel drogen",
+                    "quick_dry_20": "Snel drogen 20 min",
+                    "quick_dry_30": "Snel drogen 30 min",
+                    "shirt": "Overhemd",
+                    "silk": "Zijde",
+                    "small_piece_dry": "Kleine stukken",
+                    "smart_dry": "Slim drogen",
+                    "sport_clothes": "Sportkleding",
+                    "standard": "Standaard",
+                    "steam_care": "Stoomverzorging",
+                    "steam_no_iron": "Stoom, niet strijken",
+                    "steam_sterilize": "Stoomsterilisatie",
+                    "sterilize": "Steriliseren",
+                    "sun_quilt": "Dekbed luchten",
+                    "towel": "Handdoek",
+                    "underwear": "Ondergoed",
+                    "warm_clothes": "Warme kleding",
+                    "western_trouser": "Nette broeken",
+                    "wool": "Wol",
+                    "wool_nurse": "Wolverzorging"
+                }
+            },
+            "dry_temperature": {
+                "name": "Droogtemperatuur"
+            },
+            "energy_consumption_24h": {
+                "name": "Energieverbruik afgelopen 24 uur"
+            },
+            "evaporator_temperature": {
+                "name": "Verdampertemperatuur"
+            },
+            "filter_available_days": {
+                "name": "Filter {filter_number} resterende dagen"
+            },
+            "filter_life": {
+                "name": "Levensduur filter"
+            },
+            "filter_life_level": {
+                "name": "Filter {filter_number} levensduurniveau"
+            },
+            "fire_power": {
+                "name": "Vermogensniveau",
+                "state": {
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "medium": "Gemiddeld",
+                    "medium_high": "Medium hoog",
+                    "medium_low": "Medium laag"
+                }
+            },
+            "flex_zone_actual_temp": {
+                "name": "Flexzone werkelijke temperatuur"
+            },
+            "flex_zone_setting_temp": {
+                "name": "Flexzone ingestelde temperatuur"
+            },
+            "flow_rate": {
+                "name": "Stroomsnelheid"
+            },
+            "freezer_actual_temp": {
+                "name": "Vriezer werkelijke temperatuur"
+            },
+            "freezer_setting_temp": {
+                "name": "Vriezer ingestelde temperatuur"
+            },
+            "hcho": {
+                "name": "Formaldehyde"
+            },
+            "heating_leaving_temperature": {
+                "name": "Uitgaande temperatuur verwarming"
+            },
+            "heating_power": {
+                "name": "Verwarmingsvermogen"
+            },
+            "humidity_compensate": {
+                "name": "Vochtigheidscompensatie"
+            },
+            "humidity_raw": {
+                "name": "Ruwe vochtigheid"
+            },
+            "in_tds": {
+                "name": "TDS in"
+            },
+            "indoor_coil_temperature": {
+                "name": "Temperatuur binnenspiraal"
+            },
+            "indoor_fan_speed": {
+                "name": "Ventilatorsnelheid binnen"
+            },
+            "indoor_humidity": {
+                "name": "Binnenvochtigheid"
+            },
+            "indoor_temperature": {
+                "name": "Binnentemperatuur"
+            },
+            "keep_warm_time": {
+                "name": "Warmhoudtijd"
+            },
+            "middle_compartment_temperature": {
+                "name": "Temperatuur middelste vak"
+            },
+            "mode": {
+                "name": "Modus",
+                "state": {
+                    "appetizing_congee": "Smakelijke congee",
+                    "assorte_rice": "Gemengde rijst",
+                    "baby_congee": "Babycongee",
+                    "baby_rice": "Babyrijst",
+                    "baby_side": "Babybijgerecht",
+                    "bean_rice_congee": "Bonen-rijstcongee",
+                    "black_buckwheat_rice": "Zwarte boekweitrijst",
+                    "boil_congee": "Congee koken",
+                    "boil_egg": "Ei koken",
+                    "canton_soup": "Kantonese soep",
+                    "chop": "Hakken",
+                    "clean": "Schoonmaken",
+                    "coarse_congee": "Grove congee",
+                    "coarse_rice": "Grove rijst",
+                    "congee_coup": "Congeesoep",
+                    "cook_congee": "Congee bereiden",
+                    "cook_rice": "Rijst koken",
+                    "cook_soup": "Soep koken",
+                    "corn": "Ma\u00efs",
+                    "corn_congee": "Ma\u00efscongee",
+                    "crispy_rice": "Krokante rijst",
+                    "delicious_steam": "Heerlijk stomen",
+                    "diy": "DIY",
+                    "earthen_pot_congee": "Congee in aardewerken pot",
+                    "egg": "Ei",
+                    "egg_custard": "Eiercustard",
+                    "eight_treasures_congee": "Achtschattencongee",
+                    "eight_treasures_rice": "Achtschattenrijst",
+                    "essence_rice": "Essentierijst",
+                    "factory_test": "Fabriekstest",
+                    "fast_boil": "Snel koken",
+                    "fast_congee": "Snelle congee",
+                    "fast_cook_rice": "Rijst snel koken",
+                    "fast_rice": "Snelle rijst",
+                    "few_rice": "Weinig rijst",
+                    "firewood_rice": "Rijst op houtvuur",
+                    "five_ceeals_rice": "Vijfgranenrijst",
+                    "four_color_vegetables": "Vierkleurige groenten",
+                    "fragrant_dense_congee": "Geurige dikke congee",
+                    "fragrant_rice": "Geurige rijst",
+                    "fruit_vegetable_paste": "Fruit-groentepuree",
+                    "green_buckwheat_rice": "Groene boekweitrijst",
+                    "gruel": "Pap",
+                    "heat_rice": "Rijst opwarmen",
+                    "hot_fast_rice": "Hete snelle rijst",
+                    "hot_spring_egg": "Onsen-ei",
+                    "infant_congee": "Congee voor zuigelingen",
+                    "iron_pan_rice": "Rijst uit ijzeren pan",
+                    "keep_fresh": "Vers houden",
+                    "keep_warm": "Warmhouden",
+                    "low_sugar_rice": "Suikerarme rijst",
+                    "luscious_boiled": "Heerlijk gekookt",
+                    "luscious_rice": "Heerlijke rijst",
+                    "make_cake": "Cake bakken",
+                    "millet_congee": "Gierstcongee",
+                    "millet_mixed_rice": "Gemengde rijst met gierst",
+                    "no_water_treat": "Behandeling zonder water",
+                    "normal": "Normaal",
+                    "normal_continus": "Normaal doorlopend",
+                    "northeast_stew": "Noordoostelijke stoofpot",
+                    "nutrition_stew": "Voedzame stoofpot",
+                    "older_rice": "Rijst voor ouderen",
+                    "olla_pan_rice": "Rijst uit olla-pan",
+                    "one_two_cook": "Een-twee koken",
+                    "online_celebrity_rice": "Populaire online rijst",
+                    "original_steame": "Origineel stomen",
+                    "pork_porridge": "Varkensvleespap",
+                    "pottery_jar_soup": "Soep uit aardewerken pot",
+                    "quick_freeze_bun": "Snel ingevroren broodje",
+                    "red_potato": "Rode aardappel",
+                    "regimen_congee": "Dieetcongee",
+                    "regimen_soup": "Dieetsoep",
+                    "reserve": "Reserveren",
+                    "resveratrol_rice": "Resveratrolrijst",
+                    "rice_paste": "Rijstpasta",
+                    "rice_soup": "Rijstsoep",
+                    "rice_wine": "Rijstwijn",
+                    "roughage_rice": "Vezelrijke rijst",
+                    "service": "Service",
+                    "shelled_rice": "Gepelde rijst",
+                    "smart": "Smart",
+                    "soup_rice": "Soeprijst",
+                    "sprout_rice": "Gekiemde rijst",
+                    "standard_cook_rice": "Rijst standaard koken",
+                    "steam_corn": "Ma\u00efs stomen",
+                    "steam_egg": "Ei stomen",
+                    "steam_red_potato": "Rode aardappel stomen",
+                    "steam_ribs": "Spareribs stomen",
+                    "steame_fish": "Gestoomde vis",
+                    "steep_rice": "Rijst weken",
+                    "stew_soup": "Stoofsoep",
+                    "stewing": "Stoven",
+                    "stone_bowl_rice": "Rijst uit stenen kom",
+                    "sushi_rice": "Sushirijst",
+                    "trichromatic_coarse_grain": "Driekleurig grof graan",
+                    "uncap_boil": "Koken zonder deksel",
+                    "vegetable_porridge": "Groentepap",
+                    "vegetable_rice": "Groenterijst",
+                    "warm_milk": "Warme melk",
+                    "yellow_wheat_rice": "Gele tarwerijst",
+                    "yoghourt": "Yoghurt"
+                }
+            },
+            "out_tds": {
+                "name": "TDS uit"
+            },
+            "outdoor_temperature": {
+                "name": "Buitentemperatuur"
+            },
+            "pmv": {
+                "name": "Predicted mean vote"
+            },
+            "realtime_power": {
+                "name": "Realtime vermogen"
+            },
+            "refrigerator_actual_temp": {
+                "name": "Koelkast werkelijke temperatuur"
+            },
+            "refrigerator_setting_temp": {
+                "name": "Koelkast ingestelde temperatuur"
+            },
+            "remaining_days": {
+                "name": "Resterende dagen"
+            },
+            "right_flex_zone_actual_temp": {
+                "name": "Rechter flexzone werkelijke temperatuur"
+            },
+            "right_flex_zone_setting_temp": {
+                "name": "Rechter flexzone ingestelde temperatuur"
+            },
+            "salt_available": {
+                "name": "Zout beschikbaar"
+            },
+            "seat_temperature": {
+                "name": "Zittingtemperatuur"
+            },
+            "soak_time": {
+                "name": "Weektijd"
+            },
+            "softener": {
+                "name": "Verzachter",
+                "state": {
+                    "3": "3",
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Onvoldoende",
+                    "intelligent": "Intelligent",
+                    "no": "Geen",
+                    "programed": "Programma gekozen"
+                }
+            },
+            "softwater_available": {
+                "name": "Zacht water beschikbaar"
+            },
+            "status": {
+                "name": "Status",
+                "state": {
+                    "cancel": "Geannuleerd",
+                    "cloud": "Cloudrecept",
+                    "delay": "Vertraagd",
+                    "delay_choosing": "Uitstel kiezen",
+                    "delay_pause": "Uitstel gepauzeerd",
+                    "end": "Einde",
+                    "fault": "Fout",
+                    "finished": "Afgerond",
+                    "heat": "Verwarmen",
+                    "idle": "Inactief",
+                    "order": "Gepland",
+                    "pause": "Gepauzeerd",
+                    "pause_cancel": "Pauze geannuleerd",
+                    "paused": "Gepauzeerd",
+                    "prevent_wrinkle_end": "Einde kreukbescherming",
+                    "reaction": "Reactie",
+                    "save_power": "Energiebesparing",
+                    "standby": "Stand-by",
+                    "start": "Starten",
+                    "three": "Drie",
+                    "working": "Bezig"
+                }
+            },
+            "tank_actual_temperature": {
+                "name": "Tanktemperatuur"
+            },
+            "tank_level": {
+                "name": "Tankniveau"
+            },
+            "target_compressor_frequency": {
+                "name": "Doelfrequentie compressor"
+            },
+            "target_indoor_fan_speed": {
+                "name": "Doelsnelheid ventilator binnen"
+            },
+            "target_temperature": {
+                "name": "Doeltemperatuur"
+            },
+            "temp_tw_in": {
+                "name": "Watertemperatuur in"
+            },
+            "temp_tw_out": {
+                "name": "Watertemperatuur uit"
+            },
+            "temperature_compensate": {
+                "name": "Temperatuurcompensatie"
+            },
+            "temperature_raw": {
+                "name": "Ruwe temperatuur"
+            },
+            "time_remaining": {
+                "name": "Resterende tijd"
+            },
+            "top_compartment_temperature": {
+                "name": "Temperatuur bovenste vak"
+            },
+            "top_temperature": {
+                "name": "Temperatuur bovenkant"
+            },
+            "total_energy_consumption": {
+                "name": "Totaal energieverbruik"
+            },
+            "total_produced_energy": {
+                "name": "Totaal geproduceerde energie"
+            },
+            "tvoc": {
+                "name": "TVOC"
+            },
+            "use_days": {
+                "name": "Gebruiksdagen"
+            },
+            "variable_mode": {
+                "name": "Variabele modus",
+                "state": {
+                    "cold_drink": "Koude drank",
+                    "dry_zone": "Droge zone",
+                    "freeze_warm": "Vriezen / warm",
+                    "fresh_product": "Verse producten",
+                    "none": "Geen",
+                    "partial_freezing": "Gedeeltelijk vriezen",
+                    "soft_freezing": "Zacht vriezen",
+                    "zero_fresh": "Zero fresh"
+                }
+            },
+            "wash_program": {
+                "name": "Wasprogramma",
+                "state": {
+                    "air_dry": "Luchtdrogen",
+                    "air_wash": "Air wash",
+                    "allergy_care": "Allergiezorg",
+                    "aromatherapy": "Aromatherapie",
+                    "baby_clothes": "Babykleding",
+                    "baby_clothes_min": "Babykleding min",
+                    "bath_towel": "Badhanddoek",
+                    "big": "Grote stukken",
+                    "blanket": "Deken",
+                    "bucket_dry": "Trommel drogen",
+                    "bucket_self_clean": "Trommelreiniging",
+                    "bulky": "Grote stukken",
+                    "child": "Kind",
+                    "cold_wash": "Koude was",
+                    "color": "Kleur",
+                    "cook_wash": "Kookwas",
+                    "cotton": "Katoen en linnen",
+                    "dehydration_min": "Centrifugeren min",
+                    "diy0": "DIY 0",
+                    "diy2": "DIY 2",
+                    "down_jacket": "Donsjas",
+                    "eco": "Eco",
+                    "eco_40_60": "Eco 40-60",
+                    "embathe": "Embathe",
+                    "enzyme": "Enzym",
+                    "fast": "Snel",
+                    "fast_dry": "Snel drogen",
+                    "fast_wash": "Snelwas",
+                    "fast_wash_30": "Snelwas 30 min",
+                    "fast_wash_60": "Snelwas 60 min",
+                    "fast_wash_min": "Snelwas min",
+                    "fiber": "Synthetisch",
+                    "fitness_clothes": "Fitnesskleding",
+                    "fresh_air": "Frisse lucht",
+                    "fresh_remove_wrinkle": "Opfrissen en kreuken verwijderen",
+                    "green_wool": "Groene wol",
+                    "heart_wash": "Heart wash",
+                    "insight_wash": "Insight wash",
+                    "intelligent": "Intelligent",
+                    "jacket": "Outdoorjassen",
+                    "jean": "Jeans",
+                    "kids": "Kinderen",
+                    "love": "Love",
+                    "memory": "Geheugen",
+                    "mink": "Nerts",
+                    "mixed_wash": "Gemengde was",
+                    "mixed_wash_min": "Gemengde was min",
+                    "mute": "Stil",
+                    "new_clothes_wash": "Nieuwe kleding wassen",
+                    "new_water_cotton": "Katoen en linnen",
+                    "night_fresh_wash": "Nachtelijke frisse was",
+                    "outdoor": "Outdoor",
+                    "prevent_allergy": "Allergiepreventie",
+                    "quick_wash": "Snelwas",
+                    "remove_mite_wash": "Huisstofmijt verwijderen",
+                    "rinsing_dehydration": "Spoelen en centrifugeren",
+                    "self_wash_5": "Zelfwas 5",
+                    "self_wash_min": "Zelfwas min",
+                    "shirt": "Overhemd",
+                    "silk": "Zijde",
+                    "silk_wash": "Zijdewas",
+                    "single_dehytration": "Alleen centrifugeren",
+                    "single_drying": "Alleen drogen",
+                    "soft_wash": "Zachte was",
+                    "specialist": "Specialist",
+                    "sport_clothes": "Sportkleding",
+                    "spring_autumn_wash": "Voorjaars-/najaarswas",
+                    "ssp": "SSP",
+                    "standard": "Standaard",
+                    "steam_care": "Stoomverzorging",
+                    "steam_sterilize_wash": "Wassen met stoomsterilisatie",
+                    "steep": "Weken",
+                    "sterilize_wash": "Sterilisatiewas",
+                    "stir": "Roeren",
+                    "summer_wash": "Zomerwas",
+                    "time_dry": "Drogen op tijd",
+                    "wash_and_dry": "Wassen en drogen",
+                    "wash_drying_60": "Wassen en drogen 60 min",
+                    "water_cold_wash": "Koude was",
+                    "water_cotton": "Water katoen",
+                    "water_eco": "Energiebesparing",
+                    "water_fast_wash_30": "Water snelwas 30",
+                    "water_fiber": "Synthetisch",
+                    "water_intelligent": "Slim wassen",
+                    "water_intense_wash": "Water intensieve was",
+                    "water_kids": "Water kinderen",
+                    "water_mixed_wash": "Gemengde was",
+                    "water_outdoor": "Water outdoor",
+                    "water_prevent_allergy": "Water allergiepreventie",
+                    "water_remove_mite_wash": "Huisstofmijt verwijderen",
+                    "water_ssp": "Water SSP",
+                    "water_steep": "Weekwas",
+                    "water_underwear": "Ondergoed",
+                    "winter_wash": "Winterwas",
+                    "wool": "Wol"
+                }
+            },
+            "wash_progress": {
+                "name": "Wasvoortgang",
+                "state": {
+                    "dry": "Drogen",
+                    "hi_speed_spin": "Centrifugeren op hoge snelheid",
+                    "idle": "Inactief",
+                    "pre_wash": "Voorwassen",
+                    "rinse": "Spoelen",
+                    "soak": "Aan het weken",
+                    "spin": "Centrifugeren",
+                    "wash": "Aan het wassen",
+                    "weight": "Aan het wegen"
+                }
+            },
+            "wash_strength": {
+                "name": "Wassterkte",
+                "state": {
+                    "medium": "Gemiddeld",
+                    "none": "Geen",
+                    "strong": "Sterk",
+                    "weak": "Zwak"
+                }
+            },
+            "wash_time": {
+                "name": "Wastijd"
+            },
+            "water_consumption": {
+                "name": "Waterverbruik"
+            },
+            "water_consumption_average": {
+                "name": "Gemiddeld waterverbruik"
+            },
+            "water_consumption_big": {
+                "name": "Totaal waterverbruik"
+            },
+            "water_level": {
+                "name": "Waterpeil",
+                "state": {
+                    "4": "4",
+                    "auto": "Automatisch",
+                    "high": "Hoog",
+                    "low": "Laag",
+                    "mid": "Gemiddeld"
+                }
+            },
+            "water_temperature": {
+                "name": "Watertemperatuur"
+            }
+        },
+        "switch": {
+            "ai_switch": {
+                "name": "AI-schakelaar"
+            },
+            "anion": {
+                "name": "Anion"
+            },
+            "aux_heating": {
+                "name": "Hulpverwarming"
+            },
+            "child_lock": {
+                "name": "Kinderslot"
+            },
+            "disinfect": {
+                "name": "Desinfecteren"
+            },
+            "megawater": {
+                "name": "Mega Water"
+            },
+            "memo_u": {
+                "name": "Memo-U"
+            },
+            "night_light": {
+                "name": "Nachtlampje"
+            },
+            "out_silent": {
+                "name": "Stille modus buitenunit"
+            },
+            "power": {
+                "name": "Aan/uit"
+            },
+            "prompt_tone": {
+                "name": "Meldingstoon"
+            },
+            "protection": {
+                "name": "Bescherming"
+            },
+            "pump": {
+                "name": "Pomp"
+            },
+            "running": {
+                "name": "Actief"
+            },
+            "screen_display": {
+                "name": "Schermweergave"
+            },
+            "self_clean": {
+                "name": "Zelfreiniging"
+            },
+            "smart_eye": {
+                "name": "Smart eye"
+            },
+            "sound": {
+                "name": "Geluid"
+            },
+            "sterilization": {
+                "name": "Sterilisatie"
+            },
+            "tbh": {
+                "name": "TBH"
+            },
+            "variable_heating": {
+                "name": "Variabele verwarming"
+            },
+            "whole_tank_heating": {
+                "name": "Hele tank verwarmen"
+            },
+            "zone1_curve": {
+                "name": "Curve zone 1"
+            },
+            "zone2_curve": {
+                "name": "Curve zone 2"
+            }
+        },
+        "time": {
+            "timing_regeneration": {
+                "name": "Regeneratietijd"
+            }
+        },
+        "water_heater": {
+            "water_heater_bathing": {
+                "name": "Boiler badwater"
+            },
+            "water_heater_heating": {
+                "name": "Boiler verwarming"
+            }
+        }
+    },
+    "exceptions": {
+        "device_communication_error": {
+            "message": "Fout bij communicatie met het apparaat: {error}"
+        },
+        "e1_device_off": {
+            "message": "Zet de vaatwasser aan voordat je een wasprogramma start."
+        },
+        "unable_connect_device": {
+            "message": "Kan geen verbinding maken met apparaat {device_id}"
+        },
+        "unable_initialize_device": {
+            "message": "Kan apparaat niet initialiseren"
+        },
+        "unsupported_hvac_mode": {
+            "message": "De HVAC-modus {hvac_mode} wordt door dit apparaat niet ondersteund."
+        }
+    },
+    "selector": {
+        "login_mode": {
+            "options": {
+                "account": "Je accountgegevens",
+                "preset": "Vooraf ingestelde cloudgegevens"
+            }
+        }
+    }
+}

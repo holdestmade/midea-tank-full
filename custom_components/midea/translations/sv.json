@@ -1,0 +1,1188 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Enheten \u00e4r redan konfigurerad"
+        },
+        "error": {
+            "account_locked": "F\u00f6r m\u00e5nga misslyckade inloggningsf\u00f6rs\u00f6k. V\u00e4nta cirka fem minuter innan du f\u00f6rs\u00f6ker igen. (felkod {error_code})",
+            "cloud_error": "Midea-molnet returnerade ett fel. Kontrollera loggarna f\u00f6r mer information och f\u00f6rs\u00f6k igen. (felkod {error_code})",
+            "cloud_session_expired": "Inloggningssessionen till Midea-molnet \u00e4r inte l\u00e4ngre giltig. F\u00f6rs\u00f6k igen. (felkod {error_code})",
+            "device_auth_failed": "Det gick inte att ansluta med den angivna konfigurationen",
+            "device_not_registered": "Det h\u00e4r Midea-molnkontot saknar beh\u00f6righet f\u00f6r den h\u00e4r enheten. Enheten \u00e4r registrerad p\u00e5 ett annat konto. (felkod {error_code})",
+            "invalid_auth": "Ogiltig autentisering (felkod {error_code})",
+            "invalid_cloud_server": "Det h\u00e4r kontot \u00e4r inte registrerat p\u00e5 den valda molnservern. V\u00e4lj den server d\u00e4r kontot skapades. (felkod {error_code})",
+            "invalid_device_id_for_ip": "Enhets-ID:t matchar inte den valda IP-adressen",
+            "invalid_device_ip": "Det gick inte att hitta en enhet som st\u00f6ds p\u00e5 den h\u00e4r IP-adressen",
+            "invalid_token": "Token och nyckel m\u00e5ste vara giltiga hexadecimala str\u00e4ngar",
+            "ip_address_mismatch": "IP-adressen matchar inte den uppt\u00e4ckta enheten",
+            "login_failed": "Det gick inte att logga in p\u00e5 den valda molnservern",
+            "no_devices": "Inga enheter hittades",
+            "preset_login_failed": "Det gick inte att logga in med det f\u00f6rinst\u00e4llda kontot",
+            "protocol_mismatch": "Protokollet matchar inte den uppt\u00e4ckta enheten",
+            "token_unavailable": "Det gick inte att h\u00e4mta en giltig token och nyckel fr\u00e5n molnet",
+            "too_many_logged_in_devices": "Det finns f\u00f6r m\u00e5nga aktiva inloggningar p\u00e5 Midea-molnkontot. Logga ut fr\u00e5n Midea-appen p\u00e5 andra enheter och f\u00f6rs\u00f6k igen. (felkod {error_code})",
+            "type_mismatch": "Typen matchar inte den uppt\u00e4ckta enheten"
+        },
+        "step": {
+            "auth_method": {
+                "data": {
+                    "login_mode": "Inloggningsl\u00e4ge"
+                },
+                "data_description": {
+                    "login_mode": "S\u00e5 autentiserar du dig mot Mideas molntj\u00e4nst"
+                },
+                "description": "V\u00e4lj hur du vill autentisera dig.",
+                "title": "Autentisering"
+            },
+            "auto": {
+                "data": {
+                    "device": "Enhet"
+                },
+                "data_description": {
+                    "device": "V\u00e4lj den uppt\u00e4ckta enheten att konfigurera"
+                },
+                "title": "V\u00e4lj en uppt\u00e4ckt enhet"
+            },
+            "list": {
+                "description": "{table}",
+                "title": "Uppt\u00e4ckta apparater"
+            },
+            "login_credentials": {
+                "data": {
+                    "account": "Konto",
+                    "password": "L\u00f6senord",
+                    "server": "Server"
+                },
+                "data_description": {
+                    "account": "Anv\u00e4ndarnamn eller e-postadress f\u00f6r ditt Midea-molnkonto",
+                    "password": "L\u00f6senordet till ditt Midea-molnkonto. H\u00f6gst 20 tecken.",
+                    "server": "Mideas molnserver f\u00f6r din region"
+                },
+                "title": "Molninloggning"
+            },
+            "manually": {
+                "data": {
+                    "device_id": "Enhets-ID",
+                    "ip_address": "IP-adress",
+                    "key": "Nyckel",
+                    "model": "Modell",
+                    "port": "Port",
+                    "protocol": "Protokoll",
+                    "subtype": "Subtyp",
+                    "token": "Token",
+                    "type": "Typ"
+                },
+                "data_description": {
+                    "device_id": "Enhets-ID:t f\u00f6r din Midea-apparat",
+                    "ip_address": "Den lokala IP-adressen f\u00f6r din Midea-apparat",
+                    "key": "Nyckeln till din Midea-apparat (hexadecimal str\u00e4ng)",
+                    "model": "Modellen p\u00e5 din Midea-apparat",
+                    "port": "Den lokala porten som anv\u00e4nds av din Midea-apparat",
+                    "protocol": "Protokollet som anv\u00e4nds av din Midea-apparat",
+                    "subtype": "Subtypen f\u00f6r din Midea-apparat",
+                    "token": "Token f\u00f6r din Midea-apparat (hexadecimal str\u00e4ng)",
+                    "type": "Typen av din Midea-apparat"
+                },
+                "title": "Konfigurera manuellt"
+            },
+            "reconfigure": {
+                "data": {
+                    "ip_address": "IP-adress"
+                },
+                "data_description": {
+                    "ip_address": "Den lokala IP-adressen f\u00f6r din Midea-apparat"
+                },
+                "title": "Ange enhetens nya IP-adress"
+            },
+            "search": {
+                "data": {
+                    "ip_address": "IP-adress"
+                },
+                "data_description": {
+                    "ip_address": "Ange \u201dauto\u201d f\u00f6r att skanna n\u00e4tverket eller ange en specifik IP-adress"
+                },
+                "title": "S\u00f6k enheter"
+            },
+            "user": {
+                "menu_options": {
+                    "list": "Lista endast alla apparater",
+                    "manually": "Konfigurera manuellt",
+                    "search": "S\u00f6k automatiskt"
+                },
+                "title": "Konfigurera Midea"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "arofene_link": {
+                "name": "Formaldehyd"
+            },
+            "child_lock": {
+                "name": "Barnl\u00e5s"
+            },
+            "door_warn": {
+                "name": "D\u00f6rrvarning"
+            },
+            "fall_asleep_status": {
+                "name": "Insomning"
+            },
+            "filter_cleaning_reminder": {
+                "name": "Filterreng\u00f6ring"
+            },
+            "freezer_door": {
+                "name": "Frysd\u00f6rr"
+            },
+            "freezer_door_overtime": {
+                "name": "Frysd\u00f6rren har varit \u00f6ppen f\u00f6r l\u00e4nge"
+            },
+            "full_dust": {
+                "name": "Dammbeh\u00e5llare full"
+            },
+            "header_exist": {
+                "name": "Header"
+            },
+            "heating": {
+                "name": "Uppv\u00e4rmning"
+            },
+            "keep_warm": {
+                "name": "H\u00e5ll varm"
+            },
+            "led_status": {
+                "name": "LED"
+            },
+            "night_mode": {
+                "name": "Nattl\u00e4ge"
+            },
+            "protection": {
+                "name": "Skydd"
+            },
+            "refrigerator_door": {
+                "name": "Kylsk\u00e5psd\u00f6rr"
+            },
+            "refrigerator_door_overtime": {
+                "name": "Kylsk\u00e5psd\u00f6rren har varit \u00f6ppen f\u00f6r l\u00e4nge"
+            },
+            "rinse_aid": {
+                "name": "Sk\u00f6ljmedel"
+            },
+            "salt": {
+                "name": "Salt"
+            },
+            "screen_status": {
+                "name": "Sk\u00e4rm"
+            },
+            "tank_full": {
+                "name": "Full tank"
+            },
+            "water_pump_running": {
+                "name": "Vattenpump i drift"
+            }
+        },
+        "button": {
+            "reset_filter": {
+                "name": "\u00c5terst\u00e4ll filterr\u00e4knare"
+            },
+            "start": {
+                "name": "Start"
+            }
+        },
+        "climate": {
+            "climate": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "full": "Full hastighet",
+                            "silent": "Tyst"
+                        }
+                    }
+                }
+            },
+            "climate_zone1": {
+                "name": "Zon 1 termostat"
+            },
+            "climate_zone2": {
+                "name": "Zon 2 termostat"
+            }
+        },
+        "fan": {
+            "fan": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "baby": "Babyl\u00e4ge",
+                            "circulation": "Cirkulation",
+                            "comfort": "Komfort",
+                            "customize": "Anpassat",
+                            "eco": "Eko",
+                            "induction": "Induktion",
+                            "natural": "Naturligt",
+                            "silent": "Tyst",
+                            "sleep": "Sovl\u00e4ge",
+                            "smart": "Smart",
+                            "soft": "Mjukt",
+                            "strong": "Starkt",
+                            "warm": "Varmt"
+                        }
+                    }
+                }
+            }
+        },
+        "humidifier": {
+            "humidifier": {
+                "state_attributes": {
+                    "mode": {
+                        "state": {
+                            "auto": "Auto",
+                            "bed_room": "Sovrum",
+                            "clothes_dry": "Torkning av kl\u00e4der",
+                            "continuous": "Kontinuerlig",
+                            "kitchen": "K\u00f6k",
+                            "living_room": "Vardagsrum",
+                            "manual": "Manuell",
+                            "shoes_dry": "Torkning av skor",
+                            "silent": "Tyst",
+                            "sleep": "S\u00f6mnl\u00e4ge"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "state_attributes": {
+                    "effect": {
+                        "state": {
+                            "cinema": "Bio",
+                            "living": "Vardagsrum",
+                            "mildly": "Milt",
+                            "night": "Natt",
+                            "reading": "L\u00e4sl\u00e4ge"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "dry_level": {
+                "name": "Torrhetsniv\u00e5"
+            },
+            "flushing_days": {
+                "name": "Spolningsintervall"
+            },
+            "heating_level": {
+                "name": "V\u00e4rmeniv\u00e5"
+            },
+            "leak_water_protection_value": {
+                "name": "L\u00e4ckageskyddets gr\u00e4nsv\u00e4rde"
+            },
+            "salt_setting": {
+                "name": "Saltinst\u00e4llning"
+            },
+            "seat_temp_level": {
+                "name": "Temperaturniv\u00e5 f\u00f6r sitsen"
+            },
+            "vacation_days": {
+                "name": "Semesterdagar"
+            },
+            "water_hardness": {
+                "name": "Vattenh\u00e5rdhet"
+            },
+            "water_temp_level": {
+                "name": "Temperaturniv\u00e5 f\u00f6r vattnet"
+            }
+        },
+        "select": {
+            "detect_mode": {
+                "name": "Detekteringsl\u00e4ge",
+                "state": {
+                    "methanal": "Formaldehyd",
+                    "off": "Av",
+                    "pm_25": "PM2,5"
+                }
+            },
+            "direction": {
+                "name": "Riktning",
+                "state": {
+                    "oscillate": "Oscillera"
+                }
+            },
+            "fan_speed": {
+                "name": "Fl\u00e4kthastighet",
+                "state": {
+                    "auto": "Auto",
+                    "high": "H\u00f6g",
+                    "low": "L\u00e5g",
+                    "lowest": "L\u00e4gsta",
+                    "medium": "Medel",
+                    "off": "Av",
+                    "standby": "Standby"
+                }
+            },
+            "mode": {
+                "name": "L\u00e4ge",
+                "state": {
+                    "auto": "Auto",
+                    "fast": "Snabb",
+                    "manual": "Manuell",
+                    "sleep": "Sovl\u00e4ge",
+                    "smoke": "R\u00f6kl\u00e4ge",
+                    "standby": "Standby"
+                }
+            },
+            "oscillation_angle": {
+                "name": "Oscillationsvinkel",
+                "state": {
+                    "off": "Av"
+                }
+            },
+            "oscillation_mode": {
+                "name": "Oscillationsl\u00e4ge",
+                "state": {
+                    "both": "B\u00e5da",
+                    "curve_8": "Kurva 8",
+                    "curve_w": "Kurva W",
+                    "off": "Av",
+                    "oscillation": "Sv\u00e4ngning",
+                    "reserved": "Reserverad",
+                    "tilting": "Lutning"
+                }
+            },
+            "rate_select": {
+                "name": "Effektbegr\u00e4nsning"
+            },
+            "screen_display": {
+                "name": "Sk\u00e4rmens ljusstyrka",
+                "state": {
+                    "bright": "Starkt",
+                    "dim": "D\u00e4mpad",
+                    "off": "Av"
+                }
+            },
+            "silent_level": {
+                "name": "Tysthetsniv\u00e5",
+                "state": {
+                    "off": "Av",
+                    "silent": "Tyst",
+                    "super_silent": "Mycket tyst"
+                }
+            },
+            "tilting_angle": {
+                "name": "Lutningsvinkel",
+                "state": {
+                    "minus_60": "Minus 60",
+                    "off": "Av",
+                    "plus_60": "Plus 60"
+                }
+            },
+            "water_level_set": {
+                "name": "Inst\u00e4llning av vattenniv\u00e5"
+            },
+            "wind_lr_angle": {
+                "name": "Horisontellt luftfl\u00f6de",
+                "state": {
+                    "left": "V\u00e4nster",
+                    "left_mid": "Mitten v\u00e4nster",
+                    "middle": "Mitten",
+                    "off": "Av",
+                    "right": "H\u00f6ger",
+                    "right_mid": "Mitten h\u00f6ger"
+                }
+            },
+            "wind_ud_angle": {
+                "name": "Vertikalt luftfl\u00f6de",
+                "state": {
+                    "down": "Ner",
+                    "down_mid": "Nedre mittl\u00e4ge",
+                    "middle": "Mitten",
+                    "off": "Av",
+                    "up": "Upp",
+                    "up_mid": "\u00d6vre mittl\u00e4ge"
+                }
+            }
+        },
+        "sensor": {
+            "bathing_leaving_temperature": {
+                "name": "Temperatur p\u00e5 utg\u00e5ende tappvarmvatten"
+            },
+            "bottom_compartment_temperature": {
+                "name": "Bottenfackets temperatur"
+            },
+            "bottom_temperature": {
+                "name": "Bottentemperatur"
+            },
+            "compressor_current": {
+                "name": "Kompressorstr\u00f6m"
+            },
+            "compressor_frequency": {
+                "name": "Kompressorfrekvens"
+            },
+            "compressor_power": {
+                "name": "Kompressoreffekt"
+            },
+            "compressor_temperature": {
+                "name": "Kompressortemperatur"
+            },
+            "compressor_voltage": {
+                "name": "Kompressorsp\u00e4nning"
+            },
+            "condenser_temperature": {
+                "name": "Kondensortemperatur"
+            },
+            "cooking_mode": {
+                "name": "Tillagningsl\u00e4ge",
+                "state": {
+                    "above_tube": "\u00d6vergrill",
+                    "auto": "Automatiskt program",
+                    "baby_egg": "\u00c4gg f\u00f6r sp\u00e4dbarn",
+                    "baby_fruit": "Frukt f\u00f6r sp\u00e4dbarn",
+                    "baby_milk": "Mj\u00f6lk f\u00f6r sp\u00e4dbarn",
+                    "bake_cake": "Baka kaka",
+                    "bake_cookies": "Baka kakor",
+                    "bake_ribs": "Baka revbensspj\u00e4ll",
+                    "bake_shrimp": "Baka r\u00e4kor",
+                    "bake_swing": "Bakningssv\u00e4ng",
+                    "baking": "Bakning",
+                    "brittle": "Kn\u00e4ck",
+                    "bun": "Bulle",
+                    "carrots": "Mor\u00f6tter",
+                    "chicken_block": "Kycklingbitar",
+                    "chicken_soup": "Kycklingsoppa",
+                    "coconut_sogo": "Kokossago",
+                    "code_to_hot": "Kall till varm",
+                    "coix_bean": "T\u00e5rgr\u00e4sfr\u00f6n",
+                    "dumplings": "Dumplings",
+                    "egg": "\u00c4gg",
+                    "fans_scallops": "Pilgrimsmusslor med glasnudlar",
+                    "fast_hot": "Snabb uppv\u00e4rmning",
+                    "fast_soup": "Snabbsoppa",
+                    "fast_steam": "Snabb \u00e5ngkokning",
+                    "ferment": "Fermentera",
+                    "frozen_food": "Fryst mat",
+                    "hot_steam": "Het \u00e5nga",
+                    "humidity_auto": "Automatiskt fuktprogram",
+                    "instant_noodle": "Snabbnudlar",
+                    "jujube_longan": "Jujubefrukt och longan",
+                    "kebab": "Kebab",
+                    "lotus_seed": "Lotusfr\u00f6n",
+                    "meat": "K\u00f6tt",
+                    "meat_eggplant": "K\u00f6tt med aubergine",
+                    "meat_tofu": "K\u00f6tt med tofu",
+                    "metal_sterilize": "Sterilisera metall",
+                    "microwave": "Mikrov\u00e5gsugn",
+                    "milk_coffee": "Mj\u00f6lkkaffe",
+                    "none": "Ingen",
+                    "papaya_milk": "Papayamj\u00f6lk",
+                    "pearl_meat": "P\u00e4rlk\u00f6tt",
+                    "popcorn": "Popcorn",
+                    "porridge": "Gr\u00f6t",
+                    "pre_hot": "F\u00f6rv\u00e4rm",
+                    "pumpkin": "Pumpa",
+                    "pure_steam": "Ren \u00e5nga",
+                    "pure_steam_fish": "\u00c5ngkokad fisk",
+                    "remove_odor": "Ta bort lukt",
+                    "rice": "Ris",
+                    "roast": "Stek",
+                    "sauerkraut_fish": "Fisk med surk\u00e5l",
+                    "sausage": "Korv",
+                    "sauted_meat": "Stekt k\u00f6tt",
+                    "scale_clean": "Avkalka",
+                    "sirloin": "Ryggbiff",
+                    "smart_clean": "Smart reng\u00f6ring",
+                    "smart_steam_fish": "Smart \u00e5ngkokad fisk",
+                    "snow_pear": "Sn\u00f6p\u00e4ron",
+                    "spicy_sausage": "Stark korv",
+                    "spicy_tofu": "Stark tofu",
+                    "steam_bun": "\u00c5ngbulle",
+                    "steam_corn": "\u00c5ngad majs",
+                    "steam_ribs": "\u00c5ngade revbensspj\u00e4ll",
+                    "steam_seafood": "\u00c5ngade skaldjur",
+                    "sweet_potato": "S\u00f6tpotatis",
+                    "time_unfreeze": "Tidstyrd upptining",
+                    "tofu": "Tofu",
+                    "unfreeze": "Tina upp",
+                    "vegetable": "Gr\u00f6nsaker",
+                    "warm": "Varmh\u00e5llning",
+                    "wing": "Kycklingvinge"
+                }
+            },
+            "current_energy_consumption": {
+                "name": "Nuvarande energif\u00f6rbrukning"
+            },
+            "dehydration_level": {
+                "name": "Centrifugeringsniv\u00e5",
+                "state": {
+                    "high": "H\u00f6g",
+                    "low": "L\u00e5g",
+                    "medium": "Medel",
+                    "none": "Ingen"
+                }
+            },
+            "dehydration_speed": {
+                "name": "Centrifugeringshastighet"
+            },
+            "dehydration_time": {
+                "name": "Centrifugeringstid"
+            },
+            "detergent": {
+                "name": "Tv\u00e4ttmedel",
+                "state": {
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Otillr\u00e4ckligt",
+                    "less": "Mindre",
+                    "medium": "Medel",
+                    "more": "Mer",
+                    "no": "Ingen"
+                }
+            },
+            "discharge_pipe_temperature": {
+                "name": "Utloppsr\u00f6rstemperatur"
+            },
+            "dry_program": {
+                "name": "Torkprogram",
+                "state": {
+                    "air_wash": "Lufttv\u00e4tt",
+                    "baby_clothes": "Babykl\u00e4der",
+                    "bed_clothes": "S\u00e4ngkl\u00e4der",
+                    "bedsheet": "Lakan",
+                    "big": "Stora plagg",
+                    "big_60": "Skrymmande plagg 60 min",
+                    "big_dry": "Torkning av stora plagg",
+                    "bracket_dry": "Torkning p\u00e5 torkst\u00e4llning",
+                    "bucket_self_clean": "Trumreng\u00f6ring",
+                    "cold_air_fresh_air": "Uppfr\u00e4schning med kall luft",
+                    "cotton": "Bomull och linne",
+                    "dehumidification": "Avfuktning",
+                    "dehumidify": "Avfukta",
+                    "down_jacket": "Dunjacka",
+                    "eco_dry": "Eko-torkning",
+                    "enzyme": "Enzym",
+                    "fiber": "Syntet",
+                    "fixed_time_dry": "Tidsinst\u00e4lld torkning",
+                    "four_piece_suit": "S\u00e4ngkl\u00e4der",
+                    "fresh_air": "Uppfr\u00e4schning med luft",
+                    "fresh_remove_smell": "Uppfr\u00e4schning och luktborttagning",
+                    "hot_air_dry": "Varmluftstorkning",
+                    "intelligent_dry": "Intelligent torkning",
+                    "jean": "Jeans",
+                    "little_fast_dry": "Snabbtorkning f\u00f6r sm\u00e5 m\u00e4ngder",
+                    "low_temp_dry": "L\u00e5gtemperaturtorkning",
+                    "mixed_wash": "Blandad tv\u00e4tt",
+                    "night_dry": "Nattorkning",
+                    "outdoor": "Friluftskl\u00e4der",
+                    "plush": "Plysch",
+                    "quick_dry": "Snabbtorkning",
+                    "quick_dry_20": "Snabbtorkning 20 min",
+                    "quick_dry_30": "Snabbtorkning 30 min",
+                    "shirt": "Skjorta",
+                    "silk": "Silke",
+                    "small_piece_dry": "Torkning av sm\u00e5 plagg",
+                    "smart_dry": "Smart torkning",
+                    "sport_clothes": "Sportkl\u00e4der",
+                    "standard": "Standard",
+                    "steam_care": "\u00c5ngv\u00e5rd",
+                    "steam_no_iron": "\u00c5nga utan strykning",
+                    "steam_sterilize": "\u00c5ngsterilisering",
+                    "sterilize": "Sterilisering",
+                    "sun_quilt": "V\u00e4dring av t\u00e4cke",
+                    "towel": "Handduk",
+                    "underwear": "Underkl\u00e4der",
+                    "warm_clothes": "Varma kl\u00e4der",
+                    "western_trouser": "Finbyxor",
+                    "wool": "Ull",
+                    "wool_nurse": "Yllev\u00e5rd"
+                }
+            },
+            "dry_temperature": {
+                "name": "Torktemperatur"
+            },
+            "energy_consumption_24h": {
+                "name": "Energif\u00f6rbrukning de senaste 24 timmarna"
+            },
+            "evaporator_temperature": {
+                "name": "F\u00f6r\u00e5ngarens temperatur"
+            },
+            "filter_available_days": {
+                "name": "Dagar kvar f\u00f6r filter {filter_number}"
+            },
+            "filter_life": {
+                "name": "Filterlivsl\u00e4ngd"
+            },
+            "filter_life_level": {
+                "name": "Livsl\u00e4ngd f\u00f6r filter {filter_number}"
+            },
+            "fire_power": {
+                "name": "Effektniv\u00e5",
+                "state": {
+                    "high": "H\u00f6g",
+                    "low": "L\u00e5g",
+                    "medium": "Medel",
+                    "medium_high": "Medelh\u00f6g",
+                    "medium_low": "Medell\u00e5g"
+                }
+            },
+            "flex_zone_actual_temp": {
+                "name": "Flexzonens faktiska temperatur"
+            },
+            "flex_zone_setting_temp": {
+                "name": "Flexzonens inst\u00e4llda temperatur"
+            },
+            "flow_rate": {
+                "name": "Fl\u00f6de"
+            },
+            "freezer_actual_temp": {
+                "name": "Frysens faktiska temperatur"
+            },
+            "freezer_setting_temp": {
+                "name": "Frysens inst\u00e4llda temperatur"
+            },
+            "hcho": {
+                "name": "Formaldehyd"
+            },
+            "heating_leaving_temperature": {
+                "name": "Utg\u00e5ende v\u00e4rmetemperatur"
+            },
+            "heating_power": {
+                "name": "V\u00e4rmeeffekt"
+            },
+            "humidity_compensate": {
+                "name": "Fuktighetskompensation"
+            },
+            "humidity_raw": {
+                "name": "Uppm\u00e4tt luftfuktighet"
+            },
+            "in_tds": {
+                "name": "TDS-v\u00e4rde p\u00e5 inkommande vatten"
+            },
+            "indoor_coil_temperature": {
+                "name": "Inomhusbatteriets temperatur"
+            },
+            "indoor_fan_speed": {
+                "name": "Inomhusfl\u00e4ktens hastighet"
+            },
+            "indoor_humidity": {
+                "name": "Inomhusluftfuktighet"
+            },
+            "indoor_temperature": {
+                "name": "Inomhustemperatur"
+            },
+            "keep_warm_time": {
+                "name": "Varmh\u00e5llningstid"
+            },
+            "middle_compartment_temperature": {
+                "name": "Mellanfackets temperatur"
+            },
+            "mode": {
+                "name": "L\u00e4ge",
+                "state": {
+                    "appetizing_congee": "Risgr\u00f6t",
+                    "assorte_rice": "Blandat ris",
+                    "baby_congee": "Risgr\u00f6t f\u00f6r sp\u00e4dbarn",
+                    "baby_rice": "Ris f\u00f6r sp\u00e4dbarn",
+                    "baby_side": "Barnmat",
+                    "bean_rice_congee": "B\u00f6n- och risgr\u00f6t",
+                    "black_buckwheat_rice": "Ris med svart bovete",
+                    "boil_congee": "Koka risgr\u00f6t",
+                    "boil_egg": "Koka \u00e4gg",
+                    "canton_soup": "Kantonsoppa",
+                    "chop": "Hacka",
+                    "clean": "Reng\u00f6r",
+                    "coarse_congee": "Grovkornig risgr\u00f6t",
+                    "coarse_rice": "Grovkornigt ris",
+                    "congee_coup": "Rissoppa",
+                    "cook_congee": "Koka risgr\u00f6t",
+                    "cook_rice": "Koka ris",
+                    "cook_soup": "Koka soppa",
+                    "corn": "Majs",
+                    "corn_congee": "Majsgr\u00f6t",
+                    "crispy_rice": "Krispigt ris",
+                    "delicious_steam": "L\u00e4cker \u00e5nga",
+                    "diy": "DIY",
+                    "earthen_pot_congee": "Risgr\u00f6t i lergryta",
+                    "egg": "\u00c4gg",
+                    "egg_custard": "\u00c4ggkr\u00e4m",
+                    "eight_treasures_congee": "Risgr\u00f6t med \u00e5tta skatter",
+                    "eight_treasures_rice": "Ris med \u00e5tta skatter",
+                    "essence_rice": "Essensris",
+                    "factory_test": "Fabrikstest",
+                    "fast_boil": "Snabbkoka",
+                    "fast_congee": "Snabbkokad risgr\u00f6t",
+                    "fast_cook_rice": "Snabbkokat ris",
+                    "fast_rice": "Snabbkokt ris",
+                    "few_rice": "Liten portion ris",
+                    "firewood_rice": "Vedris",
+                    "five_ceeals_rice": "Ris med fem s\u00e4desslag",
+                    "four_color_vegetables": "Gr\u00f6nsaker i fyra f\u00e4rger",
+                    "fragrant_dense_congee": "V\u00e4ldoftande tjock risgr\u00f6t",
+                    "fragrant_rice": "Doftande ris",
+                    "fruit_vegetable_paste": "Frukt- och gr\u00f6nsakspur\u00e9",
+                    "green_buckwheat_rice": "Ris med gr\u00f6nt bovete",
+                    "gruel": "V\u00e4lling",
+                    "heat_rice": "V\u00e4rm riset",
+                    "hot_fast_rice": "Snabbv\u00e4rmt ris",
+                    "hot_spring_egg": "Onsen\u00e4gg",
+                    "infant_congee": "Risgr\u00f6t f\u00f6r sp\u00e4dbarn",
+                    "iron_pan_rice": "J\u00e4rnpannris",
+                    "keep_fresh": "H\u00e5ll maten f\u00e4rsk",
+                    "keep_warm": "H\u00e5ll varmt",
+                    "low_sugar_rice": "Ris med l\u00e5g sockerhalt",
+                    "luscious_boiled": "L\u00e4ckert kokt",
+                    "luscious_rice": "L\u00e4ckert ris",
+                    "make_cake": "Baka t\u00e5rta",
+                    "millet_congee": "Hirsgr\u00f6t",
+                    "millet_mixed_rice": "Risblandning med hirs",
+                    "no_water_treat": "Ingen vattenbehandling",
+                    "normal": "Normal",
+                    "normal_continus": "Normal kontinuerlig",
+                    "northeast_stew": "Gryta fr\u00e5n nord\u00f6stra Kina",
+                    "nutrition_stew": "N\u00e4ringsrik gryta",
+                    "older_rice": "\u00c4ldre ris",
+                    "olla_pan_rice": "Olla pan-ris",
+                    "one_two_cook": "Ett tv\u00e5 laga mat",
+                    "online_celebrity_rice": "Online celebrity-ris",
+                    "original_steame": "Original \u00e5nga",
+                    "pork_porridge": "Risgr\u00f6t med fl\u00e4sk",
+                    "pottery_jar_soup": "Soppa i lergryta",
+                    "quick_freeze_bun": "Snabbfryst bulle",
+                    "red_potato": "R\u00f6d potatis",
+                    "regimen_congee": "Regimen-risgr\u00f6t",
+                    "regimen_soup": "Regimen-soppa",
+                    "reserve": "Reserv",
+                    "resveratrol_rice": "Resveratrolris",
+                    "rice_paste": "Rispasta",
+                    "rice_soup": "Rissoppa",
+                    "rice_wine": "Risvin",
+                    "roughage_rice": "Fiberrikt ris",
+                    "service": "Service",
+                    "shelled_rice": "Skalat ris",
+                    "smart": "Smart",
+                    "soup_rice": "Soppris",
+                    "sprout_rice": "Groddat ris",
+                    "standard_cook_rice": "Normalkokning av ris",
+                    "steam_corn": "\u00c5ngkoka majs",
+                    "steam_egg": "\u00c5ngkoka \u00e4gg",
+                    "steam_red_potato": "\u00c5ngad r\u00f6d potatis",
+                    "steam_ribs": "\u00c5ngkoka revbensspj\u00e4ll",
+                    "steame_fish": "\u00c5ngkokt fisk",
+                    "steep_rice": "Bl\u00f6tl\u00e4ggning av ris",
+                    "stew_soup": "Grytsoppa",
+                    "stewing": "Grytkokning",
+                    "stone_bowl_rice": "Ris i stengryta",
+                    "sushi_rice": "Sushiris",
+                    "trichromatic_coarse_grain": "Trikromatisk grovkornig",
+                    "uncap_boil": "Koka utan lock",
+                    "vegetable_porridge": "Gr\u00f6nsaksgr\u00f6t",
+                    "vegetable_rice": "Gr\u00f6nsaksris",
+                    "warm_milk": "V\u00e4rm mj\u00f6lk",
+                    "yellow_wheat_rice": "Gult veteris",
+                    "yoghourt": "Yoghurt"
+                }
+            },
+            "out_tds": {
+                "name": "TDS-v\u00e4rde p\u00e5 utg\u00e5ende vatten"
+            },
+            "outdoor_temperature": {
+                "name": "Utomhustemperatur"
+            },
+            "pmv": {
+                "name": "F\u00f6rv\u00e4ntat medelutl\u00e5tande (PMV)"
+            },
+            "realtime_power": {
+                "name": "Effekt i realtid"
+            },
+            "refrigerator_actual_temp": {
+                "name": "Kylsk\u00e5pets faktiska temperatur"
+            },
+            "refrigerator_setting_temp": {
+                "name": "Kylsk\u00e5pets inst\u00e4llda temperatur"
+            },
+            "remaining_days": {
+                "name": "\u00c5terst\u00e5ende dagar"
+            },
+            "right_flex_zone_actual_temp": {
+                "name": "H\u00f6gra flexzonens faktiska temperatur"
+            },
+            "right_flex_zone_setting_temp": {
+                "name": "H\u00f6gra flexzonens inst\u00e4llda temperatur"
+            },
+            "salt_available": {
+                "name": "Salt tillg\u00e4ngligt"
+            },
+            "seat_temperature": {
+                "name": "S\u00e4testemperatur"
+            },
+            "soak_time": {
+                "name": "Bl\u00f6tl\u00e4ggningstid"
+            },
+            "softener": {
+                "name": "Sk\u00f6ljmedel",
+                "state": {
+                    "3": "3",
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Otillr\u00e4ckligt",
+                    "intelligent": "Intelligent",
+                    "no": "Ingen",
+                    "programed": "Programmerad"
+                }
+            },
+            "softwater_available": {
+                "name": "Mjukt vatten tillg\u00e4ngligt"
+            },
+            "status": {
+                "name": "Status",
+                "state": {
+                    "cancel": "Avbruten",
+                    "cloud": "Molnrecept",
+                    "delay": "F\u00f6rdr\u00f6jd",
+                    "delay_choosing": "V\u00e4ljer f\u00f6rdr\u00f6jning",
+                    "delay_pause": "F\u00f6rdr\u00f6jning pausad",
+                    "end": "Slut",
+                    "fault": "Fel",
+                    "finished": "Klar",
+                    "heat": "V\u00e4rmer",
+                    "idle": "Inaktiv",
+                    "order": "Schemalagd",
+                    "pause": "Pausad",
+                    "pause_cancel": "Paus avbruten",
+                    "paused": "Pausad",
+                    "prevent_wrinkle_end": "Skrynkelskydd avslutat",
+                    "reaction": "Reaktion",
+                    "save_power": "Energisparl\u00e4ge",
+                    "standby": "Vilol\u00e4ge",
+                    "start": "Start",
+                    "three": "Tre",
+                    "working": "Arbetar"
+                }
+            },
+            "tank_actual_temperature": {
+                "name": "Tanktemperatur"
+            },
+            "tank_level": {
+                "name": "Tankniv\u00e5"
+            },
+            "target_compressor_frequency": {
+                "name": "M\u00e5lfrekvens f\u00f6r kompressor"
+            },
+            "target_indoor_fan_speed": {
+                "name": "M\u00e5lhastighet f\u00f6r inomhusfl\u00e4kt"
+            },
+            "target_temperature": {
+                "name": "M\u00e5ltemperatur"
+            },
+            "temp_tw_in": {
+                "name": "Vatteninloppstemperatur"
+            },
+            "temp_tw_out": {
+                "name": "Vattenutloppstemperatur"
+            },
+            "temperature_compensate": {
+                "name": "Temperaturkompensation"
+            },
+            "temperature_raw": {
+                "name": "R\u00e5 temperatur"
+            },
+            "time_remaining": {
+                "name": "\u00c5terst\u00e5ende tid"
+            },
+            "top_compartment_temperature": {
+                "name": "\u00d6vre fackets temperatur"
+            },
+            "top_temperature": {
+                "name": "Topptemperatur"
+            },
+            "total_energy_consumption": {
+                "name": "Total energif\u00f6rbrukning"
+            },
+            "total_produced_energy": {
+                "name": "Total producerad energi"
+            },
+            "tvoc": {
+                "name": "TVOC"
+            },
+            "use_days": {
+                "name": "Anv\u00e4ndningsdagar"
+            },
+            "variable_mode": {
+                "name": "Variabelt l\u00e4ge",
+                "state": {
+                    "cold_drink": "Kall dryck",
+                    "dry_zone": "Torr zon",
+                    "freeze_warm": "Frysning / varmh\u00e5llning",
+                    "fresh_product": "F\u00e4rska r\u00e5varor",
+                    "none": "Ingen",
+                    "partial_freezing": "Delvis frysning",
+                    "soft_freezing": "Mjuk frysning",
+                    "zero_fresh": "F\u00e4rskzon 0 \u00b0C"
+                }
+            },
+            "wash_program": {
+                "name": "Tv\u00e4ttprogram",
+                "state": {
+                    "air_dry": "Lufttorkning",
+                    "air_wash": "Lufttv\u00e4tt",
+                    "allergy_care": "Allergiv\u00e5rd",
+                    "aromatherapy": "Aromaterapi",
+                    "baby_clothes": "Babykl\u00e4der",
+                    "baby_clothes_min": "Babykl\u00e4der min",
+                    "bath_towel": "Badhandduk",
+                    "big": "Stora plagg",
+                    "blanket": "Filt",
+                    "bucket_dry": "Torkning av beh\u00e5llare",
+                    "bucket_self_clean": "Trumreng\u00f6ring",
+                    "bulky": "Skrymmande plagg",
+                    "child": "Barn",
+                    "cold_wash": "Kalltv\u00e4tt",
+                    "color": "Kul\u00f6rtv\u00e4tt",
+                    "cook_wash": "Koktv\u00e4tt",
+                    "cotton": "Bomull och linne",
+                    "dehydration_min": "Centrifugering min",
+                    "diy0": "G\u00f6r det sj\u00e4lv 0",
+                    "diy2": "G\u00f6r-det-sj\u00e4lv 2",
+                    "down_jacket": "Dunjacka",
+                    "eco": "Eko",
+                    "eco_40_60": "Eko 40-60",
+                    "embathe": "Bad",
+                    "enzyme": "Enzymtv\u00e4tt",
+                    "fast": "Snabb",
+                    "fast_dry": "Snabbtorkning",
+                    "fast_wash": "Snabbtv\u00e4tt",
+                    "fast_wash_30": "Snabbtv\u00e4tt 30 min",
+                    "fast_wash_60": "Snabbtv\u00e4tt 60 min",
+                    "fast_wash_min": "Snabbtv\u00e4tt min",
+                    "fiber": "Syntet",
+                    "fitness_clothes": "Tr\u00e4ningskl\u00e4der",
+                    "fresh_air": "Uppfr\u00e4schning med luft",
+                    "fresh_remove_wrinkle": "Uppfr\u00e4schning f\u00f6r att ta bort skrynklor",
+                    "green_wool": "Gr\u00f6n ull",
+                    "heart_wash": "Hj\u00e4rttv\u00e4tt",
+                    "insight_wash": "Smart tv\u00e4tt",
+                    "intelligent": "Intelligent",
+                    "jacket": "Friluftsjackor",
+                    "jean": "Jeans",
+                    "kids": "Barn",
+                    "love": "K\u00e4rlek",
+                    "memory": "Minne",
+                    "mink": "Mink",
+                    "mixed_wash": "Blandad tv\u00e4tt",
+                    "mixed_wash_min": "Blandad tv\u00e4tt min",
+                    "mute": "Tyst",
+                    "new_clothes_wash": "Tv\u00e4tt av nya kl\u00e4der",
+                    "new_water_cotton": "Bomull och linne",
+                    "night_fresh_wash": "Nattv\u00e4tt med uppfr\u00e4schning",
+                    "outdoor": "Friluftskl\u00e4der",
+                    "prevent_allergy": "Allergif\u00f6rebyggande",
+                    "quick_wash": "Snabbtv\u00e4tt",
+                    "remove_mite_wash": "Kvalstertv\u00e4tt",
+                    "rinsing_dehydration": "Sk\u00f6ljning och centrifugering",
+                    "self_wash_5": "Sj\u00e4lvreng\u00f6ring 5",
+                    "self_wash_min": "Sj\u00e4lvreng\u00f6ring min",
+                    "shirt": "Skjorta",
+                    "silk": "Silke",
+                    "silk_wash": "Sidentv\u00e4tt",
+                    "single_dehytration": "Enbart centrifugering",
+                    "single_drying": "Enbart torkning",
+                    "soft_wash": "Skontv\u00e4tt",
+                    "specialist": "Specialist",
+                    "sport_clothes": "Sportkl\u00e4der",
+                    "spring_autumn_wash": "V\u00e5r- och h\u00f6sttv\u00e4tt",
+                    "ssp": "SSP",
+                    "standard": "Standard",
+                    "steam_care": "\u00c5ngv\u00e5rd",
+                    "steam_sterilize_wash": "\u00c5ngsteriliseringstv\u00e4tt",
+                    "steep": "Bl\u00f6tl\u00e4ggning",
+                    "sterilize_wash": "Steriliseringstv\u00e4tt",
+                    "stir": "Omr\u00f6rning",
+                    "summer_wash": "Sommartv\u00e4tt",
+                    "time_dry": "Tidsinst\u00e4lld torkning",
+                    "wash_and_dry": "Tv\u00e4tta och torka",
+                    "wash_drying_60": "Tv\u00e4tt och torkning 60 min",
+                    "water_cold_wash": "Kalltv\u00e4tt",
+                    "water_cotton": "Vattenl\u00e4ge: bomull",
+                    "water_eco": "Energibesparing",
+                    "water_fast_wash_30": "Vattenl\u00e4ge: snabbtv\u00e4tt 30",
+                    "water_fiber": "Syntet",
+                    "water_intelligent": "Smart tv\u00e4tt",
+                    "water_intense_wash": "Vattenl\u00e4ge: intensivtv\u00e4tt",
+                    "water_kids": "Vattenl\u00e4ge: barn",
+                    "water_mixed_wash": "Blandad tv\u00e4tt",
+                    "water_outdoor": "Vattenl\u00e4ge: friluftskl\u00e4der",
+                    "water_prevent_allergy": "Vattenl\u00e4ge: allergif\u00f6rebyggande",
+                    "water_remove_mite_wash": "Kvalstertv\u00e4tt",
+                    "water_ssp": "Vattenl\u00e4ge: SSP",
+                    "water_steep": "Bl\u00f6tl\u00e4ggningstv\u00e4tt",
+                    "water_underwear": "Underkl\u00e4der",
+                    "winter_wash": "Vintertv\u00e4tt",
+                    "wool": "Ull"
+                }
+            },
+            "wash_progress": {
+                "name": "Tv\u00e4ttf\u00f6rlopp",
+                "state": {
+                    "dry": "Torkar",
+                    "hi_speed_spin": "Snabbcentrifugering",
+                    "idle": "Inaktiv",
+                    "pre_wash": "F\u00f6rtv\u00e4tt",
+                    "rinse": "Sk\u00f6ljer",
+                    "soak": "Bl\u00f6tl\u00e4gger",
+                    "spin": "Centrifugerar",
+                    "wash": "Tv\u00e4ttar",
+                    "weight": "V\u00e4ger"
+                }
+            },
+            "wash_strength": {
+                "name": "Tv\u00e4ttintensitet",
+                "state": {
+                    "medium": "Medel",
+                    "none": "Ingen",
+                    "strong": "Stark",
+                    "weak": "Svag"
+                }
+            },
+            "wash_time": {
+                "name": "Tv\u00e4ttid"
+            },
+            "water_consumption": {
+                "name": "Vattenf\u00f6rbrukning"
+            },
+            "water_consumption_average": {
+                "name": "Genomsnittlig vattenf\u00f6rbrukning"
+            },
+            "water_consumption_big": {
+                "name": "Sammanlagd vattenf\u00f6rbrukning"
+            },
+            "water_level": {
+                "name": "Vattenniv\u00e5",
+                "state": {
+                    "4": "4",
+                    "auto": "Auto",
+                    "high": "H\u00f6g",
+                    "low": "L\u00e5g",
+                    "mid": "Medel"
+                }
+            },
+            "water_temperature": {
+                "name": "Vattentemperatur"
+            }
+        },
+        "switch": {
+            "ai_switch": {
+                "name": "AI-brytare"
+            },
+            "anion": {
+                "name": "Anion"
+            },
+            "aux_heating": {
+                "name": "Tillsatsv\u00e4rme"
+            },
+            "child_lock": {
+                "name": "Barnl\u00e5s"
+            },
+            "disinfect": {
+                "name": "Desinficering"
+            },
+            "megawater": {
+                "name": "Mega Water"
+            },
+            "memo_u": {
+                "name": "Memo-U"
+            },
+            "night_light": {
+                "name": "Nattlampa"
+            },
+            "out_silent": {
+                "name": "Tyst l\u00e4ge f\u00f6r utomhusenheten"
+            },
+            "power": {
+                "name": "Str\u00f6m"
+            },
+            "prompt_tone": {
+                "name": "Signalton"
+            },
+            "protection": {
+                "name": "Skydd"
+            },
+            "pump": {
+                "name": "Pump"
+            },
+            "running": {
+                "name": "I drift"
+            },
+            "screen_display": {
+                "name": "Sk\u00e4rmvisning"
+            },
+            "self_clean": {
+                "name": "Sj\u00e4lvreng\u00f6ring"
+            },
+            "smart_eye": {
+                "name": "Smart \u00f6ga"
+            },
+            "sound": {
+                "name": "Ljud"
+            },
+            "sterilization": {
+                "name": "Sterilisering"
+            },
+            "tbh": {
+                "name": "TBH"
+            },
+            "variable_heating": {
+                "name": "Variabel uppv\u00e4rmning"
+            },
+            "whole_tank_heating": {
+                "name": "Uppv\u00e4rmning av hela tanken"
+            },
+            "zone1_curve": {
+                "name": "V\u00e4rmekurva f\u00f6r zon 1"
+            },
+            "zone2_curve": {
+                "name": "V\u00e4rmekurva f\u00f6r zon 2"
+            }
+        },
+        "time": {
+            "timing_regeneration": {
+                "name": "Regenereringstid"
+            }
+        },
+        "water_heater": {
+            "water_heater_bathing": {
+                "name": "Badvattenberedare"
+            },
+            "water_heater_heating": {
+                "name": "Varmvattenberedare"
+            }
+        }
+    },
+    "exceptions": {
+        "device_communication_error": {
+            "message": "Fel vid kommunikation med enheten: {error}"
+        },
+        "e1_device_off": {
+            "message": "Sl\u00e5 p\u00e5 diskmaskinen innan du startar ett diskprogram."
+        },
+        "unable_connect_device": {
+            "message": "Det g\u00e5r inte att ansluta till enheten {device_id}"
+        },
+        "unable_initialize_device": {
+            "message": "Det g\u00e5r inte att initialisera enheten"
+        },
+        "unsupported_hvac_mode": {
+            "message": "HVAC-l\u00e4ge {hvac_mode} st\u00f6ds inte av den h\u00e4r enheten."
+        }
+    },
+    "selector": {
+        "login_mode": {
+            "options": {
+                "account": "Dina inloggningsuppgifter",
+                "preset": "F\u00f6rinst\u00e4llda inloggningsuppgifter f\u00f6r moln"
+            }
+        }
+    }
+}

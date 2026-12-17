@@ -1,0 +1,73 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "\u05ea\u05e6\u05d5\u05e8\u05ea \u05d4\u05d4\u05ea\u05e7\u05df \u05db\u05d1\u05e8 \u05e0\u05e7\u05d1\u05e2\u05d4"
+        },
+        "step": {
+            "login_credentials": {
+                "data": {
+                    "password": "\u05e1\u05d9\u05e1\u05de\u05d4"
+                }
+            },
+            "manually": {
+                "data": {
+                    "ip_address": "\u05db\u05ea\u05d5\u05d1\u05ea IP",
+                    "port": "\u05e4\u05d5\u05e8\u05d8"
+                }
+            },
+            "reconfigure": {
+                "data": {
+                    "ip_address": "\u05db\u05ea\u05d5\u05d1\u05ea IP"
+                }
+            },
+            "search": {
+                "data": {
+                    "ip_address": "\u05db\u05ea\u05d5\u05d1\u05ea IP"
+                }
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "dehydration_level": {
+                "state": {
+                    "high": "\u05d2\u05d1\u05d5\u05d4",
+                    "low": "\u05e0\u05de\u05d5\u05da",
+                    "medium": "\u05d1\u05d9\u05e0\u05d5\u05e0\u05d9"
+                }
+            },
+            "detergent": {
+                "state": {
+                    "medium": "\u05d1\u05d9\u05e0\u05d5\u05e0\u05d9"
+                }
+            },
+            "status": {
+                "state": {
+                    "fault": "\u05ea\u05e7\u05dc\u05d4",
+                    "idle": "\u05de\u05e6\u05d1 \u05e1\u05e8\u05e7",
+                    "pause": "\u05de\u05d5\u05e9\u05d4\u05d4",
+                    "paused": "\u05de\u05d5\u05e9\u05d4\u05d4",
+                    "standby": "\u05d1\u05d4\u05de\u05ea\u05e0\u05d4"
+                }
+            },
+            "wash_progress": {
+                "state": {
+                    "idle": "\u05de\u05e6\u05d1 \u05e1\u05e8\u05e7"
+                }
+            },
+            "wash_strength": {
+                "state": {
+                    "medium": "\u05d1\u05d9\u05e0\u05d5\u05e0\u05d9"
+                }
+            },
+            "water_level": {
+                "state": {
+                    "auto": "\u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9",
+                    "high": "\u05d2\u05d1\u05d5\u05d4",
+                    "low": "\u05e0\u05de\u05d5\u05da",
+                    "mid": "\u05d1\u05d9\u05e0\u05d5\u05e0\u05d9"
+                }
+            }
+        }
+    }
+}

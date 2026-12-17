@@ -1,0 +1,1138 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "T\u00e1 an gl\u00e9as cumraithe cheana f\u00e9in"
+        },
+        "error": {
+            "account_locked": "An iomarca iarrachta\u00ed teipthe log\u00e1il isteach. Fan thart ar ch\u00faig n\u00f3im\u00e9ad sula nd\u00e9anann t\u00fa iarracht ar\u00eds. (earr\u00e1id {error_code})",
+            "cloud_error": "Thug n\u00e9al Midea earr\u00e1id ar ais. Seice\u00e1il na loga\u00ed le haghaidh sonra\u00ed agus d\u00e9an iarracht ar\u00eds. (err {error_code})",
+            "cloud_session_expired": "N\u00edl an seisi\u00fan log\u00e1la isteach scamall Midea bail\u00ed a thuilleadh. Bain triail as ar\u00eds. (earr\u00e1id {error_code})",
+            "device_auth_failed": "N\u00edorbh fh\u00e9idir ceangal leis an chumra\u00edocht a cuireadh ar f\u00e1il",
+            "device_not_registered": "N\u00edl \u00fadar\u00fa ag an gcuntas n\u00e9il Midea seo don fheiste seo. T\u00e1 an fheiste cl\u00e1raithe le cuntas eile. (earr\u00e1id {error_code})",
+            "invalid_auth": "F\u00edordheimhni\u00fa neamhbhail\u00ed (earr\u00e1id {error_code})",
+            "invalid_cloud_server": "N\u00edl an cuntas seo cl\u00e1raithe ar an bhfreastala\u00ed scamall roghnaithe. Roghnaigh an freastala\u00ed inar crutha\u00edodh an cuntas. (err {error_code})",
+            "invalid_device_id_for_ip": "N\u00ed hionann ID an ghl\u00e9is agus an seoladh IP roghnaithe",
+            "invalid_device_ip": "N\u00edorbh fh\u00e9idir gl\u00e9as tacaithe a aimsi\u00fa ag an seoladh IP seo",
+            "invalid_token": "N\u00ed m\u00f3r don chomhartha agus don eochair a bheith ina dteaghr\u00e1in heicsidheach\u00falacha bail\u00ed",
+            "ip_address_mismatch": "N\u00ed hionann an seoladh IP agus an gl\u00e9as a aims\u00edodh",
+            "login_failed": "N\u00edorbh fh\u00e9idir log\u00e1il isteach sa fhreastala\u00ed scamall roghnaithe",
+            "no_devices": "N\u00edor aims\u00edodh aon fheist\u00ed",
+            "preset_login_failed": "N\u00edorbh fh\u00e9idir log\u00e1il isteach leis an gcuntas r\u00e9amhshocraithe",
+            "protocol_mismatch": "N\u00ed hionann an pr\u00f3tacal agus an gl\u00e9as a aims\u00edodh",
+            "token_unavailable": "N\u00edorbh fh\u00e9idir comhartha agus eochair bhail\u00ed a fh\u00e1il \u00f3n scamall",
+            "too_many_logged_in_devices": "T\u00e1 an iomarca log\u00e1lacha isteach gn\u00edomhacha ag an gcuntas n\u00e9il Midea. Log\u00e1il amach as an aip Midea ar fheist\u00ed eile agus d\u00e9an iarracht ar\u00eds. (earr\u00e1id {error_code})",
+            "type_mismatch": "N\u00ed hionann an cine\u00e1l agus an gl\u00e9as a aims\u00edodh"
+        },
+        "step": {
+            "auth_method": {
+                "data": {
+                    "login_mode": "M\u00f3d log\u00e1la isteach"
+                },
+                "data_description": {
+                    "login_mode": "Conas f\u00edordheimhni\u00fa a dh\u00e9anamh leis an Midea Cloud"
+                },
+                "description": "Roghnaigh conas is mian leat f\u00edordheimhni\u00fa.",
+                "title": "F\u00edordheimhni\u00fa"
+            },
+            "auto": {
+                "data_description": {
+                    "device": "Roghnaigh an gl\u00e9as a aims\u00edodh le cumr\u00fa"
+                },
+                "title": "Roghnaigh gl\u00e9as a aims\u00edodh"
+            },
+            "list": {
+                "description": "{table}",
+                "title": "Fearais a aims\u00edodh"
+            },
+            "login_credentials": {
+                "data": {
+                    "account": "Cuntas",
+                    "password": "Pasfhocal",
+                    "server": "Freastala\u00ed"
+                },
+                "data_description": {
+                    "account": "Ainm \u00fas\u00e1ideora n\u00f3 seoladh r\u00edomhphoist do chuntais Midea Cloud",
+                    "server": "An freastala\u00ed scamall Midea do do r\u00e9igi\u00fan"
+                },
+                "title": "Log\u00e1il isteach scamall"
+            },
+            "manually": {
+                "data": {
+                    "device_id": "Aitheantas Gl\u00e9as",
+                    "ip_address": "Seoladh IP",
+                    "key": "Eochair",
+                    "model": "Samhail",
+                    "port": "Port",
+                    "protocol": "Pr\u00f3tacal",
+                    "subtype": "Fochine\u00e1l",
+                    "token": "Comhartha",
+                    "type": "Cine\u00e1l"
+                },
+                "data_description": {
+                    "device_id": "Aitheantas gl\u00e9is do fhearais Midea",
+                    "ip_address": "Seoladh IP \u00e1iti\u00fail do fhearais Midea",
+                    "key": "Eochair do fhearais Midea (teaghr\u00e1n heicsidheach\u00falach)",
+                    "model": "Samhail d\u2019fhearais Midea",
+                    "port": "An port \u00e1iti\u00fail a \u00fas\u00e1ideann do fhearas Midea",
+                    "protocol": "An pr\u00f3tacal a \u00fas\u00e1ideann do fhearas Midea",
+                    "subtype": "Fochine\u00e1l d\u2019fhearais Midea",
+                    "token": "Comhartha do fhearais Midea (teaghr\u00e1n heicsidheach\u00falach)",
+                    "type": "Cine\u00e1l d'fhearais Midea"
+                },
+                "title": "Cumraigh de l\u00e1imh"
+            },
+            "reconfigure": {
+                "data": {
+                    "ip_address": "Seoladh IP"
+                },
+                "data_description": {
+                    "ip_address": "Seoladh IP \u00e1iti\u00fail do fhearais Midea"
+                },
+                "title": "Socraigh seoladh IP nua do ghl\u00e9is"
+            },
+            "search": {
+                "data": {
+                    "ip_address": "Seoladh IP"
+                },
+                "data_description": {
+                    "ip_address": "Cuir isteach 'auto' chun do l\u00edonra a scanadh, n\u00f3 cuir isteach seoladh IP ar leith"
+                },
+                "title": "Cuardaigh gl\u00e9asanna"
+            },
+            "user": {
+                "menu_options": {
+                    "list": "Liostaigh gach fearas amh\u00e1in",
+                    "manually": "Cumraigh de l\u00e1imh",
+                    "search": "Cuardaigh go huathoibr\u00edoch"
+                },
+                "title": "Socraigh Midea"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "arofene_link": {
+                "name": "Meat\u00e1nal"
+            },
+            "child_lock": {
+                "name": "Glas leana\u00ed"
+            },
+            "door_warn": {
+                "name": "Rabhadh dorais"
+            },
+            "fall_asleep_status": {
+                "name": "Tit a chodladh"
+            },
+            "filter_cleaning_reminder": {
+                "name": "Glanadh scagaire"
+            },
+            "freezer_door": {
+                "name": "Doras an reoiteora"
+            },
+            "freezer_door_overtime": {
+                "name": "Doras an reoiteora ar oscailt r\u00f3fhada"
+            },
+            "full_dust": {
+                "name": "Deannach ioml\u00e1n"
+            },
+            "header_exist": {
+                "name": "Ceannt\u00e1sc"
+            },
+            "heating": {
+                "name": "Teas\u00e1il"
+            },
+            "keep_warm": {
+                "name": "Coinnigh te th\u00fa f\u00e9in"
+            },
+            "led_status": {
+                "name": "LED"
+            },
+            "night_mode": {
+                "name": "M\u00f3d o\u00edche"
+            },
+            "protection": {
+                "name": "Cosaint"
+            },
+            "refrigerator_door": {
+                "name": "Doras an chuisneora"
+            },
+            "refrigerator_door_overtime": {
+                "name": "Doras an chuisneora ar oscailt r\u00f3fhada"
+            },
+            "rinse_aid": {
+                "name": "C\u00fanamh sruthlaithe"
+            },
+            "salt": {
+                "name": "Salann"
+            },
+            "screen_status": {
+                "name": "Sc\u00e1ile\u00e1n"
+            },
+            "tank_full": {
+                "name": "Umar l\u00e1n"
+            },
+            "water_pump_running": {
+                "name": "Caid\u00e9al uisce ag rith"
+            }
+        },
+        "button": {
+            "reset_filter": {
+                "name": "Athshocraigh cuntair scagaire"
+            },
+            "start": {
+                "name": "Tosaigh"
+            }
+        },
+        "climate": {
+            "climate": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "full": "L\u00e1n",
+                            "silent": "Ci\u00fain"
+                        }
+                    }
+                }
+            },
+            "climate_zone1": {
+                "name": "Teirmeastat Crios 1"
+            },
+            "climate_zone2": {
+                "name": "Teirmeastat Crios 2"
+            }
+        },
+        "fan": {
+            "fan": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "baby": "Leanbh",
+                            "circulation": "C\u00farsa\u00edocht",
+                            "comfort": "Chompord",
+                            "customize": "Saincheap",
+                            "eco": "\u00c9icea",
+                            "induction": "Ionducht\u00fa",
+                            "natural": "N\u00e1d\u00fartha",
+                            "silent": "Ci\u00fain",
+                            "sleep": "Codladh",
+                            "smart": "Cliste",
+                            "soft": "Bog",
+                            "strong": "L\u00e1idir",
+                            "warm": "Te"
+                        }
+                    }
+                }
+            }
+        },
+        "humidifier": {
+            "humidifier": {
+                "state_attributes": {
+                    "mode": {
+                        "state": {
+                            "auto": "Uath",
+                            "bed_room": "Seomra leapa",
+                            "clothes_dry": "Trioma\u00edonn \u00e9ada\u00ed",
+                            "continuous": "Lean\u00fanach",
+                            "kitchen": "Cistin",
+                            "living_room": "Seomra su\u00ed",
+                            "manual": "L\u00e1mhleabhar",
+                            "shoes_dry": "Br\u00f3ga tirime",
+                            "silent": "Ci\u00fain",
+                            "sleep": "Codladh"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "state_attributes": {
+                    "effect": {
+                        "state": {
+                            "cinema": "Picti\u00farlann",
+                            "living": "Maireacht\u00e1il",
+                            "mildly": "Go h\u00e9adrom",
+                            "night": "O\u00edche",
+                            "reading": "L\u00e9itheoireacht"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "dry_level": {
+                "name": "Leibh\u00e9al tirim"
+            },
+            "flushing_days": {
+                "name": "Laethanta ag sruthl\u00fa"
+            },
+            "heating_level": {
+                "name": "Leibh\u00e9al t\u00e9imh"
+            },
+            "leak_water_protection_value": {
+                "name": "Luach cosanta uisce sceite"
+            },
+            "salt_setting": {
+                "name": "Su\u00edomh salainn"
+            },
+            "seat_temp_level": {
+                "name": "Leibh\u00e9al teochta su\u00edoch\u00e1in"
+            },
+            "vacation_days": {
+                "name": "Laethanta saoire"
+            },
+            "water_hardness": {
+                "name": "Cruas uisce"
+            },
+            "water_temp_level": {
+                "name": "Leibh\u00e9al teocht an uisce"
+            }
+        },
+        "select": {
+            "detect_mode": {
+                "name": "M\u00f3d braite",
+                "state": {
+                    "methanal": "Formaild\u00e9ad",
+                    "off": "As",
+                    "pm_25": "PM2.5"
+                }
+            },
+            "direction": {
+                "name": "Treo",
+                "state": {
+                    "oscillate": "Luascaigh"
+                }
+            },
+            "fan_speed": {
+                "name": "Luas an fean",
+                "state": {
+                    "auto": "Uathoibr\u00edoch",
+                    "high": "Ard",
+                    "low": "\u00cdseal",
+                    "lowest": "Is \u00edsle",
+                    "medium": "Me\u00e1nach",
+                    "off": "As",
+                    "standby": "Fuireachas"
+                }
+            },
+            "mode": {
+                "name": "M\u00f3d",
+                "state": {
+                    "auto": "Uathoibr\u00edoch",
+                    "fast": "Tapa",
+                    "manual": "L\u00e1mhleabhar",
+                    "sleep": "Codladh",
+                    "smoke": "Deatach",
+                    "standby": "Fuireachas"
+                }
+            },
+            "oscillation_angle": {
+                "name": "Uillinn luasctha",
+                "state": {
+                    "off": "As"
+                }
+            },
+            "oscillation_mode": {
+                "name": "M\u00f3d luaineachta",
+                "state": {
+                    "both": "An d\u00e1 cheann",
+                    "curve_8": "Cuar 8",
+                    "curve_w": "Cuar W",
+                    "off": "As",
+                    "oscillation": "Luascadh",
+                    "reserved": "In \u00e1irithe",
+                    "tilting": "Claonadh"
+                }
+            },
+            "rate_select": {
+                "name": "Teorainn r\u00e1ta cumhachta"
+            },
+            "screen_display": {
+                "name": "Taispe\u00e1ntas sc\u00e1ile\u00e1in",
+                "state": {
+                    "bright": "Geal",
+                    "dim": "Dim",
+                    "off": "As"
+                }
+            },
+            "silent_level": {
+                "name": "Leibh\u00e9al ci\u00fain",
+                "state": {
+                    "off": "As",
+                    "silent": "Ci\u00fain",
+                    "super_silent": "An-chi\u00fain"
+                }
+            },
+            "tilting_angle": {
+                "name": "Uillinn chlaonta",
+                "state": {
+                    "minus_60": "L\u00faide 60",
+                    "off": "As",
+                    "plus_60": "M\u00f3ide 60"
+                }
+            },
+            "water_level_set": {
+                "name": "Socr\u00fa leibh\u00e9al uisce"
+            },
+            "wind_lr_angle": {
+                "name": "Sreabhadh aeir cothrom\u00e1nach",
+                "state": {
+                    "left": "Ar chl\u00e9",
+                    "left_mid": "L\u00e1r ar chl\u00e9",
+                    "middle": "L\u00e1r",
+                    "off": "As",
+                    "right": "Ar dheis",
+                    "right_mid": "L\u00e1r ar dheis"
+                }
+            },
+            "wind_ud_angle": {
+                "name": "Sreabhadh aeir ingearach",
+                "state": {
+                    "down": "S\u00edos",
+                    "down_mid": "S\u00edos sa l\u00e1r",
+                    "middle": "L\u00e1r",
+                    "off": "As",
+                    "up": "Suas",
+                    "up_mid": "Suas sa l\u00e1r"
+                }
+            }
+        },
+        "sensor": {
+            "bathing_leaving_temperature": {
+                "name": "Teocht f\u00e1g\u00e1la folctha"
+            },
+            "bottom_compartment_temperature": {
+                "name": "Teocht an urrann bun"
+            },
+            "bottom_temperature": {
+                "name": "Teocht bun"
+            },
+            "compressor_current": {
+                "name": "Reatha an chomhbhr\u00faiteora"
+            },
+            "compressor_frequency": {
+                "name": "Minic\u00edocht an chomhbhr\u00faiteora"
+            },
+            "compressor_power": {
+                "name": "Cumhacht an chomhbhr\u00faiteora"
+            },
+            "compressor_temperature": {
+                "name": "Teocht an chomhbhr\u00faiteora"
+            },
+            "compressor_voltage": {
+                "name": "Voltas an chomhbhr\u00faiteora"
+            },
+            "condenser_temperature": {
+                "name": "Teocht an chomhdhl\u00fathad\u00e1in"
+            },
+            "cooking_mode": {
+                "name": "M\u00f3d c\u00f3caireachta",
+                "state": {
+                    "above_tube": "Gr\u00edl uachtair",
+                    "auto": "Roghchl\u00e1r uathoibr\u00edoch",
+                    "baby_egg": "Ubh leanbh",
+                    "baby_fruit": "Tortha\u00ed do na\u00edon\u00e1in",
+                    "baby_milk": "Bainne do na\u00edon\u00e1in",
+                    "bake_cake": "B\u00e1c\u00e1il c\u00e1ca",
+                    "bake_cookies": "B\u00e1c\u00e1il fian\u00e1in",
+                    "bake_ribs": "B\u00e1c\u00e1il easnacha",
+                    "bake_shrimp": "B\u00e1c\u00e1il rib\u00ed r\u00f3ib\u00e9is",
+                    "bake_swing": "B\u00e1c\u00e1il agus luascadh",
+                    "baking": "B\u00e1c\u00e1il",
+                    "brittle": "Briosc",
+                    "bun": "Bun",
+                    "carrots": "Cair\u00e9id",
+                    "chicken_block": "Bloc sic\u00edn",
+                    "chicken_soup": "Anraith sic\u00edn",
+                    "coconut_sogo": "Sag\u00f3 cn\u00f3 c\u00f3c\u00f3",
+                    "code_to_hot": "\u00d3 fhuar go te",
+                    "coix_bean": "S\u00edol Coix",
+                    "dumplings": "Maol\u00e1in",
+                    "egg": "Ubh",
+                    "fans_scallops": "Scall\u00f3ga le vermicelli",
+                    "fast_hot": "T\u00e9amh tapa",
+                    "fast_soup": "Anraith tapa",
+                    "fast_steam": "Gaile tapa",
+                    "ferment": "Coipeadh",
+                    "frozen_food": "Bia reoite",
+                    "hot_steam": "Gal the te",
+                    "humidity_auto": "Roghchl\u00e1r uathoibr\u00edoch taise",
+                    "instant_noodle": "N\u00fadail an toirt",
+                    "jujube_longan": "Jujube longan",
+                    "kebab": "Cebab",
+                    "lotus_seed": "S\u00edol lotais",
+                    "meat": "Feoil",
+                    "meat_eggplant": "\u00das\u00e1id ubhthoradh mar fheoil",
+                    "meat_tofu": "T\u00f3f\u00fa feola",
+                    "metal_sterilize": "Steirili\u00fa miotail",
+                    "microwave": "Micreathonn",
+                    "milk_coffee": "Caife le bainne",
+                    "none": "Dada",
+                    "papaya_milk": "Bainne pap\u00e1ia",
+                    "pearl_meat": "Feoil phearla",
+                    "popcorn": "Gr\u00e1n r\u00f3sta",
+                    "porridge": "Leite",
+                    "pre_hot": "R\u00e9amhth\u00e9amh",
+                    "pumpkin": "Puimp\u00edn",
+                    "pure_steam": "Gal \u00edon",
+                    "pure_steam_fish": "Iasc gaile",
+                    "remove_odor": "Bain an boladh",
+                    "rice": "R\u00eds",
+                    "roast": "R\u00f3sta",
+                    "sauerkraut_fish": "Iasc le cab\u00e1iste g\u00e9ar",
+                    "sausage": "S\u00f3is\u00eds",
+                    "sauted_meat": "Feoil shaut\u00e9\u00e1ilte",
+                    "scale_clean": "Glan an sc\u00e1la",
+                    "sirloin": "Sirloin",
+                    "smart_clean": "Glanadh cliste",
+                    "smart_steam_fish": "Iasc gaile cliste",
+                    "snow_pear": "Piorra sneachta",
+                    "spicy_sausage": "S\u00e1\u0131s\u0131se sp\u00edosrach",
+                    "spicy_tofu": "T\u00f3f\u00fa sp\u00edosrach",
+                    "steam_bun": "Bun gaile",
+                    "steam_corn": "Arbhair a ghal\u00fa",
+                    "steam_ribs": "Easnacha gaile",
+                    "steam_seafood": "Bia mara a ghal\u00fa",
+                    "sweet_potato": "Pr\u00e1ta milis",
+                    "time_unfreeze": "D\u00edreoite bunaithe ar am",
+                    "tofu": "T\u00f3f\u00fa",
+                    "unfreeze": "D\u00edreoigh",
+                    "vegetable": "Glasra",
+                    "warm": "Te",
+                    "wing": "Sciath\u00e1n"
+                }
+            },
+            "current_energy_consumption": {
+                "name": "Tomhaltas fuinnimh reatha"
+            },
+            "dehydration_level": {
+                "state": {
+                    "high": "Ard",
+                    "low": "\u00cdseal",
+                    "medium": "Me\u00e1nach",
+                    "none": "Aon cheann"
+                }
+            },
+            "detergent": {
+                "name": "Glantach",
+                "state": {
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Neamhleor",
+                    "less": "N\u00edos l\u00fa",
+                    "medium": "Me\u00e1nach",
+                    "more": "N\u00edos m\u00f3",
+                    "no": "Aon cheann"
+                }
+            },
+            "discharge_pipe_temperature": {
+                "name": "Teocht an ph\u00edopa urscaoilte"
+            },
+            "dry_program": {
+                "name": "Cl\u00e1r triom\u00fach\u00e1in",
+                "state": {
+                    "air_wash": "Sruth\u00e1n aeir",
+                    "baby_clothes": "\u00c9ada\u00ed do na\u00edon\u00e1in",
+                    "bed_clothes": "\u00c9ada\u00ed leapa",
+                    "bedsheet": "Braill\u00edn",
+                    "dehumidification": "D\u00ed-thaiseadh",
+                    "dehumidify": "Bain an taise",
+                    "down_jacket": "Seaic\u00e9ad cl\u00famhach",
+                    "eco_dry": "\u00c9icea-thirim",
+                    "enzyme": "Eins\u00edm",
+                    "fixed_time_dry": "Triom\u00fa ar feadh tr\u00e9imhse socraithe",
+                    "fresh_air": "Aer \u00far",
+                    "hot_air_dry": "Triom\u00fa le haer te",
+                    "intelligent_dry": "Triom\u00fa cliste",
+                    "jean": "J\u00edons",
+                    "low_temp_dry": "Triom\u00fa ag teocht \u00edseal",
+                    "mixed_wash": "Noch\u00e1n measctha",
+                    "night_dry": "Triom\u00fa o\u00edche",
+                    "outdoor": "Lasmuigh",
+                    "plush": "Pl\u00fais",
+                    "quick_dry": "Triom\u00fa tapa",
+                    "shirt": "L\u00e9ine",
+                    "silk": "S\u00edoda",
+                    "smart_dry": "Triom\u00fa cliste",
+                    "sport_clothes": "\u00c9ada\u00ed sp\u00f3irt",
+                    "standard": "Caighde\u00e1nach",
+                    "steam_care": "C\u00faram gaile",
+                    "steam_no_iron": "Gaile, gan iarann\u00fa",
+                    "steam_sterilize": "Steiriligh le gal",
+                    "sterilize": "Steirili\u00fa",
+                    "towel": "Tu\u00e1ille",
+                    "underwear": "Fo-\u00e9ada\u00ed",
+                    "warm_clothes": "\u00c9ada\u00ed teo",
+                    "wool": "Olann"
+                }
+            },
+            "dry_temperature": {
+                "name": "Teocht thirim"
+            },
+            "energy_consumption_24h": {
+                "name": "Tomhaltas fuinnimh thar thr\u00e9imhse 24 uair an chloig"
+            },
+            "evaporator_temperature": {
+                "name": "Teocht an ghalaitheora"
+            },
+            "filter_available_days": {
+                "name": "Scagaire {filter_number} laethanta at\u00e1 ar f\u00e1il"
+            },
+            "filter_life": {
+                "name": "Saol an scagaire"
+            },
+            "filter_life_level": {
+                "name": "Leibh\u00e9al saoil scagaire {filter_number}"
+            },
+            "fire_power": {
+                "name": "Leibh\u00e9al cumhachta",
+                "state": {
+                    "high": "Ard",
+                    "low": "\u00cdseal",
+                    "medium": "Me\u00e1nach",
+                    "medium_high": "Me\u00e1n-ard",
+                    "medium_low": "Me\u00e1n-\u00edseal"
+                }
+            },
+            "flex_zone_actual_temp": {
+                "name": "Teocht iarbh\u00edr an chrios sol\u00fabtha"
+            },
+            "flex_zone_setting_temp": {
+                "name": "Teocht socraithe crios sol\u00fabtha"
+            },
+            "flow_rate": {
+                "name": "R\u00e1ta sreafa"
+            },
+            "freezer_actual_temp": {
+                "name": "Teocht iarbh\u00edr an reoiteora"
+            },
+            "freezer_setting_temp": {
+                "name": "Teocht socraithe reoiteora"
+            },
+            "hcho": {
+                "name": "Formaild\u00e9ad"
+            },
+            "heating_leaving_temperature": {
+                "name": "Teocht f\u00e1g\u00e1la t\u00e9imh"
+            },
+            "heating_power": {
+                "name": "Cumhacht t\u00e9imh"
+            },
+            "humidity_compensate": {
+                "name": "C\u00faiteamh taise"
+            },
+            "humidity_raw": {
+                "name": "Taise amh"
+            },
+            "in_tds": {
+                "name": "I TDS"
+            },
+            "indoor_coil_temperature": {
+                "name": "Teocht an choil faoi dh\u00edon"
+            },
+            "indoor_fan_speed": {
+                "name": "Luas lucht lean\u00fana faoi dh\u00edon"
+            },
+            "indoor_humidity": {
+                "name": "Taise laistigh"
+            },
+            "indoor_temperature": {
+                "name": "Teocht faoi dh\u00edon"
+            },
+            "keep_warm_time": {
+                "name": "Coinnigh am te"
+            },
+            "middle_compartment_temperature": {
+                "name": "Teocht an urrann l\u00e1r"
+            },
+            "mode": {
+                "name": "M\u00f3d",
+                "state": {
+                    "appetizing_congee": "Congee blasta",
+                    "assorte_rice": "R\u00eds measctha",
+                    "baby_congee": "Congee leanbh",
+                    "baby_rice": "R\u00eds leanbh",
+                    "baby_side": "Taobh an linbh",
+                    "bean_rice_congee": "Congee r\u00edse p\u00f3naire",
+                    "black_buckwheat_rice": "R\u00eds ru\u00e1n dubh",
+                    "boil_congee": "Bruith congee",
+                    "boil_egg": "Ubh a bhruith",
+                    "canton_soup": "Anraith Canton",
+                    "chop": "Gearr",
+                    "clean": "Glan",
+                    "coarse_congee": "Congee garbh",
+                    "coarse_rice": "R\u00eds garbh",
+                    "congee_coup": "Anraith Congee",
+                    "cook_congee": "C\u00f3caireacht congee",
+                    "cook_rice": "C\u00f3caigh r\u00eds",
+                    "cook_soup": "C\u00f3caigh anraith",
+                    "corn": "Arbhar",
+                    "corn_congee": "Congee arbhair",
+                    "crispy_rice": "R\u00eds brioscach",
+                    "delicious_steam": "Gaile blasta",
+                    "diy": "DIY",
+                    "earthen_pot_congee": "Congee pota cr\u00e9Congee pota cr\u00e9",
+                    "egg": "Ubh",
+                    "egg_custard": "Uachtar uibhe",
+                    "eight_treasures_congee": "Ocht seoda congee",
+                    "eight_treasures_rice": "R\u00eds ocht seoda",
+                    "essence_rice": "R\u00eds bun\u00fasach",
+                    "factory_test": "T\u00e1st\u00e1il monarchan",
+                    "fast_boil": "Fiuchphointe tapa",
+                    "fast_congee": "Congee tapa",
+                    "fast_cook_rice": "R\u00eds bruite go tapa",
+                    "fast_rice": "R\u00eds thapa",
+                    "few_rice": "Beag\u00e1n r\u00edse",
+                    "firewood_rice": "R\u00eds adhmaid tine",
+                    "five_ceeals_rice": "R\u00eds c\u00faig ghr\u00e1nach",
+                    "four_color_vegetables": "Glasra\u00ed ceithre dhath",
+                    "fragrant_dense_congee": "Congee dl\u00fath cumhra",
+                    "fragrant_rice": "R\u00eds cumhra",
+                    "fruit_vegetable_paste": "Taos glasra\u00ed tortha\u00ed",
+                    "green_buckwheat_rice": "R\u00eds ru\u00e1n glas",
+                    "gruel": "Gruel",
+                    "heat_rice": "Teas r\u00eds",
+                    "hot_fast_rice": "R\u00eds te tapa",
+                    "hot_spring_egg": "Ubh earraigh te",
+                    "infant_congee": "Congee na\u00edon\u00e1n",
+                    "iron_pan_rice": "R\u00eds pan iarainn",
+                    "keep_fresh": "Coinnigh \u00far",
+                    "keep_warm": "Coinnigh te",
+                    "low_sugar_rice": "R\u00eds \u00edseal si\u00facra",
+                    "luscious_boiled": "Bruite blasta",
+                    "luscious_rice": "R\u00eds blasta",
+                    "make_cake": "D\u00e9an c\u00edste",
+                    "millet_congee": "Congee muil\u00e9ad",
+                    "millet_mixed_rice": "R\u00eds measctha muil\u00e9ad",
+                    "no_water_treat": "Gan aon ch\u00f3ire\u00e1il uisce",
+                    "normal": "Gn\u00e1th",
+                    "normal_continus": "Gn\u00e1th lean\u00fanach",
+                    "northeast_stew": "Stobhach an oirthuaisceart",
+                    "nutrition_stew": "Stobhach cothaithe",
+                    "older_rice": "R\u00eds n\u00edos sine",
+                    "olla_pan_rice": "R\u00eds Olla pan",
+                    "one_two_cook": "C\u00f3caire amh\u00e1in agus beirt",
+                    "online_celebrity_rice": "R\u00eds c\u00e1ili\u00fala ar l\u00edne",
+                    "original_steame": "Gaile bunaidh",
+                    "pork_porridge": "Leite muiceola",
+                    "pottery_jar_soup": "Anraith pr\u00f3ca potaireachta",
+                    "quick_freeze_bun": "Bun reoite tapa",
+                    "red_potato": "Pr\u00e1ta dearg",
+                    "regimen_congee": "C\u00f3nasc r\u00e9imeas",
+                    "regimen_soup": "Anraith r\u00e9imeas",
+                    "reserve": "C\u00falchiste",
+                    "resveratrol_rice": "R\u00eds Resveratrol",
+                    "rice_paste": "Greamaigh r\u00edse",
+                    "rice_soup": "Anraith r\u00edse",
+                    "rice_wine": "F\u00edon r\u00edse",
+                    "roughage_rice": "R\u00eds garbh",
+                    "service": "Seirbh\u00eds",
+                    "shelled_rice": "R\u00eds scealptha",
+                    "smart": "Cliste",
+                    "soup_rice": "R\u00eds anraith",
+                    "sprout_rice": "R\u00eds sprout",
+                    "standard_cook_rice": "R\u00eds ch\u00f3caireachta caighde\u00e1nach",
+                    "steam_corn": "Arbhar gaile",
+                    "steam_egg": "Ubh gaile",
+                    "steam_red_potato": "Pr\u00e1ta dearg gaile",
+                    "steam_ribs": "Easnacha gaile",
+                    "steame_fish": "Iasc gaile",
+                    "steep_rice": "R\u00eds g\u00e9ar",
+                    "stew_soup": "Anraith stobhach",
+                    "stewing": "Sti\u00faradh",
+                    "stone_bowl_rice": "R\u00eds i mbabhla cloiche",
+                    "sushi_rice": "R\u00eds sushi",
+                    "trichromatic_coarse_grain": "Gr\u00e1in gharbh tr\u00edchromatach",
+                    "uncap_boil": "D\u00edch\u00e1iligh an fiuchphointe",
+                    "vegetable_porridge": "Leite glasra\u00ed",
+                    "vegetable_rice": "R\u00eds glasra\u00ed",
+                    "warm_milk": "Bainne te",
+                    "yellow_wheat_rice": "R\u00eds cruithneachta bu\u00ed",
+                    "yoghourt": "I\u00f3gart"
+                }
+            },
+            "out_tds": {
+                "name": "Amach TDS"
+            },
+            "outdoor_temperature": {
+                "name": "Teocht lasmuigh"
+            },
+            "pmv": {
+                "name": "Me\u00e1nv\u00f3ta r\u00e9amh-mheasta"
+            },
+            "realtime_power": {
+                "name": "Cumhacht f\u00edor-ama"
+            },
+            "refrigerator_actual_temp": {
+                "name": "Teocht iarbh\u00edr an chuisneora"
+            },
+            "refrigerator_setting_temp": {
+                "name": "Teocht socraithe an chuisneora"
+            },
+            "remaining_days": {
+                "name": "Laethanta at\u00e1 f\u00e1gtha"
+            },
+            "right_flex_zone_actual_temp": {
+                "name": "Teocht iarbh\u00edr an chrios sol\u00fabtha ar dheis"
+            },
+            "right_flex_zone_setting_temp": {
+                "name": "Teocht socraithe crios sol\u00fabtha ar dheis"
+            },
+            "salt_available": {
+                "name": "Salann ar f\u00e1il"
+            },
+            "seat_temperature": {
+                "name": "Teocht an tsu\u00edoch\u00e1in"
+            },
+            "soak_time": {
+                "name": "Am s\u00e1ithithe"
+            },
+            "softener": {
+                "name": "Bogth\u00f3ir",
+                "state": {
+                    "3": "3",
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Neamhleor",
+                    "intelligent": "Cliste",
+                    "no": "Aon cheann",
+                    "programed": "Cl\u00e1raithe"
+                }
+            },
+            "softwater_available": {
+                "name": "Uisce bog ar f\u00e1il"
+            },
+            "status": {
+                "name": "St\u00e1das",
+                "state": {
+                    "cancel": "Cealaithe",
+                    "cloud": "Oideas n\u00e9il",
+                    "delay": "Moillithe",
+                    "delay_choosing": "Cuir an roghn\u00fa ar athl\u00f3",
+                    "delay_pause": "Moill curtha ar sos",
+                    "end": "Cr\u00edoch",
+                    "fault": "Locht",
+                    "finished": "Cr\u00edochnaithe",
+                    "heat": "T\u00e9amh",
+                    "idle": "D\u00edomhaoin",
+                    "order": "Sceidealta",
+                    "pause": "Sosaithe",
+                    "pause_cancel": "Sos curtha ar ceal",
+                    "paused": "Sosaithe",
+                    "prevent_wrinkle_end": "Cosc a chur ar dheireadh roic",
+                    "reaction": "Freagairt",
+                    "save_power": "Coigilt fuinnimh",
+                    "standby": "Fuireachas",
+                    "start": "Tosaigh",
+                    "three": "Tr\u00ed",
+                    "working": "Ag obair"
+                }
+            },
+            "tank_actual_temperature": {
+                "name": "Teocht an umair"
+            },
+            "tank_level": {
+                "name": "Leibh\u00e9al an umair"
+            },
+            "target_compressor_frequency": {
+                "name": "Minic\u00edocht an chomhbhr\u00faiteora sprice"
+            },
+            "target_indoor_fan_speed": {
+                "name": "Spriocluas lucht lean\u00fana faoi dh\u00edon"
+            },
+            "target_temperature": {
+                "name": "Teocht sprice"
+            },
+            "temp_tw_in": {
+                "name": "Teocht ionraoin uisce"
+            },
+            "temp_tw_out": {
+                "name": "Teocht asraon uisce"
+            },
+            "temperature_compensate": {
+                "name": "C\u00faiteamh teochta"
+            },
+            "temperature_raw": {
+                "name": "Teocht amh"
+            },
+            "time_remaining": {
+                "name": "Am f\u00e1gtha"
+            },
+            "top_compartment_temperature": {
+                "name": "Teocht an urrann uachtaraigh"
+            },
+            "top_temperature": {
+                "name": "Teocht is airde"
+            },
+            "total_energy_consumption": {
+                "name": "Tomhaltas ioml\u00e1n fuinnimh"
+            },
+            "total_produced_energy": {
+                "name": "Fuinneamh ioml\u00e1n a th\u00e1irgtear"
+            },
+            "tvoc": {
+                "name": "TVOC"
+            },
+            "use_days": {
+                "name": "Laethanta \u00fas\u00e1ide"
+            },
+            "variable_mode": {
+                "name": "M\u00f3d athraitheach",
+                "state": {
+                    "cold_drink": "Deoch fhuar",
+                    "dry_zone": "Crios tirim",
+                    "none": "Dada",
+                    "partial_freezing": "Reo p\u00e1irteach",
+                    "soft_freezing": "Reo bog",
+                    "zero_fresh": "Gan aon \u00farnua"
+                }
+            },
+            "wash_program": {
+                "name": "Cl\u00e1r n\u00edoch\u00e1in",
+                "state": {
+                    "air_dry": "Triomaigh san aer",
+                    "air_wash": "Sruth\u00e1n aeir",
+                    "allergy_care": "C\u00faram aill\u00e9irge",
+                    "aromatherapy": "Aromatheiripe",
+                    "baby_clothes": "\u00c9ada\u00ed do na\u00edon\u00e1in",
+                    "baby_clothes_min": "\u00c9ada\u00ed do na\u00edon\u00e1in",
+                    "bath_towel": "Tu\u00e1ille folctha",
+                    "blanket": "Blainc\u00e9ad",
+                    "bucket_dry": "Buid\u00e9ad tirim",
+                    "bulky": "Toirti\u00fail",
+                    "child": "P\u00e1iste",
+                    "cold_wash": "N\u00edoch\u00e1n fuar",
+                    "color": "Dath",
+                    "cook_wash": "Nigh agus c\u00f3car\u00e1il",
+                    "diy0": "D\u00e9an \u00e9 f\u00e9in 0",
+                    "diy2": "D\u00e9an \u00e9 f\u00e9in 2",
+                    "down_jacket": "Seaic\u00e9ad cl\u00famhach",
+                    "eco": "\u00c9icea-",
+                    "eco_40_60": "\u00c9icea 40-60",
+                    "embathe": "Tum",
+                    "enzyme": "Eins\u00edm",
+                    "fast": "Go tapa",
+                    "fast_dry": "Triom\u00fa tapa",
+                    "fast_wash": "N\u00edoch\u00e1n tapa",
+                    "fast_wash_min": "Nigh thapa n\u00f3im\u00e9id",
+                    "fitness_clothes": "\u00c9ada\u00ed acla\u00edochta",
+                    "fresh_air": "Aer \u00far",
+                    "fresh_remove_wrinkle": "Bain roic go h\u00e9ifeachtach",
+                    "green_wool": "Olann ghlas",
+                    "heart_wash": "Glanadh an chro\u00ed",
+                    "insight_wash": "N\u00ed L\u00e9argas",
+                    "intelligent": "Cliste",
+                    "jean": "J\u00edons",
+                    "kids": "P\u00e1ist\u00ed",
+                    "love": "Gr\u00e1",
+                    "memory": "Cuimhne",
+                    "mink": "Minc",
+                    "mixed_wash": "Noch\u00e1n measctha",
+                    "mixed_wash_min": "\u00cdosmh\u00e9id n\u00edoch\u00e1in mheasctha",
+                    "mute": "Balbhaigh",
+                    "new_clothes_wash": "N\u00edoch\u00e1n \u00e9ada\u00ed nua",
+                    "night_fresh_wash": "N\u00edoch\u00e1n \u00far o\u00edche",
+                    "outdoor": "Lasmuigh",
+                    "prevent_allergy": "Cosc a chur ar aill\u00e9irge",
+                    "quick_wash": "N\u00edoch\u00e1n tapa",
+                    "remove_mite_wash": "Bain an n\u00edoch\u00e1n m\u00edolta",
+                    "self_wash_5": "F\u00e9in-nite 5",
+                    "self_wash_min": "\u00cdosmh\u00e9id f\u00e9in-nite",
+                    "shirt": "L\u00e9ine",
+                    "silk": "S\u00edoda",
+                    "silk_wash": "N\u00edoch\u00e1n s\u00edoda",
+                    "single_drying": "Triom\u00fa aonair",
+                    "soft_wash": "N\u00edoch\u00e1n bog",
+                    "specialist": "Speisialt\u00f3ir",
+                    "sport_clothes": "\u00c9ada\u00ed sp\u00f3irt",
+                    "spring_autumn_wash": "N\u00edoch\u00e1n an earraigh agus an fh\u00f3mhair",
+                    "ssp": "SSP",
+                    "standard": "Caighde\u00e1nach",
+                    "steam_care": "C\u00faram gaile",
+                    "steam_sterilize_wash": "Nigh agus steiriligh le gal",
+                    "steep": "G\u00e9ar",
+                    "sterilize_wash": "Nigh agus steiriligh",
+                    "stir": "Corraigh",
+                    "summer_wash": "N\u00edoch\u00e1n samhraidh",
+                    "time_dry": "Triomaigh in am",
+                    "wash_and_dry": "Nigh agus triomaigh",
+                    "water_cotton": "Cad\u00e1s uisce",
+                    "water_fast_wash_30": "Nigh uisce-tapa 30",
+                    "water_intense_wash": "N\u00edoch\u00e1n dian le huisce",
+                    "water_kids": "P\u00e1ist\u00ed an uisce",
+                    "water_outdoor": "Uisce lasmuigh",
+                    "water_prevent_allergy": "Coscann uisce aill\u00e9irg\u00ed",
+                    "water_ssp": "SSP Uisce",
+                    "winter_wash": "N\u00ed an gheimhridh",
+                    "wool": "Olann"
+                }
+            },
+            "wash_progress": {
+                "name": "Dul chun cinn an n\u00edoch\u00e1in",
+                "state": {
+                    "dry": "Triom\u00fa",
+                    "hi_speed_spin": "Sn\u00edomh Ardluais",
+                    "idle": "D\u00edomhaoin",
+                    "pre_wash": "R\u00e9amh-n\u00edoch\u00e1n",
+                    "rinse": "Sruthl\u00fa",
+                    "soak": "Ag maos",
+                    "spin": "Sn\u00edomh",
+                    "wash": "N\u00edoch\u00e1n",
+                    "weight": "Me\u00e1chan"
+                }
+            },
+            "wash_strength": {
+                "name": "Neart n\u00edoch\u00e1in",
+                "state": {
+                    "medium": "Me\u00e1nach",
+                    "none": "Aon cheann",
+                    "strong": "L\u00e1idir",
+                    "weak": "Lag"
+                }
+            },
+            "wash_time": {
+                "name": "Am n\u00edoch\u00e1in"
+            },
+            "water_consumption": {
+                "name": "Tomhaltas uisce"
+            },
+            "water_consumption_average": {
+                "name": "Me\u00e1n-\u00eddi\u00fa uisce"
+            },
+            "water_consumption_big": {
+                "name": "Tomhaltas uisce comhioml\u00e1naithe"
+            },
+            "water_level": {
+                "name": "Leibh\u00e9al an uisce",
+                "state": {
+                    "4": "4",
+                    "auto": "Uath",
+                    "high": "Ard",
+                    "low": "\u00cdseal",
+                    "mid": "Me\u00e1nach"
+                }
+            },
+            "water_temperature": {
+                "name": "Teocht an uisce"
+            }
+        },
+        "switch": {
+            "ai_switch": {
+                "name": "Lasc AI"
+            },
+            "anion": {
+                "name": "Anion"
+            },
+            "aux_heating": {
+                "name": "T\u00e9amh c\u00fanta"
+            },
+            "child_lock": {
+                "name": "Glas leana\u00ed"
+            },
+            "disinfect": {
+                "name": "D\u00edghalraigh"
+            },
+            "megawater": {
+                "name": "Mega-Uisce"
+            },
+            "memo_u": {
+                "name": "Meamram-U"
+            },
+            "night_light": {
+                "name": "Solas o\u00edche"
+            },
+            "out_silent": {
+                "name": "M\u00f3d ci\u00fain lasmuigh"
+            },
+            "power": {
+                "name": "Cumhacht"
+            },
+            "prompt_tone": {
+                "name": "Ton pras"
+            },
+            "protection": {
+                "name": "Cosaint"
+            },
+            "pump": {
+                "name": "Caid\u00e9al"
+            },
+            "running": {
+                "name": "Ag rith"
+            },
+            "screen_display": {
+                "name": "Taispe\u00e1ntas sc\u00e1ile\u00e1in"
+            },
+            "self_clean": {
+                "name": "F\u00e9inghlanadh"
+            },
+            "smart_eye": {
+                "name": "S\u00fail chliste"
+            },
+            "sound": {
+                "name": "Fuaim"
+            },
+            "sterilization": {
+                "name": "Steirili\u00fa"
+            },
+            "tbh": {
+                "name": "TBH"
+            },
+            "variable_heating": {
+                "name": "Teas inathraithe"
+            },
+            "whole_tank_heating": {
+                "name": "T\u00e9amh an umair ar fad"
+            },
+            "zone1_curve": {
+                "name": "Cuar Chrios 1"
+            },
+            "zone2_curve": {
+                "name": "Cuar Chrios 2"
+            }
+        },
+        "time": {
+            "timing_regeneration": {
+                "name": "Am athghini\u00fana"
+            }
+        },
+        "water_heater": {
+            "water_heater_bathing": {
+                "name": "T\u00e9itheoir uisce folctha"
+            },
+            "water_heater_heating": {
+                "name": "T\u00e9itheoir uisce"
+            }
+        }
+    },
+    "exceptions": {
+        "device_communication_error": {
+            "message": "Earr\u00e1id ag cumars\u00e1id leis an ngl\u00e9as: {error}"
+        },
+        "e1_device_off": {
+            "message": "Cuir an miasniteoir ar si\u00fal sula dtosa\u00edonn t\u00fa ar thimthriall n\u00edoch\u00e1in."
+        },
+        "unable_connect_device": {
+            "message": "N\u00ed f\u00e9idir ceangal leis an ngl\u00e9as {device_id}"
+        },
+        "unable_initialize_device": {
+            "message": "N\u00ed f\u00e9idir an gl\u00e9as a thos\u00fa"
+        },
+        "unsupported_hvac_mode": {
+            "message": "N\u00ed thaca\u00edonn an gl\u00e9as seo le m\u00f3d HVAC {hvac_mode}."
+        }
+    },
+    "selector": {
+        "login_mode": {
+            "options": {
+                "account": "Dinti\u00fair do chuntais",
+                "preset": "Dinti\u00fair r\u00e9amhshocraithe scamall"
+            }
+        }
+    }
+}

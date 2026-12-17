@@ -1,0 +1,272 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Gailua dagoeneko konfiguratuta dago"
+        },
+        "error": {
+            "invalid_device_id_for_ip": "Gailuaren ID-a hautatutako IP helbidearekin ez dator bat",
+            "ip_address_mismatch": "IP helbidea aurkitutako gailuarekin ez dator bat",
+            "no_devices": "Ez da gailurik aurkitu"
+        },
+        "step": {
+            "auth_method": {
+                "title": "Autentifikazioa"
+            },
+            "list": {
+                "description": "{table}"
+            },
+            "login_credentials": {
+                "data": {
+                    "account": "Kontua",
+                    "password": "Pasahitza",
+                    "server": "Zerbitzaria"
+                },
+                "data_description": {
+                    "account": "Zure Midea lainoaren erabiltzaile-kontua edo posta elektronikoa."
+                },
+                "title": "Hodeiko saio-hasiera"
+            },
+            "manually": {
+                "data": {
+                    "device_id": "Gailuaren IDa",
+                    "ip_address": "IP helbidea",
+                    "key": "Gakoa",
+                    "port": "Ataka",
+                    "token": "Tokena",
+                    "type": "Mota"
+                },
+                "data_description": {
+                    "ip_address": "Zure Midea etxetresnaren bertako IP helbidea."
+                },
+                "title": "Eskuz konfiguratu"
+            },
+            "reconfigure": {
+                "data": {
+                    "ip_address": "IP helbidea"
+                },
+                "data_description": {
+                    "ip_address": "Zure Midea etxetresnaren bertako IP helbidea."
+                }
+            },
+            "search": {
+                "data": {
+                    "ip_address": "IP helbidea"
+                }
+            },
+            "user": {
+                "menu_options": {
+                    "manually": "Eskuz konfiguratu"
+                }
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "refrigerator_door": {
+                "name": "Hozgailuaren atea"
+            },
+            "refrigerator_door_overtime": {
+                "name": "Hozgailuaren atea denbora luzeegiz irekia"
+            }
+        },
+        "fan": {
+            "fan": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "baby": "Haurra",
+                            "customize": "Pertsonalizatu",
+                            "smart": "Adimentsua"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "state_attributes": {
+                    "effect": {
+                        "state": {
+                            "night": "Gaua"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "vacation_days": {
+                "name": "Opor egunak"
+            }
+        },
+        "select": {
+            "detect_mode": {
+                "state": {
+                    "off": "Itzalita",
+                    "pm_25": "PM2.5"
+                }
+            },
+            "direction": {
+                "name": "Norabidea",
+                "state": {
+                    "oscillate": "Oszilatu"
+                }
+            },
+            "fan_speed": {
+                "name": "Haizagailuaren abiadura",
+                "state": {
+                    "auto": "Automatikoa",
+                    "high": "Altua",
+                    "low": "Baxua",
+                    "lowest": "Baxuena",
+                    "medium": "Ertaina",
+                    "off": "Itzalita"
+                }
+            },
+            "mode": {
+                "name": "Modua",
+                "state": {
+                    "auto": "Automatikoa",
+                    "fast": "Azkarra",
+                    "manual": "Eskuzkoa",
+                    "smoke": "Kea"
+                }
+            },
+            "oscillation_angle": {
+                "state": {
+                    "off": "Itzalita"
+                }
+            },
+            "oscillation_mode": {
+                "state": {
+                    "both": "Biak",
+                    "off": "Itzalita"
+                }
+            },
+            "screen_display": {
+                "state": {
+                    "off": "Itzalita"
+                }
+            },
+            "silent_level": {
+                "state": {
+                    "off": "Itzalita"
+                }
+            },
+            "tilting_angle": {
+                "state": {
+                    "off": "Itzalita"
+                }
+            },
+            "wind_lr_angle": {
+                "state": {
+                    "left": "Ezker",
+                    "middle": "Erdia",
+                    "off": "Itzalita",
+                    "right": "Eskuin"
+                }
+            },
+            "wind_ud_angle": {
+                "state": {
+                    "down": "Behera",
+                    "middle": "Erdia",
+                    "off": "Itzalita",
+                    "up": "Gora"
+                }
+            }
+        },
+        "sensor": {
+            "dehydration_level": {
+                "state": {
+                    "high": "Altua",
+                    "low": "Baxua",
+                    "medium": "Ertaina",
+                    "none": "Bat ere ez"
+                }
+            },
+            "detergent": {
+                "state": {
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "less": "Gutxiago",
+                    "medium": "Ertaina",
+                    "more": "Gehiago",
+                    "no": "Bat ere ez"
+                }
+            },
+            "mode": {
+                "state": {
+                    "smart": "Adimentsua"
+                }
+            },
+            "softener": {
+                "state": {
+                    "3": "3",
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "no": "Bat ere ez"
+                }
+            },
+            "status": {
+                "name": "Egoera",
+                "state": {
+                    "fault": "Akatsa",
+                    "idle": "Inaktiboa",
+                    "pause": "Pausatuta",
+                    "paused": "Pausatuta"
+                }
+            },
+            "wash_program": {
+                "state": {
+                    "child": "Haurra",
+                    "color": "Kolorea",
+                    "fast": "Azkarra",
+                    "mute": "Mututu"
+                }
+            },
+            "wash_progress": {
+                "state": {
+                    "idle": "Inaktiboa"
+                }
+            },
+            "wash_strength": {
+                "state": {
+                    "medium": "Ertaina",
+                    "none": "Bat ere ez",
+                    "strong": "Indartsua",
+                    "weak": "Ahula"
+                }
+            },
+            "water_level": {
+                "name": "Ur maila",
+                "state": {
+                    "4": "4",
+                    "auto": "Automatikoa",
+                    "high": "Altua",
+                    "low": "Baxua",
+                    "mid": "Ertaina"
+                }
+            }
+        },
+        "switch": {
+            "pump": {
+                "name": "Ponpa"
+            },
+            "sound": {
+                "name": "Soinua"
+            }
+        }
+    },
+    "selector": {
+        "login_mode": {
+            "options": {
+                "account": "Zure kontuaren kredentzialak"
+            }
+        }
+    }
+}

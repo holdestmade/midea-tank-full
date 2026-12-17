@@ -1,0 +1,1020 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Dispositivo j\u00e1 configurado"
+        },
+        "error": {
+            "account_locked": "Demasiadas tentativas de in\u00edcio de sess\u00e3o falhadas. Aguarde cerca de cinco minutos antes de tentar novamente. (erro {error_code})",
+            "cloud_error": "A nuvem da Midea devolveu um erro. Verifique os registos para obter mais detalhes e tente novamente. (erro {error_code})",
+            "cloud_session_expired": "A sess\u00e3o de in\u00edcio de sess\u00e3o na nuvem da Midea j\u00e1 n\u00e3o \u00e9 v\u00e1lida. Tente novamente. (erro {error_code})",
+            "device_auth_failed": "N\u00e3o foi poss\u00edvel estabelecer liga\u00e7\u00e3o com a configura\u00e7\u00e3o fornecida",
+            "device_not_registered": "Esta conta na nuvem da Midea n\u00e3o est\u00e1 autorizada para este dispositivo. O dispositivo est\u00e1 registado numa conta diferente. (erro {error_code})",
+            "invalid_auth": "Autentica\u00e7\u00e3o inv\u00e1lida (erro {error_code})",
+            "invalid_cloud_server": "Esta conta n\u00e3o est\u00e1 registada no servidor na nuvem selecionado. Escolha o servidor onde a conta foi criada. (erro {error_code})",
+            "invalid_device_id_for_ip": "O ID do dispositivo n\u00e3o corresponde ao endere\u00e7o IP selecionado",
+            "invalid_device_ip": "N\u00e3o foi poss\u00edvel encontrar um dispositivo compat\u00edvel neste endere\u00e7o IP",
+            "invalid_token": "O token e a chave devem ser cadeias hexadecimais v\u00e1lidas",
+            "ip_address_mismatch": "O endere\u00e7o IP n\u00e3o corresponde ao dispositivo detetado",
+            "login_failed": "N\u00e3o foi poss\u00edvel iniciar sess\u00e3o no servidor na nuvem selecionado",
+            "no_devices": "Nenhum dispositivo encontrado",
+            "preset_login_failed": "N\u00e3o foi poss\u00edvel iniciar sess\u00e3o com a conta predefinida",
+            "protocol_mismatch": "O protocolo n\u00e3o corresponde ao do dispositivo detetado",
+            "token_unavailable": "N\u00e3o foi poss\u00edvel obter um token e uma chave v\u00e1lidos da cloud",
+            "too_many_logged_in_devices": "A conta na nuvem da Midea tem demasiadas sess\u00f5es ativas. Encerre a sess\u00e3o na aplica\u00e7\u00e3o da Midea nos outros dispositivos e tente novamente. (erro {error_code})",
+            "type_mismatch": "O tipo n\u00e3o corresponde ao dispositivo detetado"
+        },
+        "step": {
+            "auth_method": {
+                "data": {
+                    "login_mode": "Modo de in\u00edcio de sess\u00e3o"
+                },
+                "data_description": {
+                    "login_mode": "Como efetuar a autentica\u00e7\u00e3o na cloud Midea"
+                },
+                "description": "Escolha a forma como pretende efetuar a autentica\u00e7\u00e3o.",
+                "title": "Autentica\u00e7\u00e3o"
+            },
+            "auto": {
+                "data_description": {
+                    "device": "Selecione o dispositivo detetado para o configurar"
+                },
+                "title": "Selecione um dispositivo detetado"
+            },
+            "list": {
+                "description": "{table}",
+                "title": "Eletrodom\u00e9sticos encontrados"
+            },
+            "login_credentials": {
+                "data": {
+                    "account": "Conta",
+                    "password": "Palavra-passe",
+                    "server": "Servidor"
+                },
+                "data_description": {
+                    "account": "O nome de utilizador ou endere\u00e7o de email da sua conta na cloud Midea",
+                    "server": "O servidor cloud da Midea para a sua regi\u00e3o"
+                },
+                "title": "Iniciar sess\u00e3o na cloud"
+            },
+            "manually": {
+                "data": {
+                    "device_id": "ID do dispositivo",
+                    "ip_address": "Endere\u00e7o IP",
+                    "key": "Chave",
+                    "model": "Modelo",
+                    "port": "Porta",
+                    "protocol": "Protocolo",
+                    "subtype": "Subtipo",
+                    "token": "Token",
+                    "type": "Tipo"
+                },
+                "data_description": {
+                    "device_id": "O ID do seu aparelho Midea",
+                    "ip_address": "O endere\u00e7o IP local do seu aparelho Midea",
+                    "key": "A chave do seu eletrodom\u00e9stico Midea (cadeia hexadecimal)",
+                    "model": "O modelo do seu eletrodom\u00e9stico Midea",
+                    "port": "A porta local utilizada pelo seu eletrodom\u00e9stico Midea",
+                    "protocol": "O protocolo utilizado pelo seu eletrodom\u00e9stico Midea",
+                    "subtype": "O subtipo do seu eletrodom\u00e9stico Midea",
+                    "token": "O token do seu eletrodom\u00e9stico Midea (cadeia hexadecimal)",
+                    "type": "O tipo do seu eletrodom\u00e9stico Midea"
+                },
+                "title": "Configurar manualmente"
+            },
+            "reconfigure": {
+                "data": {
+                    "ip_address": "Endere\u00e7o IP"
+                },
+                "data_description": {
+                    "ip_address": "O endere\u00e7o IP local do seu aparelho Midea"
+                },
+                "title": "Defina o novo endere\u00e7o IP do seu dispositivo"
+            },
+            "search": {
+                "data": {
+                    "ip_address": "Endere\u00e7o IP"
+                },
+                "data_description": {
+                    "ip_address": "Digite 'auto' para analisar a sua rede ou introduza um endere\u00e7o IP espec\u00edfico"
+                },
+                "title": "Procurar dispositivos"
+            },
+            "user": {
+                "menu_options": {
+                    "list": "Listar apenas todos os eletrodom\u00e9sticos",
+                    "manually": "Configurar manualmente",
+                    "search": "Pesquisa autom\u00e1tica"
+                },
+                "title": "Configurar Midea"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "arofene_link": {
+                "name": "Metanal"
+            },
+            "door_warn": {
+                "name": "Aviso relativo \u00e0 porta"
+            },
+            "fall_asleep_status": {
+                "name": "Adormecer"
+            },
+            "filter_cleaning_reminder": {
+                "name": "Limpeza do filtro"
+            },
+            "freezer_door": {
+                "name": "Porta do congelador"
+            },
+            "freezer_door_overtime": {
+                "name": "A porta do congelador ficou aberta durante demasiado tempo"
+            },
+            "full_dust": {
+                "name": "P\u00f3 total"
+            },
+            "header_exist": {
+                "name": "Cabe\u00e7alho"
+            },
+            "heating": {
+                "name": "A aquecer"
+            },
+            "keep_warm": {
+                "name": "Manter quente"
+            },
+            "led_status": {
+                "name": ""
+            },
+            "night_mode": {
+                "name": "Modo noturno"
+            },
+            "protection": {
+                "name": "Prote\u00e7\u00e3o"
+            },
+            "refrigerator_door": {
+                "name": "Porta do frigor\u00edfico"
+            },
+            "refrigerator_door_overtime": {
+                "name": "A porta do frigor\u00edfico ficou aberta durante demasiado tempo"
+            },
+            "rinse_aid": {
+                "name": "Abrilhantador"
+            },
+            "salt": {
+                "name": "Sal"
+            },
+            "screen_status": {
+                "name": "Ecr\u00e3"
+            },
+            "tank_full": {
+                "name": "Dep\u00f3sito cheio"
+            },
+            "water_pump_running": {
+                "name": "A bomba de \u00e1gua est\u00e1 a funcionar"
+            }
+        },
+        "button": {
+            "reset_filter": {
+                "name": "Reiniciar os contadores dos filtros"
+            },
+            "start": {
+                "name": "Iniciar"
+            }
+        },
+        "climate": {
+            "climate": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "full": "Cheio",
+                            "silent": "Silencioso"
+                        }
+                    }
+                }
+            },
+            "climate_zone1": {
+                "name": "Term\u00f3stato da Zona 1"
+            },
+            "climate_zone2": {
+                "name": "Term\u00f3stato da Zona 2"
+            }
+        },
+        "fan": {
+            "fan": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "baby": "Beb\u00e9",
+                            "circulation": "Circula\u00e7\u00e3o",
+                            "comfort": "Conforto",
+                            "customize": "Personalizar",
+                            "eco": "",
+                            "induction": "Indu\u00e7\u00e3o",
+                            "natural": "Natural",
+                            "silent": "Silencioso",
+                            "sleep": "Dormir",
+                            "smart": "Inteligente",
+                            "soft": "Suave",
+                            "strong": "Forte",
+                            "warm": "Quente"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "state_attributes": {
+                    "effect": {
+                        "state": {
+                            "cinema": "Cinema",
+                            "living": "Vida",
+                            "mildly": "Ligeiramente",
+                            "night": "Noite",
+                            "reading": "A ler"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "dry_level": {
+                "name": "N\u00edvel de secagem"
+            },
+            "flushing_days": {
+                "name": "Dias de descarga"
+            },
+            "heating_level": {
+                "name": "N\u00edvel de aquecimento"
+            },
+            "leak_water_protection_value": {
+                "name": "V\u00e1lvula de prote\u00e7\u00e3o contra fugas de \u00e1gua"
+            },
+            "salt_setting": {
+                "name": "Regula\u00e7\u00e3o do sal"
+            },
+            "seat_temp_level": {
+                "name": "N\u00edvel de temperatura do assento"
+            },
+            "vacation_days": {
+                "name": "Dias de f\u00e9rias"
+            },
+            "water_hardness": {
+                "name": "Dureza da \u00e1gua"
+            },
+            "water_temp_level": {
+                "name": "N\u00edvel de temperatura da \u00e1gua"
+            }
+        },
+        "select": {
+            "detect_mode": {
+                "name": "Modo de dete\u00e7\u00e3o",
+                "state": {
+                    "methanal": "Formalde\u00eddo",
+                    "off": "Desligado",
+                    "pm_25": "PM2.5"
+                }
+            },
+            "direction": {
+                "name": "Dire\u00e7\u00e3o",
+                "state": {
+                    "oscillate": "Oscilar"
+                }
+            },
+            "fan_speed": {
+                "name": "Velocidade da ventoinha",
+                "state": {
+                    "auto": "Auto",
+                    "high": "Forte",
+                    "low": "Fraco",
+                    "lowest": "Mais baixo",
+                    "medium": "M\u00e9dio",
+                    "off": "Desligado",
+                    "standby": "Em espera"
+                }
+            },
+            "mode": {
+                "name": "Modo",
+                "state": {
+                    "auto": "Auto",
+                    "fast": "R\u00e1pido",
+                    "manual": "Manual",
+                    "sleep": "Dormir",
+                    "smoke": "Fumo",
+                    "standby": "Em espera"
+                }
+            },
+            "oscillation_angle": {
+                "name": "\u00c2ngulo de oscila\u00e7\u00e3o",
+                "state": {
+                    "off": "Desligado"
+                }
+            },
+            "oscillation_mode": {
+                "name": "Modo de oscila\u00e7\u00e3o",
+                "state": {
+                    "both": "Ambos",
+                    "curve_8": "Curva 8",
+                    "curve_w": "Curva W",
+                    "off": "Desligado",
+                    "oscillation": "Oscila\u00e7\u00e3o",
+                    "reserved": "Reservado",
+                    "tilting": "Inclina\u00e7\u00e3o"
+                }
+            },
+            "rate_select": {
+                "name": "Limite da taxa de pot\u00eancia"
+            },
+            "screen_display": {
+                "name": "Exibi\u00e7\u00e3o no ecr\u00e3",
+                "state": {
+                    "bright": "Brilhante",
+                    "dim": "Escuro",
+                    "off": "Desligado"
+                }
+            },
+            "silent_level": {
+                "name": "N\u00edvel silencioso",
+                "state": {
+                    "off": "Desligado",
+                    "silent": "Silencioso",
+                    "super_silent": "Super silencioso"
+                }
+            },
+            "tilting_angle": {
+                "name": "\u00c2ngulo de inclina\u00e7\u00e3o",
+                "state": {
+                    "minus_60": "Menos 60",
+                    "off": "Desligado",
+                    "plus_60": "Mais 60"
+                }
+            },
+            "water_level_set": {
+                "name": "Regula\u00e7\u00e3o do n\u00edvel da \u00e1gua"
+            },
+            "wind_lr_angle": {
+                "name": "Fluxo de ar horizontal",
+                "state": {
+                    "left": "Esquerda",
+                    "left_mid": "Centro-esquerda",
+                    "middle": "Meio",
+                    "off": "Desligar",
+                    "right": "Direita",
+                    "right_mid": "Centro direita"
+                }
+            },
+            "wind_ud_angle": {
+                "name": "Fluxo de ar vertical",
+                "state": {
+                    "down": "Baixo",
+                    "down_mid": "M\u00e9dio baixo",
+                    "middle": "M\u00e9dio",
+                    "off": "Desligar",
+                    "up": "Cima",
+                    "up_mid": "Pelo meio"
+                }
+            }
+        },
+        "sensor": {
+            "bathing_leaving_temperature": {
+                "name": "Temperatura \u00e0 sa\u00edda do banho"
+            },
+            "bottom_compartment_temperature": {
+                "name": "Temperatura do compartimento inferior"
+            },
+            "bottom_temperature": {
+                "name": "Temperatura no fundo"
+            },
+            "compressor_current": {
+                "name": "Corrente do compressor"
+            },
+            "compressor_frequency": {
+                "name": "Frequ\u00eancia do compressor"
+            },
+            "compressor_power": {
+                "name": "Pot\u00eancia do compressor"
+            },
+            "compressor_temperature": {
+                "name": "Temperatura do compressor"
+            },
+            "compressor_voltage": {
+                "name": "Tens\u00e3o do compressor"
+            },
+            "condenser_temperature": {
+                "name": "Temperatura do condensador"
+            },
+            "current_energy_consumption": {
+                "name": "Consumo atual de energia"
+            },
+            "dehydration_level": {
+                "state": {
+                    "high": "Alto",
+                    "low": "Baixo",
+                    "medium": "M\u00e9dio",
+                    "none": "Nenhum"
+                }
+            },
+            "detergent": {
+                "name": "Detergente",
+                "state": {
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Insuficiente",
+                    "less": "Menos",
+                    "medium": "M\u00e9dio",
+                    "more": "Mais",
+                    "no": "Nenhum"
+                }
+            },
+            "discharge_pipe_temperature": {
+                "name": "Temperatura do tubo de descarga"
+            },
+            "dry_program": {
+                "name": "Programa de secagem",
+                "state": {
+                    "air_wash": "Lavagem a ar",
+                    "baby_clothes": "Roupa de beb\u00e9",
+                    "bed_clothes": "Roupa de cama",
+                    "bedsheet": "Len\u00e7ol",
+                    "dehumidification": "Desumidifica\u00e7\u00e3o",
+                    "dehumidify": "Desumidificar",
+                    "down_jacket": "Casaco de penas",
+                    "eco_dry": "Secagem Eco",
+                    "enzyme": "Enzima",
+                    "fixed_time_dry": "Secagem em tempo fixo",
+                    "fresh_air": "Ar fresco",
+                    "hot_air_dry": "Secagem com ar quente",
+                    "intelligent_dry": "Secagem inteligente",
+                    "jean": "Jeans",
+                    "low_temp_dry": "Secagem a baixa temperatura",
+                    "mixed_wash": "Lavagem mista",
+                    "night_dry": "Secagem noturna",
+                    "outdoor": "Exterior",
+                    "plush": "Pel\u00facia",
+                    "quick_dry": "Secagem r\u00e1pida",
+                    "shirt": "Camisa",
+                    "silk": "Seda",
+                    "smart_dry": "Secagem inteligente",
+                    "sport_clothes": "Roupa desportiva",
+                    "standard": "Padr\u00e3o",
+                    "steam_care": "Tratamento a vapor",
+                    "steam_no_iron": "Vapor, sem ferro de engomar",
+                    "steam_sterilize": "Esterilizar a vapor",
+                    "sterilize": "Esterilizar",
+                    "towel": "Toalha",
+                    "underwear": "Roupa interior",
+                    "warm_clothes": "Roupa quente",
+                    "wool": "L\u00e3"
+                }
+            },
+            "dry_temperature": {
+                "name": "Temperatura seca"
+            },
+            "energy_consumption_24h": {
+                "name": "Consumo energ\u00e9tico num intervalo de 24 horas"
+            },
+            "evaporator_temperature": {
+                "name": "Temperatura do evaporador"
+            },
+            "filter_available_days": {
+                "name": "Dias dispon\u00edveis do filtro {filter_number}"
+            },
+            "filter_life": {
+                "name": "Vida \u00fatil do filtro"
+            },
+            "filter_life_level": {
+                "name": "Filtro {filter_number} - vida \u00fatil"
+            },
+            "flex_zone_actual_temp": {
+                "name": "Temperatura real da zona flex\u00edvel"
+            },
+            "flex_zone_setting_temp": {
+                "name": "Temperatura de regula\u00e7\u00e3o da zona flex\u00edvel"
+            },
+            "flow_rate": {
+                "name": "Caudal"
+            },
+            "freezer_actual_temp": {
+                "name": "Temperatura real do congelador"
+            },
+            "freezer_setting_temp": {
+                "name": "Temperatura de regula\u00e7\u00e3o do congelador"
+            },
+            "hcho": {
+                "name": "Formalde\u00eddo"
+            },
+            "heating_leaving_temperature": {
+                "name": "Temperatura de sa\u00edda do aquecimento"
+            },
+            "heating_power": {
+                "name": "Pot\u00eancia de aquecimento"
+            },
+            "humidity_compensate": {
+                "name": "Compensa\u00e7\u00e3o da humidade"
+            },
+            "humidity_raw": {
+                "name": "Humidade bruta"
+            },
+            "in_tds": {
+                "name": "Em TDS"
+            },
+            "indoor_coil_temperature": {
+                "name": "Temperatura da bobina interior"
+            },
+            "indoor_fan_speed": {
+                "name": "Velocidade da ventoinha interior"
+            },
+            "indoor_humidity": {
+                "name": "Humidade interior"
+            },
+            "indoor_temperature": {
+                "name": "Temperatura interior"
+            },
+            "keep_warm_time": {
+                "name": "Tempo de manuten\u00e7\u00e3o da temperatura"
+            },
+            "middle_compartment_temperature": {
+                "name": "Temperatura do compartimento central"
+            },
+            "mode": {
+                "name": "Modo",
+                "state": {
+                    "appetizing_congee": "Congee apetitoso",
+                    "assorte_rice": "Arroz variado",
+                    "baby_congee": "Papa para beb\u00e9s",
+                    "baby_rice": "Arroz para beb\u00e9s",
+                    "baby_side": "Lado do beb\u00e9",
+                    "bean_rice_congee": "Congee de arroz com feij\u00e3o",
+                    "black_buckwheat_rice": "Arroz de trigo sarraceno preto",
+                    "boil_congee": "Cozinhar o congee",
+                    "boil_egg": "Cozinhar ovo",
+                    "canton_soup": "Sopa cantonesa",
+                    "chop": "Cortar",
+                    "clean": "Limpar",
+                    "coarse_congee": "Papa grossa",
+                    "coarse_rice": "Arroz grosso",
+                    "congee_coup": "Sopa de papas",
+                    "cook_congee": "Cozinhar papas",
+                    "cook_rice": "Cozinhar arroz",
+                    "cook_soup": "Cozinhar sopa",
+                    "corn": "Milho",
+                    "corn_congee": "Papa de milho",
+                    "crispy_rice": "Arroz crocante",
+                    "delicious_steam": "Vapor delicioso",
+                    "diy": "",
+                    "earthen_pot_congee": "Papa de arroz em panela de barro",
+                    "egg": "Ovo",
+                    "egg_custard": "Creme de ovos",
+                    "eight_treasures_congee": "Papa de arroz Oito Tesouros",
+                    "eight_treasures_rice": "Arroz dos Oito Tesouros",
+                    "essence_rice": "Arroz essencial",
+                    "factory_test": "Teste de f\u00e1brica",
+                    "fast_boil": "Fervura r\u00e1pida",
+                    "fast_congee": "Papa de arroz r\u00e1pida",
+                    "fast_cook_rice": "Arroz de cozedura r\u00e1pida",
+                    "fast_rice": "Arroz r\u00e1pido",
+                    "few_rice": "Pouco arroz",
+                    "firewood_rice": "Arroz de lenha",
+                    "five_ceeals_rice": "Arroz de cinco cereais",
+                    "four_color_vegetables": "Quatro vegetais coloridos",
+                    "fragrant_dense_congee": "Papa de arroz  perfumado",
+                    "fragrant_rice": "Arroz perfumado",
+                    "fruit_vegetable_paste": "Pasta de frutas e legumes",
+                    "green_buckwheat_rice": "Arroz de trigo sarraceno verde",
+                    "gruel": "",
+                    "heat_rice": "Aquecer o arroz",
+                    "hot_fast_rice": "Arroz quente e r\u00e1pido",
+                    "hot_spring_egg": "Ovo de \u00e1guas termais",
+                    "infant_congee": "Papas para beb\u00e9s",
+                    "iron_pan_rice": "Arroz na frigideira de ferro",
+                    "keep_fresh": "Manter fresco",
+                    "keep_warm": "Manter quente",
+                    "low_sugar_rice": "Arroz com baixo teor de a\u00e7\u00facar",
+                    "luscious_boiled": "Cozido e suculento",
+                    "luscious_rice": "Arroz delicioso",
+                    "make_cake": "Fazer um bolo",
+                    "millet_congee": "Papas de milho-mi\u00fado",
+                    "millet_mixed_rice": "Arroz misto com milho-mi\u00fado",
+                    "no_water_treat": "Sem tratamento da \u00e1gua",
+                    "normal": "Normal",
+                    "normal_continus": "Normal cont\u00ednuo",
+                    "northeast_stew": "Guisado do Nordeste",
+                    "nutrition_stew": "Guisado nutritivo",
+                    "older_rice": "Arroz mais velho",
+                    "olla_pan_rice": "Arroz na panela de barro",
+                    "one_two_cook": "Um, dois, cozinhe",
+                    "online_celebrity_rice": "Arroz das celebridades da Internet",
+                    "original_steame": "Vapor original",
+                    "pork_porridge": "Papas de porco",
+                    "pottery_jar_soup": "Sopa em jarro de barro",
+                    "quick_freeze_bun": "P\u00e3o de congelamento r\u00e1pido",
+                    "red_potato": "Batata vermelha",
+                    "regimen_congee": "Papa de arroz de dieta",
+                    "regimen_soup": "Sopa de dieta",
+                    "reserve": "Reserva",
+                    "resveratrol_rice": "Arroz com resveratrol",
+                    "rice_paste": "Pasta de arroz",
+                    "rice_soup": "Sopa de arroz",
+                    "rice_wine": "Vinho de arroz",
+                    "roughage_rice": "Arroz integral",
+                    "service": "Servi\u00e7o",
+                    "shelled_rice": "Arroz descascado",
+                    "smart": "Inteligente",
+                    "soup_rice": "Arroz para sopa",
+                    "sprout_rice": "Arroz germinado",
+                    "standard_cook_rice": "Cozedura de arroz normal",
+                    "steam_corn": "Milho a vapor",
+                    "steam_egg": "Ovo a vapor",
+                    "steam_red_potato": "Batata vermelha a vapor",
+                    "steam_ribs": "Costeletas a vapor",
+                    "steame_fish": "Peixe a vapor",
+                    "steep_rice": "Demolhar arroz",
+                    "stew_soup": "Sopa de guisado",
+                    "stewing": "Guisar",
+                    "stone_bowl_rice": "Arroz na tigela de pedra",
+                    "sushi_rice": "Arroz para sushi",
+                    "trichromatic_coarse_grain": "Tricrom\u00e1tico de gr\u00e3o grosso",
+                    "uncap_boil": "Retirar a tampa da panela",
+                    "vegetable_porridge": "Papa de legumes",
+                    "vegetable_rice": "Arroz com legumes",
+                    "warm_milk": "Leite morno",
+                    "yellow_wheat_rice": "Arroz de trigo amarelo",
+                    "yoghourt": "Iogurte"
+                }
+            },
+            "out_tds": {
+                "name": "TDS exterior"
+            },
+            "outdoor_temperature": {
+                "name": "Temperatura exterior"
+            },
+            "pmv": {
+                "name": "Voto m\u00e9dio previsto"
+            },
+            "realtime_power": {
+                "name": "Pot\u00eancia em tempo real"
+            },
+            "refrigerator_actual_temp": {
+                "name": "Temperatura real do frigor\u00edfico"
+            },
+            "refrigerator_setting_temp": {
+                "name": "Temperatura de regula\u00e7\u00e3o do frigor\u00edfico"
+            },
+            "remaining_days": {
+                "name": "Dias que faltam"
+            },
+            "right_flex_zone_actual_temp": {
+                "name": "Temperatura real na zona de flex\u00e3o direita"
+            },
+            "right_flex_zone_setting_temp": {
+                "name": "Temperatura de regula\u00e7\u00e3o da zona de flexibilidade direita"
+            },
+            "salt_available": {
+                "name": "Sal dispon\u00edvel"
+            },
+            "seat_temperature": {
+                "name": "Temperatura do banco"
+            },
+            "soak_time": {
+                "name": "Tempo de imers\u00e3o"
+            },
+            "softener": {
+                "name": "Amaciador",
+                "state": {
+                    "3": "",
+                    "4": "",
+                    "5": "",
+                    "6": "",
+                    "7": "",
+                    "8": "8",
+                    "insufficient": "Insuficiente",
+                    "intelligent": "Inteligente",
+                    "no": "Nenhum",
+                    "programed": "Programado"
+                }
+            },
+            "softwater_available": {
+                "name": "\u00c1gua macia dispon\u00edvel"
+            },
+            "status": {
+                "name": "Estado",
+                "state": {
+                    "delay": "Atrasado",
+                    "delay_choosing": "Adiar a escolha",
+                    "delay_pause": "Diferimento em pausa",
+                    "end": "Fim",
+                    "fault": "Avaria",
+                    "finished": "Terminado",
+                    "idle": "Inativo",
+                    "pause": "Em pausa",
+                    "paused": "Em pausa",
+                    "prevent_wrinkle_end": "Prevenir o aparecimento de rugas",
+                    "standby": "Em espera",
+                    "start": "Iniciar",
+                    "working": "A trabalhar"
+                }
+            },
+            "tank_actual_temperature": {
+                "name": "Temperatura do dep\u00f3sito"
+            },
+            "tank_level": {
+                "name": "N\u00edvel do dep\u00f3sito"
+            },
+            "target_compressor_frequency": {
+                "name": "Frequ\u00eancia alvo do compressor"
+            },
+            "target_indoor_fan_speed": {
+                "name": "Velocidade pretendida da ventoinha interior"
+            },
+            "target_temperature": {
+                "name": "Temperatura alvo"
+            },
+            "temp_tw_in": {
+                "name": "Temperatura da entrada de \u00e1gua"
+            },
+            "temp_tw_out": {
+                "name": "Temperatura de sa\u00edda da \u00e1gua"
+            },
+            "temperature_compensate": {
+                "name": "Compensa\u00e7\u00e3o de temperatura"
+            },
+            "temperature_raw": {
+                "name": "Temperatura bruta"
+            },
+            "time_remaining": {
+                "name": "Tempo restante"
+            },
+            "top_compartment_temperature": {
+                "name": "Temperatura do compartimento superior"
+            },
+            "top_temperature": {
+                "name": "Temperatura m\u00e1xima"
+            },
+            "total_energy_consumption": {
+                "name": "Consumo total de energia"
+            },
+            "total_produced_energy": {
+                "name": "Energia total produzida"
+            },
+            "tvoc": {
+                "name": "TVOC"
+            },
+            "use_days": {
+                "name": "Dias de utiliza\u00e7\u00e3o"
+            },
+            "variable_mode": {
+                "name": "Modo vari\u00e1vel",
+                "state": {
+                    "cold_drink": "Bebida fresca",
+                    "dry_zone": "Zona seca",
+                    "none": "Nenhum",
+                    "partial_freezing": "Congelamento parcial",
+                    "soft_freezing": "Congelamento suave",
+                    "zero_fresh": "Zero fresco"
+                }
+            },
+            "wash_program": {
+                "name": "Programa de lavagem",
+                "state": {
+                    "air_dry": "Secar com ar",
+                    "air_wash": "Lavagem a ar",
+                    "allergy_care": "Tratamento das alergias",
+                    "aromatherapy": "Aromaterapia",
+                    "baby_clothes": "Roupa de beb\u00e9",
+                    "baby_clothes_min": "Roupa de beb\u00e9 - m\u00ednimo",
+                    "bath_towel": "Toalha de banho",
+                    "blanket": "Manta",
+                    "bucket_dry": "Balde seco",
+                    "bulky": "Volumoso",
+                    "child": "Crian\u00e7a",
+                    "cold_wash": "Lavagem a frio",
+                    "color": "Cor",
+                    "cook_wash": "Cozinhar e lavar",
+                    "diy0": "",
+                    "diy2": "",
+                    "down_jacket": "Casaco de penas",
+                    "eco": "",
+                    "eco_40_60": "",
+                    "embathe": "",
+                    "enzyme": "Enzima",
+                    "fast": "R\u00e1pido",
+                    "fast_dry": "Secagem r\u00e1pida",
+                    "fast_wash": "Lavagem r\u00e1pida",
+                    "fast_wash_min": "Lavagem r\u00e1pida (m\u00edn.)",
+                    "fitness_clothes": "Roupa de gin\u00e1stica",
+                    "fresh_air": "Ar fresco",
+                    "fresh_remove_wrinkle": "Elimina as rugas de forma imediata",
+                    "green_wool": "L\u00e3 verde",
+                    "heart_wash": "Lavagem card\u00edaca",
+                    "insight_wash": "Lavagem Insight",
+                    "intelligent": "Inteligente",
+                    "jean": "",
+                    "kids": "Crian\u00e7as",
+                    "love": "Amor",
+                    "memory": "Mem\u00f3ria",
+                    "mink": "",
+                    "mixed_wash": "Lavagem mista",
+                    "mixed_wash_min": "Lavagem mista (m\u00edn.)",
+                    "mute": "Silenciar",
+                    "new_clothes_wash": "Lavagem de roupa nova",
+                    "night_fresh_wash": "Lavagem refrescante noturna",
+                    "outdoor": "Exterior",
+                    "prevent_allergy": "Prevenir a alergia",
+                    "quick_wash": "Lavagem r\u00e1pida",
+                    "remove_mite_wash": "Remover o produto de lavagem contra \u00e1caros",
+                    "self_wash_5": "Lavagem sem assist\u00eancia 5",
+                    "self_wash_min": "Lavagem autom\u00e1tica m\u00ednima",
+                    "shirt": "Camisa",
+                    "silk": "Seda",
+                    "silk_wash": "Lavagem para seda",
+                    "single_drying": "Secagem \u00fanica",
+                    "soft_wash": "Lavagem suave",
+                    "specialist": "Especialista",
+                    "sport_clothes": "Roupa desportiva",
+                    "spring_autumn_wash": "Lavagem de primavera e outono",
+                    "ssp": "",
+                    "standard": "Padr\u00e3o",
+                    "steam_care": "Tratamento a vapor",
+                    "steam_sterilize_wash": "Lavagem com esteriliza\u00e7\u00e3o a vapor",
+                    "steep": "\u00cdngreme",
+                    "sterilize_wash": "Lavagem esterilizante",
+                    "stir": "Mexer",
+                    "summer_wash": "Lavagem de ver\u00e3o",
+                    "time_dry": "Tempo de secagem",
+                    "wash_and_dry": "Lavar e secar",
+                    "water_cotton": "Algod\u00e3o-de-\u00e1gua",
+                    "water_fast_wash_30": "Lavagem r\u00e1pida com \u00e1gua a 30",
+                    "water_intense_wash": "Lavagem com grande consumo de \u00e1gua",
+                    "water_kids": "Crian\u00e7as da \u00e1gua",
+                    "water_outdoor": "\u00c1gua ao ar livre",
+                    "water_prevent_allergy": "A \u00e1gua previne as alergias",
+                    "water_ssp": "PSS da \u00c1gua",
+                    "winter_wash": "Lavagem de inverno",
+                    "wool": "L\u00e3"
+                }
+            },
+            "wash_progress": {
+                "name": "Progresso da lavagem",
+                "state": {
+                    "dry": "Secagem",
+                    "hi_speed_spin": "Centrifuga\u00e7\u00e3o de alta velocidade",
+                    "idle": "Inativo",
+                    "pre_wash": "Pr\u00e9-lavagem",
+                    "rinse": "A enxaguar",
+                    "soak": "Imers\u00e3o",
+                    "spin": "A rodar",
+                    "wash": "Lavagem",
+                    "weight": "Pesagem"
+                }
+            },
+            "wash_strength": {
+                "name": "Resist\u00eancia \u00e0 lavagem",
+                "state": {
+                    "medium": "M\u00e9dio",
+                    "none": "Nenhum",
+                    "strong": "Forte",
+                    "weak": "Fraco"
+                }
+            },
+            "wash_time": {
+                "name": "Tempo de lavagem"
+            },
+            "water_consumption": {
+                "name": "Consumo de \u00e1gua"
+            },
+            "water_consumption_average": {
+                "name": "M\u00e9dia do consumo de \u00e1gua"
+            },
+            "water_consumption_big": {
+                "name": "Consumo de \u00e1gua agregado"
+            },
+            "water_level": {
+                "name": "N\u00edvel da \u00e1gua",
+                "state": {
+                    "4": "4",
+                    "auto": "Auto",
+                    "high": "Alto",
+                    "low": "Baixo",
+                    "mid": "M\u00e9dio"
+                }
+            },
+            "water_temperature": {
+                "name": "Temperatura da \u00e1gua"
+            }
+        },
+        "switch": {
+            "ai_switch": {
+                "name": "Interruptor de IA"
+            },
+            "anion": {
+                "name": "Ani\u00e3o"
+            },
+            "aux_heating": {
+                "name": "Aquecimento auxiliar"
+            },
+            "child_lock": {
+                "name": "Bloqueio infantil"
+            },
+            "disinfect": {
+                "name": "Desinfetar"
+            },
+            "megawater": {
+                "name": "Mega \u00c1gua"
+            },
+            "memo_u": {
+                "name": ""
+            },
+            "night_light": {
+                "name": "Luz noturna"
+            },
+            "out_silent": {
+                "name": "Modo silencioso para uso no exterior"
+            },
+            "power": {
+                "name": "Ligar/Desligar"
+            },
+            "prompt_tone": {
+                "name": "Tom de aviso"
+            },
+            "protection": {
+                "name": "Prote\u00e7\u00e3o"
+            },
+            "pump": {
+                "name": "Bomba"
+            },
+            "running": {
+                "name": "Em funcionamento"
+            },
+            "screen_display": {
+                "name": "Exibi\u00e7\u00e3o no ecr\u00e3"
+            },
+            "self_clean": {
+                "name": "Autolimpeza"
+            },
+            "smart_eye": {
+                "name": "Olho inteligente"
+            },
+            "sound": {
+                "name": "Som"
+            },
+            "sterilization": {
+                "name": "Esteriliza\u00e7\u00e3o"
+            },
+            "tbh": {
+                "name": ""
+            },
+            "variable_heating": {
+                "name": "Aquecimento vari\u00e1vel"
+            },
+            "whole_tank_heating": {
+                "name": "Aquecimento de todo o dep\u00f3sito"
+            },
+            "zone1_curve": {
+                "name": "Zona 1 curva"
+            },
+            "zone2_curve": {
+                "name": "Zona 2 curva"
+            }
+        },
+        "time": {
+            "timing_regeneration": {
+                "name": "Tempo de regenera\u00e7\u00e3o"
+            }
+        },
+        "water_heater": {
+            "water_heater_bathing": {
+                "name": "Aquecedor de \u00e1gua para o banho"
+            },
+            "water_heater_heating": {
+                "name": "Aquecimento do aquecedor de \u00e1gua"
+            }
+        }
+    },
+    "exceptions": {
+        "device_communication_error": {
+            "message": "Erro na comunica\u00e7\u00e3o com o dispositivo: {error}"
+        },
+        "e1_device_off": {
+            "message": "Ligue a m\u00e1quina de lavar lou\u00e7a antes de iniciar um ciclo de lavagem."
+        },
+        "unable_connect_device": {
+            "message": "N\u00e3o \u00e9 poss\u00edvel estabelecer liga\u00e7\u00e3o com o dispositivo {device_id}"
+        },
+        "unable_initialize_device": {
+            "message": "N\u00e3o foi poss\u00edvel inicializar o dispositivo"
+        },
+        "unsupported_hvac_mode": {
+            "message": "O modo AVAC {hvac_mode} n\u00e3o \u00e9 suportado por este dispositivo."
+        }
+    },
+    "selector": {
+        "login_mode": {
+            "options": {
+                "account": "As credenciais da sua conta",
+                "preset": "Credenciais pr\u00e9-definidas para a nuvem"
+            }
+        }
+    }
+}

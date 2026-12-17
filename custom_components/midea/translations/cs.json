@@ -1,0 +1,1188 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Za\u0159\u00edzen\u00ed je ji\u017e nastaveno"
+        },
+        "error": {
+            "account_locked": "P\u0159\u00edli\u0161 mnoho ne\u00fasp\u011b\u0161n\u00fdch pokus\u016f o p\u0159ihl\u00e1\u0161en\u00ed. P\u0159ed dal\u0161\u00edm pokusem po\u010dkejte asi p\u011bt minut. Chyba {error_code}.",
+            "cloud_error": "Cloud Midea vr\u00e1til chybu. Zkontrolujte protokoly a zkuste to znovu. Chyba {error_code}.",
+            "cloud_session_expired": "P\u0159ihla\u0161ovac\u00ed relace do cloudu Midea ji\u017e nen\u00ed platn\u00e1. Zkuste to znovu. Chyba {error_code}.",
+            "device_auth_failed": "Nepoda\u0159ilo se p\u0159ipojit se zadan\u00fdm nastaven\u00edm",
+            "device_not_registered": "Tento cloudov\u00fd \u00fa\u010det Midea nen\u00ed pro toto za\u0159\u00edzen\u00ed autorizov\u00e1n. Za\u0159\u00edzen\u00ed je registrov\u00e1no k jin\u00e9mu \u00fa\u010dtu. Chyba {error_code}.",
+            "invalid_auth": "Neplatn\u00e9 ov\u011b\u0159en\u00ed. Chyba {error_code}.",
+            "invalid_cloud_server": "Tento \u00fa\u010det nen\u00ed registrov\u00e1n na vybran\u00e9m cloudov\u00e9m serveru. Vyberte server, na kter\u00e9m byl \u00fa\u010det vytvo\u0159en. Chyba {error_code}.",
+            "invalid_device_id_for_ip": "ID za\u0159\u00edzen\u00ed neodpov\u00edd\u00e1 vybran\u00e9 IP adrese",
+            "invalid_device_ip": "Na t\u00e9to IP adrese se nepoda\u0159ilo naj\u00edt podporovan\u00e9 za\u0159\u00edzen\u00ed",
+            "invalid_token": "Token a kl\u00ed\u010d mus\u00ed b\u00fdt platn\u00e9 hexadecim\u00e1ln\u00ed \u0159et\u011bzce",
+            "ip_address_mismatch": "IP adresa neodpov\u00edd\u00e1 nalezen\u00e9mu za\u0159\u00edzen\u00ed",
+            "login_failed": "Nepoda\u0159ilo se p\u0159ihl\u00e1sit k vybran\u00e9mu cloudov\u00e9mu serveru.",
+            "no_devices": "Nebyla nalezena \u017e\u00e1dn\u00e1 za\u0159\u00edzen\u00ed",
+            "preset_login_failed": "Nepoda\u0159ilo se p\u0159ihl\u00e1sit s p\u0159ednastaven\u00fdm \u00fa\u010dtem",
+            "protocol_mismatch": "Protokol neodpov\u00edd\u00e1 nalezen\u00e9mu za\u0159\u00edzen\u00ed",
+            "token_unavailable": "Nepoda\u0159ilo se z\u00edskat platn\u00fd token a kl\u00ed\u010d z cloudu",
+            "too_many_logged_in_devices": "Cloudov\u00fd \u00fa\u010det Midea m\u00e1 p\u0159\u00edli\u0161 mnoho aktivn\u00edch p\u0159ihl\u00e1\u0161en\u00ed. Odhlaste se z aplikace Midea na ostatn\u00edch za\u0159\u00edzen\u00edch a zkuste to znovu. Chyba {error_code}.",
+            "type_mismatch": "Typ neodpov\u00edd\u00e1 nalezen\u00e9mu za\u0159\u00edzen\u00ed"
+        },
+        "step": {
+            "auth_method": {
+                "data": {
+                    "login_mode": "Re\u017eim p\u0159ihl\u00e1\u0161en\u00ed"
+                },
+                "data_description": {
+                    "login_mode": "Jak se ov\u011b\u0159it v cloudu Midea."
+                },
+                "description": "Vyberte, jak chcete prov\u00e9st ov\u011b\u0159en\u00ed.",
+                "title": "Ov\u011b\u0159en\u00ed"
+            },
+            "auto": {
+                "data": {
+                    "device": "Za\u0159\u00edzen\u00ed"
+                },
+                "data_description": {
+                    "device": "Vyberte nalezen\u00e9 za\u0159\u00edzen\u00ed, kter\u00e9 chcete nastavit"
+                },
+                "title": "Vybrat nalezen\u00e9 za\u0159\u00edzen\u00ed"
+            },
+            "list": {
+                "description": "{table}",
+                "title": "Nalezen\u00e1 za\u0159\u00edzen\u00ed"
+            },
+            "login_credentials": {
+                "data": {
+                    "account": "\u00da\u010det",
+                    "password": "Heslo",
+                    "server": "Server"
+                },
+                "data_description": {
+                    "account": "U\u017eivatelsk\u00e9 jm\u00e9no nebo e-mailov\u00e1 adresa va\u0161eho cloudov\u00e9ho \u00fa\u010dtu Midea.",
+                    "password": "Heslo k va\u0161emu cloudov\u00e9mu \u00fa\u010dtu Midea. Cloud Midea podporuje hesla o d\u00e9lce a\u017e 20 znak\u016f.",
+                    "server": "Cloudov\u00fd server Midea pro va\u0161i oblast."
+                },
+                "title": "P\u0159ihl\u00e1sit se do cloudu"
+            },
+            "manually": {
+                "data": {
+                    "device_id": "ID za\u0159\u00edzen\u00ed",
+                    "ip_address": "IP adresa",
+                    "key": "Kl\u00ed\u010d",
+                    "model": "Model",
+                    "port": "Port",
+                    "protocol": "Protokol",
+                    "subtype": "Podtyp",
+                    "token": "Token",
+                    "type": "Typ"
+                },
+                "data_description": {
+                    "device_id": "ID za\u0159\u00edzen\u00ed va\u0161eho spot\u0159ebi\u010de Midea.",
+                    "ip_address": "M\u00edstn\u00ed IP adresa va\u0161eho spot\u0159ebi\u010de Midea.",
+                    "key": "Kl\u00ed\u010d va\u0161eho spot\u0159ebi\u010de Midea (hexadecim\u00e1ln\u00ed \u0159et\u011bzec).",
+                    "model": "Model va\u0161eho spot\u0159ebi\u010de Midea.",
+                    "port": "M\u00edstn\u00ed port pou\u017e\u00edvan\u00fd va\u0161\u00edm spot\u0159ebi\u010dem Midea.",
+                    "protocol": "Protokol pou\u017e\u00edvan\u00fd va\u0161\u00edm spot\u0159ebi\u010dem Midea.",
+                    "subtype": "Podtyp va\u0161eho spot\u0159ebi\u010de Midea",
+                    "token": "Token va\u0161eho spot\u0159ebi\u010de Midea (hexadecim\u00e1ln\u00ed \u0159et\u011bzec).",
+                    "type": "Typ va\u0161eho spot\u0159ebi\u010de Midea"
+                },
+                "title": "Nastavit ru\u010dn\u011b"
+            },
+            "reconfigure": {
+                "data": {
+                    "ip_address": "IP adresa"
+                },
+                "data_description": {
+                    "ip_address": "M\u00edstn\u00ed IP adresa va\u0161eho spot\u0159ebi\u010de Midea."
+                },
+                "title": "Nastavit novou IP adresu va\u0161eho za\u0159\u00edzen\u00ed"
+            },
+            "search": {
+                "data": {
+                    "ip_address": "IP adresa"
+                },
+                "data_description": {
+                    "ip_address": "Zadejte \"auto\" pro prohled\u00e1n\u00ed s\u00edt\u011b nebo zadejte konkr\u00e9tn\u00ed IP adresu."
+                },
+                "title": "Hledat za\u0159\u00edzen\u00ed"
+            },
+            "user": {
+                "menu_options": {
+                    "list": "Zobrazit jen v\u0161echny spot\u0159ebi\u010de",
+                    "manually": "Nastavit ru\u010dn\u011b",
+                    "search": "Hledat automaticky"
+                },
+                "title": "Nastavit Midea"
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "arofene_link": {
+                "name": "Formaldehyd"
+            },
+            "child_lock": {
+                "name": "D\u011btsk\u00e1 pojistka"
+            },
+            "door_warn": {
+                "name": "Varov\u00e1n\u00ed dve\u0159\u00ed"
+            },
+            "fall_asleep_status": {
+                "name": "Usnut\u00ed"
+            },
+            "filter_cleaning_reminder": {
+                "name": "\u010ci\u0161t\u011bn\u00ed filtru"
+            },
+            "freezer_door": {
+                "name": "Dve\u0159e mrazni\u010dky"
+            },
+            "freezer_door_overtime": {
+                "name": "Dve\u0159e mrazni\u010dky byly otev\u0159en\u00e9 p\u0159\u00edli\u0161 dlouho"
+            },
+            "full_dust": {
+                "name": "Pln\u00e1 n\u00e1doba na prach"
+            },
+            "header_exist": {
+                "name": "Hlavi\u010dka"
+            },
+            "heating": {
+                "name": "Vyt\u00e1p\u011bn\u00ed"
+            },
+            "keep_warm": {
+                "name": "Udr\u017eovat tepl\u00e9"
+            },
+            "led_status": {
+                "name": "LED"
+            },
+            "night_mode": {
+                "name": "No\u010dn\u00ed re\u017eim"
+            },
+            "protection": {
+                "name": "Ochrana"
+            },
+            "refrigerator_door": {
+                "name": "Dve\u0159e chladni\u010dky"
+            },
+            "refrigerator_door_overtime": {
+                "name": "Dve\u0159e chladni\u010dky byly otev\u0159en\u00e9 p\u0159\u00edli\u0161 dlouho"
+            },
+            "rinse_aid": {
+                "name": "Le\u0161tidlo"
+            },
+            "salt": {
+                "name": "S\u016fl"
+            },
+            "screen_status": {
+                "name": "Obrazovka"
+            },
+            "tank_full": {
+                "name": "Pln\u00e1 n\u00e1dr\u017e"
+            },
+            "water_pump_running": {
+                "name": "\u010cerpadlo na vodu b\u011b\u017e\u00ed"
+            }
+        },
+        "button": {
+            "reset_filter": {
+                "name": "Resetovat po\u010d\u00edtadla filtr\u016f"
+            },
+            "start": {
+                "name": "Spustit"
+            }
+        },
+        "climate": {
+            "climate": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "full": "Pln\u00fd",
+                            "silent": "Tich\u00fd"
+                        }
+                    }
+                }
+            },
+            "climate_zone1": {
+                "name": "Termostat z\u00f3ny 1"
+            },
+            "climate_zone2": {
+                "name": "Termostat z\u00f3ny 2"
+            }
+        },
+        "fan": {
+            "fan": {
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "baby": "D\u00edt\u011b",
+                            "circulation": "Ob\u011bh",
+                            "comfort": "Komfort",
+                            "customize": "P\u0159izp\u016fsobit",
+                            "eco": "EKO",
+                            "induction": "Indukce",
+                            "natural": "P\u0159\u00edrodn\u00ed",
+                            "silent": "Tich\u00e9",
+                            "sleep": "Sp\u00e1nek",
+                            "smart": "Chytr\u00fd",
+                            "soft": "Jemn\u00fd",
+                            "strong": "Siln\u00fd",
+                            "warm": "Tepl\u00fd"
+                        }
+                    }
+                }
+            }
+        },
+        "humidifier": {
+            "humidifier": {
+                "state_attributes": {
+                    "mode": {
+                        "state": {
+                            "auto": "Automaticky",
+                            "bed_room": "Lo\u017enice",
+                            "clothes_dry": "Such\u00e9 pr\u00e1dlo",
+                            "continuous": "Nep\u0159etr\u017eit\u011b",
+                            "kitchen": "Kuchyn\u011b",
+                            "living_room": "Ob\u00fdvac\u00ed pokoj",
+                            "manual": "Ru\u010dn\u011b",
+                            "shoes_dry": "Such\u00e9 boty",
+                            "silent": "Tich\u00e9",
+                            "sleep": "Sp\u00e1nek"
+                        }
+                    }
+                }
+            }
+        },
+        "light": {
+            "light": {
+                "state_attributes": {
+                    "effect": {
+                        "state": {
+                            "cinema": "Kino",
+                            "living": "Bydlen\u00ed",
+                            "mildly": "M\u00edrn\u00fd",
+                            "night": "Noc",
+                            "reading": "\u010cten\u00ed"
+                        }
+                    }
+                }
+            }
+        },
+        "number": {
+            "dry_level": {
+                "name": "\u00darove\u0148 sucha"
+            },
+            "flushing_days": {
+                "name": "Dny proplachov\u00e1n\u00ed"
+            },
+            "heating_level": {
+                "name": "\u00darove\u0148 vyt\u00e1p\u011bn\u00ed"
+            },
+            "leak_water_protection_value": {
+                "name": "Hodnota ochrany proti \u00faniku vody"
+            },
+            "salt_setting": {
+                "name": "Nastaven\u00ed soli"
+            },
+            "seat_temp_level": {
+                "name": "\u00darove\u0148 teploty sedadla"
+            },
+            "vacation_days": {
+                "name": "Dny dovolen\u00e9"
+            },
+            "water_hardness": {
+                "name": "Tvrdost vody"
+            },
+            "water_temp_level": {
+                "name": "\u00darove\u0148 teploty vody"
+            }
+        },
+        "select": {
+            "detect_mode": {
+                "name": "Re\u017eim detekce",
+                "state": {
+                    "methanal": "Formaldehyd",
+                    "off": "Vypnuto",
+                    "pm_25": "PM2.5"
+                }
+            },
+            "direction": {
+                "name": "Sm\u011br",
+                "state": {
+                    "oscillate": "Oscilovat"
+                }
+            },
+            "fan_speed": {
+                "name": "Rychlost ventil\u00e1toru",
+                "state": {
+                    "auto": "Auto",
+                    "high": "Vysok\u00e1",
+                    "low": "N\u00edzk\u00e1",
+                    "lowest": "Nejni\u017e\u0161\u00ed",
+                    "medium": "St\u0159edn\u00ed",
+                    "off": "Vypnuto",
+                    "standby": "P\u0159ipraveno"
+                }
+            },
+            "mode": {
+                "name": "Re\u017eim",
+                "state": {
+                    "auto": "Auto",
+                    "fast": "Vysok\u00e1",
+                    "manual": "Ru\u010dn\u011b",
+                    "sleep": "Sp\u00e1nek",
+                    "smoke": "Kou\u0159",
+                    "standby": "P\u0159ipraveno"
+                }
+            },
+            "oscillation_angle": {
+                "name": "\u00dahel oscilace",
+                "state": {
+                    "off": "Vypnuto"
+                }
+            },
+            "oscillation_mode": {
+                "name": "Re\u017eim oscilace",
+                "state": {
+                    "both": "Oba",
+                    "curve_8": "K\u0159ivka 8",
+                    "curve_w": "K\u0159ivka W",
+                    "off": "Vypnuto",
+                    "oscillation": "Oscilace",
+                    "reserved": "Vyhrazeno",
+                    "tilting": "Nakl\u00e1p\u011bn\u00ed"
+                }
+            },
+            "rate_select": {
+                "name": "Omezen\u00ed v\u00fdkonu"
+            },
+            "screen_display": {
+                "name": "Zobrazen\u00ed na obrazovce",
+                "state": {
+                    "bright": "Jasn\u00e9",
+                    "dim": "Tlumen\u00e9",
+                    "off": "Vypnuto"
+                }
+            },
+            "silent_level": {
+                "name": "\u00darove\u0148 ticha",
+                "state": {
+                    "off": "Vypnuto",
+                    "silent": "Tich\u00e9",
+                    "super_silent": "Super tich\u00e9"
+                }
+            },
+            "tilting_angle": {
+                "name": "\u00dahel n\u00e1klonu",
+                "state": {
+                    "minus_60": "M\u00ednus 60",
+                    "off": "Vypnuto",
+                    "plus_60": "Plus 60"
+                }
+            },
+            "water_level_set": {
+                "name": "Nastaven\u00ed hladiny vody"
+            },
+            "wind_lr_angle": {
+                "name": "Horizont\u00e1ln\u00ed proud\u011bn\u00ed vzduchu",
+                "state": {
+                    "left": "Vlevo",
+                    "left_mid": "Vlevo uprost\u0159ed",
+                    "middle": "Uprost\u0159ed",
+                    "off": "Vypnuto",
+                    "right": "Vpravo",
+                    "right_mid": "Vpravo uprost\u0159ed"
+                }
+            },
+            "wind_ud_angle": {
+                "name": "Vertik\u00e1ln\u00ed proud\u011bn\u00ed vzduchu",
+                "state": {
+                    "down": "Dol\u016f",
+                    "down_mid": "Dol\u016f uprost\u0159ed",
+                    "middle": "Uprost\u0159ed",
+                    "off": "Vypnuto",
+                    "up": "Nahoru",
+                    "up_mid": "Nahoru uprost\u0159ed"
+                }
+            }
+        },
+        "sensor": {
+            "bathing_leaving_temperature": {
+                "name": "V\u00fdstupn\u00ed teplota vody pro koup\u00e1n\u00ed"
+            },
+            "bottom_compartment_temperature": {
+                "name": "Teplota spodn\u00edho prostoru"
+            },
+            "bottom_temperature": {
+                "name": "Spodn\u00ed teplota"
+            },
+            "compressor_current": {
+                "name": "Proud kompresoru"
+            },
+            "compressor_frequency": {
+                "name": "Frekvence kompresoru"
+            },
+            "compressor_power": {
+                "name": "V\u00fdkon kompresoru"
+            },
+            "compressor_temperature": {
+                "name": "Teplota kompresoru"
+            },
+            "compressor_voltage": {
+                "name": "Nap\u011bt\u00ed kompresoru"
+            },
+            "condenser_temperature": {
+                "name": "Teplota kondenz\u00e1toru"
+            },
+            "cooking_mode": {
+                "name": "Re\u017eim va\u0159en\u00ed",
+                "state": {
+                    "above_tube": "Horn\u00ed gril",
+                    "auto": "Automatick\u00e9 menu",
+                    "baby_egg": "D\u011btsk\u00e9 vejce",
+                    "baby_fruit": "D\u011btsk\u00e9 ovoce",
+                    "baby_milk": "D\u011btsk\u00e9 ml\u00e9ko",
+                    "bake_cake": "Pa\u010den\u00ed dortu",
+                    "bake_cookies": "Pe\u010den\u00ed su\u0161enek",
+                    "bake_ribs": "Pe\u010den\u00e1 \u017eebra",
+                    "bake_shrimp": "Pe\u010den\u00e9 krevety",
+                    "bake_swing": "Bake swing",
+                    "baking": "Pe\u010den\u00ed",
+                    "brittle": "K\u0159ehk\u00e9",
+                    "bun": "Buchta",
+                    "carrots": "Mrkve",
+                    "chicken_block": "Ku\u0159ec\u00ed kostka",
+                    "chicken_soup": "Ku\u0159ec\u00ed pol\u00e9vka",
+                    "coconut_sogo": "Kokosov\u00e9 s\u00e1go",
+                    "code_to_hot": "Studen\u00e9 a\u017e hork\u00e9",
+                    "coix_bean": "Slzovka obecn\u00e1",
+                    "dumplings": "Knedl\u00edky",
+                    "egg": "Vejce",
+                    "fans_scallops": "H\u0159ebenatky se sklen\u011bn\u00fdmi nudlemi",
+                    "fast_hot": "Rychl\u00e9 zah\u0159\u00e1t\u00ed",
+                    "fast_soup": "Rychl\u00e1 pol\u00e9vka",
+                    "fast_steam": "Rychl\u00e1 p\u00e1ra",
+                    "ferment": "Kva\u0161en\u00ed",
+                    "frozen_food": "Mra\u017een\u00e9 potraviny",
+                    "hot_steam": "Hork\u00e1 p\u00e1ra",
+                    "humidity_auto": "Menu automatick\u00e9 vlhkosti",
+                    "instant_noodle": "Instantn\u00ed nudle",
+                    "jujube_longan": "Jujuba a longan",
+                    "kebab": "Kebab",
+                    "lotus_seed": "Lotosov\u00e1 sem\u00ednka",
+                    "meat": "Maso",
+                    "meat_eggplant": "Maso z lilku",
+                    "meat_tofu": "Maso z tofu",
+                    "metal_sterilize": "Sterilizace kov\u016f",
+                    "microwave": "Mikrovlnn\u00e1 trouba",
+                    "milk_coffee": "K\u00e1va s ml\u00e9kem",
+                    "none": "\u017d\u00e1dn\u00fd",
+                    "papaya_milk": "Pap\u00e1jov\u00e9 ml\u00e9ko",
+                    "pearl_meat": "Maso z perlotvorky",
+                    "popcorn": "Popcorn",
+                    "porridge": "Ovesn\u00e1 ka\u0161e",
+                    "pre_hot": "P\u0159edeh\u0159ev",
+                    "pumpkin": "D\u00fdn\u011b",
+                    "pure_steam": "\u010cist\u00e1 p\u00e1ra",
+                    "pure_steam_fish": "Ryba na \u010dist\u00e9 p\u00e1\u0159e",
+                    "remove_odor": "Odstran\u011bn\u00ed z\u00e1pachu",
+                    "rice": "R\u00fd\u017ee",
+                    "roast": "Pe\u010den\u011b",
+                    "sauerkraut_fish": "Ryba Sauerkraut",
+                    "sausage": "Klob\u00e1sa",
+                    "sauted_meat": "Restovan\u00e9 maso",
+                    "scale_clean": "\u010ci\u0161t\u011bn\u00ed vodn\u00edho kamene",
+                    "sirloin": "Sv\u00ed\u010dkov\u00e1",
+                    "smart_clean": "Chytr\u00e9 \u010di\u0161t\u011bn\u00ed",
+                    "smart_steam_fish": "Ryba p\u0159ipraven\u00e1 pomoc\u00ed Smart Steam",
+                    "snow_pear": "Sn\u011bhov\u00e1 hru\u0161ka",
+                    "spicy_sausage": "Pikantn\u00ed klob\u00e1sa",
+                    "spicy_tofu": "Pikantn\u00ed tofu",
+                    "steam_bun": "Napa\u0159ovan\u00e1 buchta",
+                    "steam_corn": "Kuku\u0159ice v p\u00e1\u0159e",
+                    "steam_ribs": "\u017debra na p\u00e1\u0159e",
+                    "steam_seafood": "Mo\u0159sk\u00e9 plody na p\u00e1\u0159e",
+                    "sweet_potato": "Sladk\u00fd brambor",
+                    "time_unfreeze": "\u010casovan\u00e9 rozmrazov\u00e1n\u00ed",
+                    "tofu": "Tofu",
+                    "unfreeze": "Rozmrazit",
+                    "vegetable": "Zelenina",
+                    "warm": "Tepl\u00e9",
+                    "wing": "K\u0159\u00eddlo"
+                }
+            },
+            "current_energy_consumption": {
+                "name": "Aktu\u00e1ln\u00ed spot\u0159eba energie"
+            },
+            "dehydration_level": {
+                "name": "\u00darove\u0148 odst\u0159ed\u011bn\u00ed",
+                "state": {
+                    "high": "Vysok\u00e9",
+                    "low": "N\u00edzk\u00e9",
+                    "medium": "St\u0159edn\u00ed",
+                    "none": "\u017d\u00e1dn\u00e9"
+                }
+            },
+            "dehydration_speed": {
+                "name": "Rychlost odst\u0159e\u010fov\u00e1n\u00ed"
+            },
+            "dehydration_time": {
+                "name": "Doba odst\u0159e\u010fov\u00e1n\u00ed"
+            },
+            "detergent": {
+                "name": "\u010cist\u00edc\u00ed prost\u0159edek",
+                "state": {
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Nedostate\u010dn\u00fd",
+                    "less": "M\u00e1lo",
+                    "medium": "St\u0159edn\u00ed",
+                    "more": "Hodn\u011b",
+                    "no": "\u017d\u00e1dn\u00fd"
+                }
+            },
+            "discharge_pipe_temperature": {
+                "name": "Teplota v\u00fdtla\u010dn\u00e9ho potrub\u00ed"
+            },
+            "dry_program": {
+                "name": "Program su\u0161en\u00ed",
+                "state": {
+                    "air_wash": "Pran\u00ed vzduchem",
+                    "baby_clothes": "D\u011btsk\u00e9 oble\u010den\u00ed",
+                    "bed_clothes": "Lo\u017en\u00ed pr\u00e1dlo",
+                    "bedsheet": "Povle\u010den\u00ed",
+                    "big": "Objemn\u00e9 p\u0159edm\u011bty",
+                    "big_60": "Objemn\u00e9 p\u0159edm\u011bty 60 min.",
+                    "big_dry": "Su\u0161en\u00ed objemn\u00fdch p\u0159edm\u011bt\u016f",
+                    "bracket_dry": "Su\u0161en\u00ed na v\u011b\u0161\u00e1ku",
+                    "bucket_self_clean": "\u010ci\u0161t\u011bn\u00ed bubnu",
+                    "cold_air_fresh_air": "Osv\u011b\u017een\u00ed chladn\u00fdm vzduchem",
+                    "cotton": "Bavlna a pr\u00e1dlo",
+                    "dehumidification": "Odvlh\u010dov\u00e1n\u00ed",
+                    "dehumidify": "Odvlh\u010dit",
+                    "down_jacket": "P\u00e9\u0159ov\u00e1 bunda",
+                    "eco_dry": "Eko su\u0161en\u00ed",
+                    "enzyme": "Enzym",
+                    "fiber": "Syntetika",
+                    "fixed_time_dry": "Pevn\u00e1 doba su\u0161en\u00ed",
+                    "four_piece_suit": "\u010cty\u0159d\u00edln\u00fd oblek",
+                    "fresh_air": "\u010cerstv\u00fd vzduch",
+                    "fresh_remove_smell": "Osv\u011b\u017euj\u00edc\u00ed deodorizace",
+                    "hot_air_dry": "Su\u0161en\u00ed hork\u00fdm vzduchem",
+                    "intelligent_dry": "Chytr\u00e9 su\u0161en\u00ed",
+                    "jean": "D\u017e\u00edny",
+                    "little_fast_dry": "Rychl\u00e9 su\u0161en\u00ed mal\u00e9 n\u00e1pln\u011b",
+                    "low_temp_dry": "Su\u0161en\u00ed p\u0159i n\u00edzk\u00e9 teplot\u011b",
+                    "mixed_wash": "Sm\u00ed\u0161en\u00e9 pran\u00ed",
+                    "night_dry": "No\u010dn\u00ed su\u0161en\u00ed",
+                    "outdoor": "Outdoor",
+                    "plush": "Ply\u0161",
+                    "quick_dry": "Rychl\u00e9 su\u0161en\u00ed",
+                    "quick_dry_20": "Rychl\u00e9 su\u0161en\u00ed 20 min.",
+                    "quick_dry_30": "Rychl\u00e9 su\u0161en\u00ed 30 min.",
+                    "shirt": "Ko\u0161ile",
+                    "silk": "Hedv\u00e1b\u00ed",
+                    "small_piece_dry": "Drobn\u00e9 p\u0159edm\u011bty",
+                    "smart_dry": "Chytr\u00e9 su\u0161en\u00ed",
+                    "sport_clothes": "Sportovn\u00ed oble\u010den\u00ed",
+                    "standard": "Standardn\u00ed",
+                    "steam_care": "Parn\u00ed p\u00e9\u010de",
+                    "steam_no_iron": "P\u00e1ra bez \u017eehlen\u00ed",
+                    "steam_sterilize": "Sterilizace p\u00e1rou",
+                    "sterilize": "Sterilizace",
+                    "sun_quilt": "V\u011btr\u00e1n\u00ed p\u0159ikr\u00fdvky",
+                    "towel": "Ru\u010dn\u00edk",
+                    "underwear": "Spodn\u00ed pr\u00e1dlo",
+                    "warm_clothes": "Tepl\u00e9 oble\u010den\u00ed",
+                    "western_trouser": "Spole\u010densk\u00e9 kalhoty",
+                    "wool": "Vlna",
+                    "wool_nurse": "P\u00e9\u010de o vlnu"
+                }
+            },
+            "dry_temperature": {
+                "name": "Teplota v sucha"
+            },
+            "energy_consumption_24h": {
+                "name": "Spot\u0159eba energie za 24 hodin"
+            },
+            "evaporator_temperature": {
+                "name": "Teplota v\u00fdparn\u00edku"
+            },
+            "filter_available_days": {
+                "name": "Dostupn\u00e9 dny filtru {filter_number}"
+            },
+            "filter_life": {
+                "name": "\u017divotnost filtru"
+            },
+            "filter_life_level": {
+                "name": "\u017divotnost filtru {filter_number}"
+            },
+            "fire_power": {
+                "name": "\u00darove\u0148 v\u00fdkonu",
+                "state": {
+                    "high": "Vysok\u00e9",
+                    "low": "N\u00edzk\u00e9",
+                    "medium": "St\u0159edn\u00ed",
+                    "medium_high": "St\u0159edn\u011b vysok\u00e9",
+                    "medium_low": "St\u0159edn\u011b n\u00edzk\u00e9"
+                }
+            },
+            "flex_zone_actual_temp": {
+                "name": "Aktu\u00e1ln\u00ed teplota ve flexibiln\u00ed z\u00f3n\u011b"
+            },
+            "flex_zone_setting_temp": {
+                "name": "Nastaven\u00e1 teplota ve flexibiln\u00ed z\u00f3n\u011b"
+            },
+            "flow_rate": {
+                "name": "Pr\u016ftok"
+            },
+            "freezer_actual_temp": {
+                "name": "Aktu\u00e1ln\u00ed teplota v mraz\u00e1ku"
+            },
+            "freezer_setting_temp": {
+                "name": "Nastaven\u00e1 teplota mraz\u00e1ku"
+            },
+            "hcho": {
+                "name": "Formaldehyd"
+            },
+            "heating_leaving_temperature": {
+                "name": "V\u00fdstupn\u00ed teplota topen\u00ed"
+            },
+            "heating_power": {
+                "name": "Topn\u00fd v\u00fdkon"
+            },
+            "humidity_compensate": {
+                "name": "Kompenzace vlhkosti"
+            },
+            "humidity_raw": {
+                "name": "Surov\u00e1 vlhkost"
+            },
+            "in_tds": {
+                "name": "Vstupn\u00ed TDS"
+            },
+            "indoor_coil_temperature": {
+                "name": "Teplota vnit\u0159n\u00ed c\u00edvky"
+            },
+            "indoor_fan_speed": {
+                "name": "Rychlost vnit\u0159n\u00edho ventil\u00e1toru"
+            },
+            "indoor_humidity": {
+                "name": "Vnit\u0159n\u00ed vlhkost"
+            },
+            "indoor_temperature": {
+                "name": "Vnit\u0159n\u00ed teplota"
+            },
+            "keep_warm_time": {
+                "name": "Doba udr\u017eov\u00e1n\u00ed tepla"
+            },
+            "middle_compartment_temperature": {
+                "name": "Teplota st\u0159edn\u00edho prostoru"
+            },
+            "mode": {
+                "name": "Re\u017eim",
+                "state": {
+                    "appetizing_congee": "Chutn\u00e9 congee",
+                    "assorte_rice": "R\u016fzn\u00e9 druhy r\u00fd\u017ee",
+                    "baby_congee": "D\u011btsk\u00e1 congee",
+                    "baby_rice": "D\u011btsk\u00e1 r\u00fd\u017ee",
+                    "baby_side": "Va\u0159en\u00ed pro d\u011bti",
+                    "bean_rice_congee": "Fazolov\u00e9 congee",
+                    "black_buckwheat_rice": "\u010cern\u00e1 pohankov\u00e1 r\u00fd\u017ee",
+                    "boil_congee": "Va\u0159en\u00e9 congee",
+                    "boil_egg": "Va\u0159en\u00e9 vejce",
+                    "canton_soup": "Kantonsk\u00e1 pol\u00e9vka",
+                    "chop": "Kr\u00e1jen\u00e9",
+                    "clean": "Vy\u010distit",
+                    "coarse_congee": "Hrub\u00e9 congee",
+                    "coarse_rice": "Hrub\u00e1 r\u00fd\u017ee",
+                    "congee_coup": "Pol\u00e9vka congee",
+                    "cook_congee": "Va\u0159it congee",
+                    "cook_rice": "Va\u0159it r\u00fd\u017ei",
+                    "cook_soup": "Va\u0159it pol\u00e9vku",
+                    "corn": "Kuku\u0159ice",
+                    "corn_congee": "Kuku\u0159i\u010dn\u00e9 congee",
+                    "crispy_rice": "K\u0159upav\u00e1 r\u00fd\u017ee",
+                    "delicious_steam": "Lahodn\u00e1 p\u00e1ra",
+                    "diy": "DIY",
+                    "earthen_pot_congee": "Hlin\u011bn\u00fd hrnec congee",
+                    "egg": "Vejce",
+                    "egg_custard": "Vaje\u010dn\u00fd kr\u00e9m",
+                    "eight_treasures_congee": "Osm poklad\u016f congee",
+                    "eight_treasures_rice": "Osm poklad\u016f r\u00fd\u017ee",
+                    "essence_rice": "Esen\u010dn\u00ed r\u00fd\u017ee",
+                    "factory_test": "Tov\u00e1rn\u00ed test",
+                    "fast_boil": "Rychl\u00fd var",
+                    "fast_congee": "Rychl\u00e9 congee",
+                    "fast_cook_rice": "Rychle va\u0159en\u00e1 r\u00fd\u017ee",
+                    "fast_rice": "Rychl\u00e1 r\u00fd\u017ee",
+                    "few_rice": "M\u00e1lo r\u00fd\u017ee",
+                    "firewood_rice": "Pomal\u00e9 va\u0159en\u00ed r\u00fd\u017ee",
+                    "five_ceeals_rice": "R\u00fd\u017ee z p\u011bti obilovin",
+                    "four_color_vegetables": "\u010cty\u0159barevn\u00e1 zelenina",
+                    "fragrant_dense_congee": "Vo\u0148av\u00e9 hust\u00e9 congee",
+                    "fragrant_rice": "Vo\u0148av\u00e1 r\u00fd\u017ee",
+                    "fruit_vegetable_paste": "Ovocn\u00e1 zeleninov\u00e1 pasta",
+                    "green_buckwheat_rice": "Zelen\u00e1 pohankov\u00e1 r\u00fd\u017ee",
+                    "gruel": "Ka\u0161e",
+                    "heat_rice": "Oh\u0159\u00e1t r\u00fd\u017ei",
+                    "hot_fast_rice": "Hork\u00e1 rychl\u00e1 r\u00fd\u017ee",
+                    "hot_spring_egg": "Vejce z hork\u00fdch pramen\u016f",
+                    "infant_congee": "Kojeneck\u00e9 congee",
+                    "iron_pan_rice": "R\u00fd\u017ee z litinov\u00e9 p\u00e1nve",
+                    "keep_fresh": "Udr\u017eovat \u010derstv\u00e9",
+                    "keep_warm": "Udr\u017eovat tepl\u00e9",
+                    "low_sugar_rice": "R\u00fd\u017ee s n\u00edzk\u00fdm obsahem cukru",
+                    "luscious_boiled": "Lahodn\u00e9 va\u0159en\u00e9",
+                    "luscious_rice": "Lahodn\u00e1 r\u00fd\u017ee",
+                    "make_cake": "Ud\u011blat dort",
+                    "millet_congee": "Prosov\u00e9 congee",
+                    "millet_mixed_rice": "Sm\u011bs r\u00fd\u017ee s prosem",
+                    "no_water_treat": "\u017d\u00e1dn\u00e1 \u00faprava vody",
+                    "normal": "Norm\u00e1ln\u00ed",
+                    "normal_continus": "Norm\u00e1ln\u00ed kontinu\u00e1ln\u00ed",
+                    "northeast_stew": "Severov\u00fdchodn\u00ed gul\u00e1\u0161",
+                    "nutrition_stew": "V\u00fd\u017eivn\u00fd gul\u00e1\u0161",
+                    "older_rice": "Star\u0161\u00ed r\u00fd\u017ee",
+                    "olla_pan_rice": "R\u00fd\u017ee Olla pan",
+                    "one_two_cook": "Raz, dva, va\u0159en\u00ed",
+                    "online_celebrity_rice": "Vir\u00e1ln\u00ed r\u00fd\u017ee",
+                    "original_steame": "P\u016fvodn\u00ed p\u00e1ra",
+                    "pork_porridge": "Vep\u0159ov\u00e1 ka\u0161e",
+                    "pottery_jar_soup": "Pol\u00e9vka z hlin\u011bn\u00e9 n\u00e1doby",
+                    "quick_freeze_bun": "Rychle zmrazen\u00e1 houska",
+                    "red_potato": "\u010cerven\u00e9 brambory",
+                    "regimen_congee": "Re\u017eim congee",
+                    "regimen_soup": "Re\u017eim pol\u00e9vka",
+                    "reserve": "Rezerva",
+                    "resveratrol_rice": "R\u00fd\u017ee s resveratrolem",
+                    "rice_paste": "R\u00fd\u017eov\u00e1 pasta",
+                    "rice_soup": "R\u00fd\u017eov\u00e1 pol\u00e9vka",
+                    "rice_wine": "R\u00fd\u017eov\u00e9 v\u00edno",
+                    "roughage_rice": "Hrub\u00e1 r\u00fd\u017ee",
+                    "service": "Slu\u017eba",
+                    "shelled_rice": "Loupan\u00e1 r\u00fd\u017ee",
+                    "smart": "Chytr\u00fd",
+                    "soup_rice": "Pol\u00e9vka s r\u00fd\u017e\u00ed",
+                    "sprout_rice": "Kl\u00ed\u010den\u00e1 r\u00fd\u017ee",
+                    "standard_cook_rice": "Standardn\u00ed va\u0159en\u00e1 r\u00fd\u017ee",
+                    "steam_corn": "Kuku\u0159ice v p\u00e1\u0159e",
+                    "steam_egg": "Vejce v p\u00e1\u0159e",
+                    "steam_red_potato": "Du\u0161en\u00e9 \u010derven\u00e9 brambory",
+                    "steam_ribs": "\u017debra na p\u00e1\u0159e",
+                    "steame_fish": "Ryba na p\u00e1\u0159e",
+                    "steep_rice": "Namo\u010den\u00e1 r\u00fd\u017ee",
+                    "stew_soup": "Du\u0161en\u00e1 pol\u00e9vka",
+                    "stewing": "Du\u0161en\u00ed",
+                    "stone_bowl_rice": "R\u00fd\u017ee z kamenn\u00e9 misky",
+                    "sushi_rice": "R\u00fd\u017ee na su\u0161i",
+                    "trichromatic_coarse_grain": "Trichromatick\u00e1 hrubozrnn\u00e1 r\u00fd\u017ee",
+                    "uncap_boil": "Va\u0159en\u00ed bez v\u00edka",
+                    "vegetable_porridge": "Zeleninov\u00e1 ka\u0161e",
+                    "vegetable_rice": "Zeleninov\u00e1 r\u00fd\u017ee",
+                    "warm_milk": "Tepl\u00e9 ml\u00e9ko",
+                    "yellow_wheat_rice": "\u017dlut\u00e1 p\u0161eni\u010dn\u00e1 r\u00fd\u017ee",
+                    "yoghourt": "Jogurt"
+                }
+            },
+            "out_tds": {
+                "name": "V\u00fdstupn\u00ed TDS"
+            },
+            "outdoor_temperature": {
+                "name": "Venkovn\u00ed teplota"
+            },
+            "pmv": {
+                "name": "P\u0159edpokl\u00e1dan\u00fd pr\u016fm\u011brn\u00fd po\u010det hlas\u016f"
+            },
+            "realtime_power": {
+                "name": "V\u00fdkon v re\u00e1ln\u00e9m \u010dase"
+            },
+            "refrigerator_actual_temp": {
+                "name": "Skute\u010dn\u00e1 teplota chladni\u010dky"
+            },
+            "refrigerator_setting_temp": {
+                "name": "Nastaven\u00e1 teplota chladni\u010dky"
+            },
+            "remaining_days": {
+                "name": "Zb\u00fdvaj\u00edc\u00ed dny"
+            },
+            "right_flex_zone_actual_temp": {
+                "name": "Skute\u010dn\u00e1 teplota prav\u00e9 ohebn\u00e9 z\u00f3ny"
+            },
+            "right_flex_zone_setting_temp": {
+                "name": "Nastaven\u00e1 teplota prav\u00e9 ohebn\u00e9 z\u00f3ny"
+            },
+            "salt_available": {
+                "name": "S\u016fl je dostupn\u00e1"
+            },
+            "seat_temperature": {
+                "name": "Teplota sedadla"
+            },
+            "soak_time": {
+                "name": "Doba nam\u00e1\u010den\u00ed"
+            },
+            "softener": {
+                "name": "Zm\u011bk\u010dova\u010d",
+                "state": {
+                    "3": "3",
+                    "4": "4",
+                    "5": "5",
+                    "6": "6",
+                    "7": "7",
+                    "8": "8",
+                    "insufficient": "Nedostate\u010dn\u00fd",
+                    "intelligent": "Chytr\u00fd",
+                    "no": "\u017d\u00e1dn\u00fd",
+                    "programed": "Naprogramov\u00e1no"
+                }
+            },
+            "softwater_available": {
+                "name": "M\u011bkk\u00e1 voda je dostupn\u00e1"
+            },
+            "status": {
+                "name": "Stav",
+                "state": {
+                    "cancel": "Zru\u0161eno",
+                    "cloud": "Cloudov\u00fd recept",
+                    "delay": "Zpo\u017ed\u011bno",
+                    "delay_choosing": "Zpo\u017ed\u011bn\u00ed v\u00fdb\u011bru",
+                    "delay_pause": "Zpo\u017ed\u011bn\u00ed pozastaveno",
+                    "end": "Konec",
+                    "fault": "Porucha",
+                    "finished": "Dokon\u010deno",
+                    "heat": "Vyt\u00e1p\u011bn\u00ed",
+                    "idle": "Ne\u010dinn\u00e9",
+                    "order": "Napl\u00e1nov\u00e1no",
+                    "pause": "Pozastaveno",
+                    "pause_cancel": "Pozastaven\u00ed zru\u0161eno",
+                    "paused": "Pozastaveno",
+                    "prevent_wrinkle_end": "Ochrana proti poma\u010dk\u00e1n\u00ed",
+                    "reaction": "Reakce",
+                    "save_power": "\u00daspora energie",
+                    "standby": "P\u0159ipraveno",
+                    "start": "Spustit",
+                    "three": "T\u0159i",
+                    "working": "Pracuje"
+                }
+            },
+            "tank_actual_temperature": {
+                "name": "Teplota n\u00e1dr\u017ee"
+            },
+            "tank_level": {
+                "name": "Hladina n\u00e1dr\u017ee"
+            },
+            "target_compressor_frequency": {
+                "name": "C\u00edlov\u00e1 frekvence kompresoru"
+            },
+            "target_indoor_fan_speed": {
+                "name": "C\u00edlov\u00e1 rychlost vnit\u0159n\u00edho ventil\u00e1toru"
+            },
+            "target_temperature": {
+                "name": "C\u00edlov\u00e1 teplota"
+            },
+            "temp_tw_in": {
+                "name": "Teplota vstupn\u00ed vody"
+            },
+            "temp_tw_out": {
+                "name": "Teplota v\u00fdstupn\u00ed vody"
+            },
+            "temperature_compensate": {
+                "name": "Kompenzace teplloty"
+            },
+            "temperature_raw": {
+                "name": "Hrub\u00e1 teplota"
+            },
+            "time_remaining": {
+                "name": "Zb\u00fdvaj\u00edc\u00ed \u010das"
+            },
+            "top_compartment_temperature": {
+                "name": "Teplota horn\u00edho prostoru"
+            },
+            "top_temperature": {
+                "name": "Horn\u00ed teplota"
+            },
+            "total_energy_consumption": {
+                "name": "Celkov\u00e1 spot\u0159eba energie"
+            },
+            "total_produced_energy": {
+                "name": "Celkov\u00e1 vyroben\u00e1 energie"
+            },
+            "tvoc": {
+                "name": "TVOC"
+            },
+            "use_days": {
+                "name": "Dny pou\u017e\u00edv\u00e1n\u00ed"
+            },
+            "variable_mode": {
+                "name": "Variabiln\u00ed re\u017eim",
+                "state": {
+                    "cold_drink": "Studen\u00fd n\u00e1poj",
+                    "dry_zone": "Such\u00e1 z\u00f3na",
+                    "freeze_warm": "Zmrazit / Zah\u0159\u00e1t",
+                    "fresh_product": "\u010cerstv\u00e9 produkty",
+                    "none": "\u017d\u00e1dn\u00e9",
+                    "partial_freezing": "\u010c\u00e1ste\u010dn\u00e9 zmrazen\u00ed",
+                    "soft_freezing": "M\u00edrn\u00e9 zmrazen\u00ed",
+                    "zero_fresh": "Nulov\u00e1 \u010derstvost"
+                }
+            },
+            "wash_program": {
+                "name": "Prac\u00ed program",
+                "state": {
+                    "air_dry": "Su\u0161en\u00ed na vzduchu",
+                    "air_wash": "Myt\u00ed vzduchem",
+                    "allergy_care": "P\u00e9\u010de o alergiky",
+                    "aromatherapy": "Aromaterapie",
+                    "baby_clothes": "D\u011btsk\u00e9 oble\u010den\u00ed",
+                    "baby_clothes_min": "D\u011btsk\u00e9 oble\u010den\u00ed min.",
+                    "bath_towel": "Osu\u0161ka",
+                    "big": "Objemn\u00e9 p\u0159edm\u011bty",
+                    "blanket": "Deka",
+                    "bucket_dry": "Vysu\u0161it buben",
+                    "bucket_self_clean": "\u010ci\u0161t\u011bn\u00ed bubnu",
+                    "bulky": "Objemn\u00e9",
+                    "child": "D\u00edt\u011b",
+                    "cold_wash": "Studen\u00e9 pran\u00ed",
+                    "color": "Barva",
+                    "cook_wash": "Pran\u00ed po va\u0159en\u00ed",
+                    "cotton": "Bavlna a pr\u00e1dlo",
+                    "dehydration_min": "Min. odst\u0159ed\u011bn\u00ed",
+                    "diy0": "DIY 0",
+                    "diy2": "DIY 2",
+                    "down_jacket": "P\u00e9\u0159ov\u00e1 bunda",
+                    "eco": "EKO",
+                    "eco_40_60": "EKO 40-60",
+                    "embathe": "Vym\u00e1chat",
+                    "enzyme": "Enzym",
+                    "fast": "Rychl\u00fd",
+                    "fast_dry": "Rychl\u00e9 su\u0161en\u00ed",
+                    "fast_wash": "Rychl\u00e9 pran\u00ed",
+                    "fast_wash_30": "Rychl\u00e9 pran\u00ed 30 min.",
+                    "fast_wash_60": "Rychl\u00e9 pran\u00ed 60 min.",
+                    "fast_wash_min": "Rychl\u00e9 pran\u00ed min.",
+                    "fiber": "Syntetika",
+                    "fitness_clothes": "Fitness oble\u010den\u00ed",
+                    "fresh_air": "\u010cerstv\u00fd vzduch",
+                    "fresh_remove_wrinkle": "Ochrana proti poma\u010dk\u00e1n\u00ed",
+                    "green_wool": "Zelen\u00e1 vlna",
+                    "heart_wash": "Obl\u00edben\u00e9 pran\u00ed",
+                    "insight_wash": "Vhled do pran\u00ed",
+                    "intelligent": "Chytr\u00fd",
+                    "jacket": "Venkovn\u00ed bundy",
+                    "jean": "D\u017e\u00edny",
+                    "kids": "Kids",
+                    "love": "L\u00e1ska",
+                    "memory": "Pam\u011b\u0165",
+                    "mink": "Norek",
+                    "mixed_wash": "Sm\u00ed\u0161en\u00e9 pran\u00ed",
+                    "mixed_wash_min": "Sm\u00ed\u0161en\u00e9 pran\u00ed min.",
+                    "mute": "Ztlumit",
+                    "new_clothes_wash": "Pran\u00ed nov\u00e9ho pr\u00e1dla",
+                    "new_water_cotton": "Bavlna a pr\u00e1dlo",
+                    "night_fresh_wash": "No\u010dn\u00ed sv\u011b\u017e\u00ed pran\u00ed",
+                    "outdoor": "Outdoor",
+                    "prevent_allergy": "Prevence alergi\u00ed",
+                    "quick_wash": "Rychl\u00e9 pran\u00ed",
+                    "remove_mite_wash": "Pran\u00ed pro odstran\u011bn\u00ed rozto\u010d\u016f",
+                    "rinsing_dehydration": "Vypu\u0161t\u011bn\u00ed a odst\u0159ed\u011bn\u00ed",
+                    "self_wash_5": "Samo\u010di\u0161t\u011bn\u00ed 5",
+                    "self_wash_min": "Samo\u010di\u0161t\u011bn\u00ed min.",
+                    "shirt": "Ko\u0161ile",
+                    "silk": "Hedv\u00e1b\u00ed",
+                    "silk_wash": "Pran\u00ed hedv\u00e1b\u00ed",
+                    "single_dehytration": "Jen odst\u0159ed\u011bn\u00ed",
+                    "single_drying": "Jednor\u00e1zov\u00e9 su\u0161en\u00ed",
+                    "soft_wash": "Jemn\u00e9 pran\u00ed",
+                    "specialist": "Specialista",
+                    "sport_clothes": "Sportovn\u00ed oble\u010den\u00ed",
+                    "spring_autumn_wash": "Jarn\u00ed a podzimn\u00ed pran\u00ed",
+                    "ssp": "SSP",
+                    "standard": "Standardn\u00ed",
+                    "steam_care": "Parn\u00ed p\u00e9\u010de",
+                    "steam_sterilize_wash": "Pran\u00ed a sterilizace parou",
+                    "steep": "Strm\u00e9",
+                    "sterilize_wash": "Steriliza\u010dn\u00ed pran\u00ed",
+                    "stir": "M\u00edch\u00e1n\u00ed",
+                    "summer_wash": "Letn\u00ed pran\u00ed",
+                    "time_dry": "\u010cas schnut\u00ed",
+                    "wash_and_dry": "Pran\u00ed a su\u0161en\u00ed",
+                    "wash_drying_60": "Pran\u00ed a su\u0161en\u00ed 60 min.",
+                    "water_cold_wash": "Studen\u00e9 pran\u00ed",
+                    "water_cotton": "Bavlna ve vod\u011b",
+                    "water_eco": "\u00daspora energie",
+                    "water_fast_wash_30": "Rychl\u00e9 vodn\u00ed pran\u00ed 30",
+                    "water_fiber": "Syntetika",
+                    "water_intelligent": "Chytr\u00e9 pran\u00ed",
+                    "water_intense_wash": "Intenzivn\u00ed pran\u00ed vodou",
+                    "water_kids": "D\u011btsk\u00e9 ve vod\u011b",
+                    "water_mixed_wash": "Sm\u00ed\u0161en\u00e9 pran\u00ed",
+                    "water_outdoor": "Outdoor ve vod\u011b",
+                    "water_prevent_allergy": "Prevence alergie ve vod\u011b",
+                    "water_remove_mite_wash": "Odstra\u0148ov\u00e1n\u00ed rozto\u010d\u016f",
+                    "water_ssp": "SSP vody",
+                    "water_steep": "Nam\u00e1\u010den\u00ed pr\u00e1dla",
+                    "water_underwear": "Spodn\u00ed pr\u00e1dlo",
+                    "winter_wash": "Pran\u00ed zimn\u00edho oble\u010den\u00ed",
+                    "wool": "Vlna"
+                }
+            },
+            "wash_progress": {
+                "name": "Pr\u016fb\u011bh pran\u00ed",
+                "state": {
+                    "dry": "Su\u0161en\u00ed",
+                    "hi_speed_spin": "Vysokorychlostn\u00ed odst\u0159e\u010fov\u00e1n\u00ed",
+                    "idle": "Ne\u010dinn\u00e9",
+                    "pre_wash": "P\u0159edp\u00edrka",
+                    "rinse": "M\u00e1ch\u00e1n\u00ed",
+                    "soak": "Nam\u00e1\u010den\u00ed",
+                    "spin": "Odst\u0159e\u010fov\u00e1n\u00ed",
+                    "wash": "Pran\u00ed",
+                    "weight": "V\u00e1\u017een\u00ed"
+                }
+            },
+            "wash_strength": {
+                "name": "S\u00edla pran\u00ed",
+                "state": {
+                    "medium": "St\u0159edn\u00ed",
+                    "none": "\u017d\u00e1dn\u00e1",
+                    "strong": "Siln\u00e1",
+                    "weak": "Slab\u00e1"
+                }
+            },
+            "wash_time": {
+                "name": "Doba myt\u00ed"
+            },
+            "water_consumption": {
+                "name": "Spot\u0159eba vody"
+            },
+            "water_consumption_average": {
+                "name": "Pr\u016fm\u011brn\u00e1 spot\u0159eba vody"
+            },
+            "water_consumption_big": {
+                "name": "Agregovan\u00e1 spot\u0159eba vody"
+            },
+            "water_level": {
+                "name": "Hladina vody",
+                "state": {
+                    "4": "4",
+                    "auto": "Automaticky",
+                    "high": "Vysok\u00e9",
+                    "low": "N\u00edzk\u00e9",
+                    "mid": "St\u0159edn\u00ed"
+                }
+            },
+            "water_temperature": {
+                "name": "Teplota vody"
+            }
+        },
+        "switch": {
+            "ai_switch": {
+                "name": "Sp\u00edna\u010d AI"
+            },
+            "anion": {
+                "name": "Anion"
+            },
+            "aux_heating": {
+                "name": "P\u0159\u00eddavn\u00e9 topen\u00ed"
+            },
+            "child_lock": {
+                "name": "D\u011btsk\u00e1 pojistka"
+            },
+            "disinfect": {
+                "name": "Dezinfikovat"
+            },
+            "megawater": {
+                "name": "Mega Water"
+            },
+            "memo_u": {
+                "name": "Memo-U"
+            },
+            "night_light": {
+                "name": "No\u010dn\u00ed sv\u011btlo"
+            },
+            "out_silent": {
+                "name": "Venkovn\u00ed tich\u00fd re\u017eim"
+            },
+            "power": {
+                "name": "Nap\u00e1jen\u00ed"
+            },
+            "prompt_tone": {
+                "name": "Sign\u00e1ln\u00ed t\u00f3n"
+            },
+            "protection": {
+                "name": "Ochrana"
+            },
+            "pump": {
+                "name": "\u010cerpadlo"
+            },
+            "running": {
+                "name": "B\u011b\u017e\u00ed"
+            },
+            "screen_display": {
+                "name": "Zobrazen\u00ed na obrazovce"
+            },
+            "self_clean": {
+                "name": "Samo\u010di\u0161t\u011bn\u00ed"
+            },
+            "smart_eye": {
+                "name": "Chytr\u00e9 oko"
+            },
+            "sound": {
+                "name": "Zvuk"
+            },
+            "sterilization": {
+                "name": "Sterilizace"
+            },
+            "tbh": {
+                "name": "TBH"
+            },
+            "variable_heating": {
+                "name": "Variabiln\u00ed vyt\u00e1p\u011bn\u00ed"
+            },
+            "whole_tank_heating": {
+                "name": "Oh\u0159ev cel\u00e9 n\u00e1dr\u017ee"
+            },
+            "zone1_curve": {
+                "name": "K\u0159ivka z\u00f3ny 1"
+            },
+            "zone2_curve": {
+                "name": "K\u0159ivka z\u00f3ny 2"
+            }
+        },
+        "time": {
+            "timing_regeneration": {
+                "name": "Doba regenerace"
+            }
+        },
+        "water_heater": {
+            "water_heater_bathing": {
+                "name": "Oh\u0159\u00edva\u010d vody pro koup\u00e1n\u00ed"
+            },
+            "water_heater_heating": {
+                "name": "Oh\u0159\u00edva\u010d vody"
+            }
+        }
+    },
+    "exceptions": {
+        "device_communication_error": {
+            "message": "Chyba p\u0159i komunikaci se za\u0159\u00edzen\u00edm: {error}"
+        },
+        "e1_device_off": {
+            "message": "P\u0159ed spu\u0161t\u011bn\u00edm myc\u00edho cyklu zapn\u011bte my\u010dku."
+        },
+        "unable_connect_device": {
+            "message": "Nelze se p\u0159ipojit k za\u0159\u00edzen\u00ed {device_id}"
+        },
+        "unable_initialize_device": {
+            "message": "Nelze inicializovat za\u0159\u00edzen\u00ed"
+        },
+        "unsupported_hvac_mode": {
+            "message": "Re\u017eim HVAC {hvac_mode} nen\u00ed t\u00edmto za\u0159\u00edzen\u00edm podporov\u00e1n."
+        }
+    },
+    "selector": {
+        "login_mode": {
+            "options": {
+                "account": "P\u0159ihla\u0161ovac\u00ed \u00fadaje k va\u0161emu \u00fa\u010dtu",
+                "preset": "P\u0159ednastaven\u00e9 cloudov\u00e9 p\u0159ihla\u0161ovac\u00ed \u00fadaje"
+            }
+        }
+    }
+}
