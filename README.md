@@ -23,13 +23,13 @@ Every change from the core code is marked with a `CUSTOM:` comment in
 
 - Home Assistant **2026.12.2 or later**. On older releases the integration
   refuses to load and logs an error. Those releases still have the sensor, so
-  use the built-in integration there. HACS also enforces this via `hacs.json`.
+  use the built-in integration there. Marketplace also enforces this via `hacs.json`.
 - `midea-local` 15.5.0 or later. It uses the version Home Assistant already
   ships, so nothing is downgraded.
 
 ## Installation
 
-### HACS
+### Marketplace
 
 Add this repository as a custom repository (category **Integration**), install
 **Midea (tank full restored)**, then restart Home Assistant.
@@ -46,7 +46,7 @@ overriding the built-in one; that is expected.
 
 ## Removing it
 
-Delete `custom_components/midea` (or remove it in HACS) and restart. Home
+Delete `custom_components/midea` (or remove it in Marketplace) and restart. Home
 Assistant then uses the built-in integration again.
 
 ## Keeping it current
