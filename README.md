@@ -61,3 +61,8 @@ still needed and re-sync the other files from core if so. If a future
 
 Derived from Home Assistant Core, licensed under the Apache License 2.0
 (see `LICENSE.md`).
+
+The Midea name and logo are trademarks of Midea Group. The brand images in
+`custom_components/midea/brand/` are the ones Home Assistant uses for its
+built-in integration, from
+[home-assistant/brands](https://github.com/home-assistant/brands).
